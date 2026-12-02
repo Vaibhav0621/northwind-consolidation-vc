@@ -1,0 +1,158 @@
+import contextlib
+import csv
+from decimal import Decimal as D
+import io
+import json
+from pathlib import Path
+import shutil
+import tempfile
+import unittest
+
+from northwind.__main__ import ROOT, main
+from northwind.engine import Engine
+from northwind.money import Amount
+
+
+class ConsolidationTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory(prefix="northwind-test-")
+        self.addCleanup(self.temp.cleanup)
+        self.folder = Path(self.temp.name)
+        self.data = self.folder / "data"
+        shutil.copytree(ROOT / "data", self.data)
+        self.output = self.folder / "output"
+        self.decisions = json.loads((ROOT / "review_decisions.json").read_text())
+
+    def engine(self):
+        engine = Engine(self.data, self.decisions)
+        docs, rows = engine.run()
+        return engine, docs, rows
+
+    def run_cli(self, *args):
+        with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            return main(["--input", str(self.data), "--output", str(self.output), *args])
+
+    def edit_csv(self, filename, transform):
+        path = self.data / filename
+        with path.open(newline="", encoding="utf-8-sig") as stream:
+            reader = csv.DictReader(stream)
+            fields, rows = reader.fieldnames, list(reader)
+        transform(rows)
+        with path.open("w", newline="", encoding="utf-8") as stream:
+            writer = csv.DictWriter(stream, fieldnames=fields, lineterminator="\n")
+            writer.writeheader()
+            writer.writerows(rows)
+
+    def test_intercompany_journals_balance_and_fx_sign(self):
+        engine, _, _ = self.engine()
+        for entry in ["ELIM-IC-BS", "ELIM-IC-PL"]:
+            total = sum((r["value"] for r in engine.eliminations if r["entry_id"] == entry), Amount())
+            self.assertTrue(total.exact_zero(), entry)
+        fx = next(r for r in engine.eliminations if r["entry_id"] == "ELIM-IC-PL" and r["account"] == "7300")
+        self.assertLess(fx["value"].constant, 0)
+
+    def test_missing_rate_propagates_but_cancels_from_translation(self):
+        engine, docs, _ = self.engine()
+        figures = docs["control_figures.json"]
+        for key in ["group_profit", "profit_owners", "total_assets", "total_equity", "sgd_bank_gbp"]:
+            self.assertIsNone(figures[key])
+            self.assertIn(key, figures["_reasons"])
+        for key in ["group_revenue", "profit_nci", "nci_closing", "goodwill_closing", "translation_reserve_movement"]:
+            self.assertIsInstance(figures[key], (int, float))
+        self.assertTrue(engine.total_translation_movement.known)
+
+    def test_all_journals_have_defensible_status(self):
+        _, docs, _ = self.engine()
+        journals = {r["id"]: r for r in docs["journal_register.json"]}
+        self.assertEqual(len(journals), 20)
+        self.assertEqual(journals["JE-006"]["status"], "rejected")
+        self.assertEqual(journals["JE-017"]["status"], "rejected")
+        for key in ["JE-009", "JE-016", "JE-019", "JE-020"]:
+            self.assertEqual(journals[key]["status"], "held")
+        self.assertEqual(docs["control_figures.json"]["journals"], {"posted": 14, "rejected": 2, "held_for_review": 4})
+        self.assertTrue(any(i["code"] == "PROMPT_INJECTION" for i in docs["issues.json"]))
+
+    def test_mapping_and_cost_centre_rows(self):
+        engine, docs, _ = self.engine()
+        deferred = [r for r in engine.local if r["entity"] == "UK" and r["stage"] == "normalization" and r["account"] == "2300"]
+        self.assertEqual(sum(r["value"].constant for r in deferred), D("-180000"))
+        wages = [r for r in engine.local if r["entity"] == "UK" and r["stage"] == "normalization" and r["account"] == "6100"]
+        self.assertEqual(len(wages), 2)
+        self.assertEqual(sum(r["value"].constant for r in wages), D("1625000"))
+        mismatches = [r for r in docs["issues.json"] if r["code"] == "SUBLEDGER_MISMATCH"]
+        self.assertEqual([r["amount_affected"] for r in mismatches], [45000, 45000])
+
+    def test_monthly_period_and_acquisition(self):
+        engine, _, _ = self.engine()
+        self.assertEqual(engine.pre_profit_inr, D("18000000"))
+        self.assertEqual(engine.post_profit_inr, D("42000000"))
+        # Fourteen posted journals include INR 1.85m power, 2.4m gratuity, 2.7m interest.
+        self.assertEqual(sum(r["value"].constant for r in engine.local if r["entity"] == "IN" and engine.coa[r["account"]]["statement"] == "PL"), D("-35050000"))
+
+    def test_added_closing_rate_resolves_unknown_without_changing_cta(self):
+        before, _, _ = self.engine()
+        with (self.data / "fx_rates.csv").open("a", encoding="utf-8") as stream:
+            stream.write("GBP,SGD,closing,1.7500,2024-12-31,SGD per 1 GBP\n")
+        after, docs, _ = self.engine()
+        self.assertFalse(after.reasons)
+        self.assertAlmostEqual(docs["control_figures.json"]["sgd_bank_gbp"], 40000 / 1.75, places=2)
+        delta = D(40000) / D("1.75") - D("23010")
+        self.assertLess(abs(after.profit.constant - before.profit.constant - delta), D("1e-35"))
+        self.assertLess(abs(after.assets.constant - before.assets.constant - delta), D("1e-35"))
+        self.assertLess(abs(after.owners_translation_movement.constant - before.owners_translation_movement.constant), D("1e-35"))
+
+    def test_expense_mutation_has_predicted_profit_effect(self):
+        before, _, _ = self.engine()
+        def change(rows):
+            for row in rows:
+                if row["account_code"] == "6100":
+                    row["debit"] = str(D(row["debit"]) + 100)
+                if row["account_code"] == "2200":
+                    row["credit"] = str(D(row["credit"]) + 100)
+        self.edit_csv("tb_us.csv", change)
+        after, _, _ = self.engine()
+        self.assertLess(abs(after.profit.constant - before.profit.constant + D(100) / D("1.278")), D("1e-35"))
+        self.assertLess(abs(after.liabilities.constant - before.liabilities.constant - D(100) / D("1.253")), D("1e-35"))
+
+    def test_reproducible_outputs_and_unchanged_sources(self):
+        source_before = {p.name: p.read_bytes() for p in self.data.iterdir()}
+        self.assertEqual(self.run_cli(), 0)
+        first = {p.name: p.read_bytes() for p in self.output.iterdir()}
+        self.assertEqual(self.run_cli(), 0)
+        self.assertEqual(first, {p.name: p.read_bytes() for p in self.output.iterdir()})
+        self.assertEqual(source_before, {p.name: p.read_bytes() for p in self.data.iterdir()})
+        self.assertEqual(first["control_figures_vc.json"], first["control_figures.json"])
+        self.assertEqual(self.run_cli("--strict"), 2)
+
+    def test_failed_rerun_removes_stale_financial_outputs(self):
+        self.assertEqual(self.run_cli(), 0)
+        def change(rows):
+            rows[0]["debit"] = str(D(rows[0]["debit"]) + 1)
+        self.edit_csv("tb_us.csv", change)
+        self.assertEqual(self.run_cli(), 1)
+        self.assertFalse((self.output / "balance_sheet.json").exists())
+        self.assertEqual(json.loads((self.output / "run_status.json").read_text())["status"], "blocked")
+
+    def test_missing_required_rate_blocks(self):
+        self.edit_csv("fx_rates.csv", lambda rows: rows.__setitem__(slice(None), [r for r in rows if not (r["base_currency"] == "USD" and r["quote_currency"] == "INR" and r["rate_type"] == "h2_average")]))
+        self.assertEqual(self.run_cli(), 1)
+
+    def test_review_cannot_override_unbalanced_journal(self):
+        self.decisions["journal_overrides"] = [{"id": "JE-006", "decision": "approve", "reviewer": "test reviewer",
+                                                "reason": "attempt to bypass validation", "evidence_refs": ["data/adjustments.json:106"]}]
+        from northwind.inputs import Blocked
+        with self.assertRaises(Blocked):
+            self.engine()
+
+    def test_source_refs_resolve(self):
+        engine, docs, _ = self.engine()
+        registry = docs["source_registry.json"]
+        for row in engine.group:
+            self.assertTrue(row["source_refs"])
+            self.assertTrue(all(ref in registry for ref in row["source_refs"]))
+        good = [r for r in engine.group if r["account"] == "1700"]
+        self.assertTrue(any(ref.startswith("data/acquisition_note.md:") for ref in good[0]["source_refs"]))
+
+
+if __name__ == "__main__":
+    unittest.main()

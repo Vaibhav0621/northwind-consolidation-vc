@@ -415,7 +415,9 @@ class Engine:
                    self.local_balance("UK", "2150").constant) < decimal("1e-35"), refs + closing_refs)
         income = total_us * average
         expense = self.local_balance("UK", "6300").constant
-        pl_fx = income - expense
+        # Eliminating income is a debit and eliminating expense is a credit.
+        # The third leg must be expense - income: negative means an FX gain.
+        pl_fx = expense - income
         self.ic = {"sources": refs + closing_refs + average_refs, "receivable_gbp": total_us * closing,
                    "original_difference_gbp": total_us * closing - total_uk,
                    "missing_invoice_gbp": missing, "payable_fx_loss_gbp": payable_fx_loss,

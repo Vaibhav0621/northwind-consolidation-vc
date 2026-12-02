@@ -19,3 +19,8 @@ Candidate: Vaibhav Chauhan. Bundle: NWG-D0BC. Control suffix: vc.
 3. I initially proposed a non-initials control suffix (`candidate`) before the candidate supplied their name. The confirmed default is now `vc`; an explicit CLI option will also be supported.
 
 These are real observed errors, not accounting defects invented for the validation requirement. Later implementation errors and their fixing commits will be recorded as they occur.
+
+## Implementation error 1: intercompany FX sign
+
+The first complete run of d28e1aa stopped at `intercompany elimination journals balance`.
+I had used income minus expense as a debit FX residual. Removing credit income creates a debit; removing debit expense creates a credit. The balancing FX leg is expense minus income, a credit/gain for this bundle. Fixed before releasing any statements.
