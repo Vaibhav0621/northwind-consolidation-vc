@@ -71,7 +71,7 @@ def main():
         "not_conversation": "Platform-internal instructions, private model reasoning, telemetry and duplicate internal event mirrors are not exported.",
         "active_session": "This is a snapshot of an active chat. Refresh after the final contributing interaction before submitting.",
     }
-    (destination / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+    (destination / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(f"Exported {len(exported)} conversation/tool records. Redactions: {dict(redactions)}")
     print(f"Cutoff: {cutoff}. Refresh after the final contributing interaction.")
 

@@ -128,7 +128,7 @@ def main():
               "scope": "Original NWG-D0BC inputs and default review decisions. Constants of unresolved expressions are not final valuations.",
               "checks": checks, "all_passed": all(c["pass"] for c in checks)}
     args.report.parent.mkdir(parents=True, exist_ok=True)
-    args.report.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    args.report.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8", newline="\n")
     for check in checks:
         print(f"{'PASS' if check['pass'] else 'FAIL'}: {check['name']}")
     if not report["all_passed"]:
