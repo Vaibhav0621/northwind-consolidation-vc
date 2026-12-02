@@ -135,6 +135,23 @@ class ConsolidationTests(unittest.TestCase):
         self.assertEqual(first["control_figures_vc.json"], first["control_figures.json"])
         self.assertEqual(self.run_cli("--strict"), 2)
 
+    def test_resolved_input_copy_passes_strict_release_gate(self):
+        with (self.data / "fx_rates.csv").open("a", encoding="utf-8") as stream:
+            stream.write("GBP,SGD,closing,1.7500,2024-12-31,SGD per 1 GBP\n")
+        def resolve_controls(rows):
+            for row in rows:
+                if row["entity_id"] == "UK":
+                    row["control_total"] = "1985000.00" if "receivable" in row["ledger"] else "1210000.00"
+        self.edit_csv("subledger_controls.csv", resolve_controls)
+        decisions = self.folder / "review.json"
+        self.decisions["journal_overrides"] = [{"id": key, "decision": "reject", "reviewer": "test reviewer",
+                                                 "reason": "Rejected pending further evidence in test scenario", "evidence_refs": ["data/adjustments.json:1"]}
+                                                for key in ["JE-009", "JE-016", "JE-019", "JE-020"]]
+        decisions.write_text(json.dumps(self.decisions), encoding="utf-8")
+        self.assertEqual(self.run_cli("--decisions", str(decisions), "--strict"), 0)
+        status = json.loads((self.output / "run_status.json").read_text())
+        self.assertEqual(status["status"], "completed")
+
     def test_failed_rerun_removes_stale_financial_outputs(self):
         self.assertEqual(self.run_cli(), 0)
         def change(rows):

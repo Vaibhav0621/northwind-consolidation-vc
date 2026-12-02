@@ -71,6 +71,9 @@ class Engine:
     def metric(self, value, refs, formula):
         return {**value.payload(self.reasons), "source_refs": sorted(set(refs)), "formula": formula}
 
+    def has_blockers(self):
+        return bool(self.reasons or self.review_queue or any(c["status"] == "exception" for c in self.checks))
+
     def load(self):
         self.stages.append("load_and_validate_sources")
         s = self.sources
@@ -516,7 +519,7 @@ class Engine:
         metric = lambda value, formula: self.metric(value, all_refs, formula)
         policy_refs = [k for k in self.sources.registry if k.startswith("data/group_policies.md:")]
         common = {"bundle_id": "NWG-D0BC", "period_end": "2024-12-31", "presentation_currency": "GBP",
-                  "status": "provisional_with_unresolved_inputs", "basis": "Unposted held journals excluded; unreconciled ledger controls disclosed in issues.json.",
+                  "status": "provisional_with_unresolved_inputs" if self.has_blockers() else "complete_for_human_review", "basis": "Unposted held journals excluded; unreconciled ledger controls disclosed in issues.json.",
                   "rounding": "Final amounts only, 2 decimal places, half up", "policy_refs": policy_refs,
                   "lineage": "source_refs -> source_registry.json; individual contributions -> audit_trail.json"}
         bs_lines, pl_lines, tb_rows = [], [], []

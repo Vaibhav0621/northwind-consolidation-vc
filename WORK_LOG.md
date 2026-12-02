@@ -28,3 +28,7 @@ I had used income minus expense as a debit FX residual. Removing credit income c
 ## Implementation error 2: duplicate fingerprint used formatted strings
 
 A mutation test changed JE-019's amounts from `48000.00` to `4.8e4` and `48000`, without changing their numeric value. The existing duplicate check posted the journal incorrectly. Decimal amounts were being converted back to strings in the fingerprint. The correction compares Decimal values directly. The recorded failing test preceded this correction; no defect was deliberately introduced.
+
+## Implementation error 3: release status was hard-coded
+
+I initially made `--strict` always return 2 and labelled every successful run as incomplete. A test on a disposable copy supplied a closing SGD rate, reconciled the controls and explicitly rejected the held journals. Even with every outstanding issue resolved, the program still reported failure. The release gate now derives its status from unresolved measurements, held reviews and control exceptions. Original inputs remain unchanged and still correctly return 2 in strict mode.

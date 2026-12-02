@@ -111,13 +111,14 @@ def main(argv=None):
                     "elimination_format": "Signed workpaper contributions. IC entries are balanced journals; investment/acquisition lines are paired with subsidiary equity replaced in equity_bridge.json and opening group equity, not stand-alone journals."}
         manifest["run_id"] = hashlib.sha256(json_bytes(manifest)).hexdigest()
         documents["run_manifest.json"] = manifest
+        unresolved = engine.has_blockers()
         documents["run_status.json"] = {
-            "status": "completed_with_issues", "final_signoff_ready": False,
+            "status": "completed_with_issues" if unresolved else "completed", "final_signoff_ready": not unresolved,
             "run_id": manifest["run_id"], "checks_passed": sum(c["status"] == "pass" for c in engine.checks),
             "control_exceptions": sum(c["status"] == "exception" for c in engine.checks),
             "unresolved_measurements": len(engine.reasons),
             "held_journals": sum(j["status"] == "held" for j in engine.journals),
-            "issue_count": len(engine.issues), "reason": "Review issues.json and review_queue.json before sign-off.",
+            "issue_count": len(engine.issues), "reason": "Review issues.json and review_queue.json before human sign-off. Mechanical readiness is not an accounting approval.",
         }
         for name, value in documents.items():
             if name != "run_status.json":
@@ -132,9 +133,10 @@ def main(argv=None):
                    "source_rows": json.dumps(r["source_refs"])} for r in engine.eliminations], fields)
         # Status is the release marker and is replaced last. Per-file replacements are atomic.
         atomic_write(output / "run_status.json", json_bytes(documents["run_status.json"]))
-        print(f"Completed with issues. Output: {output}")
+        print(f"{documents['run_status.json']['status']}. Output: {output}")
         print(f"Checks passed: {documents['run_status.json']['checks_passed']}; journals: {documents['control_figures.json']['journals']}")
-        print("Missing closing rate: affected results are null. See issues.json and review_queue.json.")
+        if engine.reasons:
+            print("Missing closing rate: affected results are null. See issues.json and review_queue.json.")
         if args.trace:
             if args.trace not in engine.coa:
                 parser.error("Unknown group account for --trace")
@@ -142,7 +144,7 @@ def main(argv=None):
             print(json.dumps(trace, indent=2))
             refs = sorted({ref for r in trace for ref in r["source_refs"]})
             print(json.dumps({ref: engine.sources.registry[ref] for ref in refs}, indent=2))
-        return 2 if args.strict else 0
+        return 2 if args.strict and unresolved else 0
     except (Blocked, ValueError, KeyError, TypeError, OSError) as exc:
         # Prevent an old successful output being mistaken for this blocked run.
         for name in owned_files(output) - {"issues.json", "run_status.json"}:
