@@ -1,0 +1,23 @@
+{
+  "format": "Original JSONL response-item records for all user/assistant messages and tool calls/results, plus interruption records",
+  "source_log_sha256_at_snapshot": "79c5a713ff853d3344b3b83e07147d01773431c8855ccda3f44e30a2d5c5d78a",
+  "export_sha256": "1dc8259f0dd59d2b7a1d2b3dece6140b81cbf323f7512a507b286aabf0520291",
+  "exported_at_utc": "2026-12-02T10:49:06.548345+00:00",
+  "conversation_cutoff_utc": "2026-12-02T10:49:05.317Z",
+  "exported_record_count": 115,
+  "record_counts": {
+    "message": 19,
+    "custom_tool_call": 41,
+    "custom_tool_call_output": 40,
+    "function_call_output": 9,
+    "function_call": 5,
+    "turn_aborted": 1
+  },
+  "redactions": {
+    "personal_email": 1,
+    "secret": 0
+  },
+  "coverage": "All conversation/tool records in the selected source up to the cutoff; includes failed attempts and dead ends. No summaries substituted.",
+  "not_conversation": "Platform-internal instructions, private model reasoning, telemetry and duplicate internal event mirrors are not exported.",
+  "active_session": "This is a snapshot of an active chat. Refresh after the final contributing interaction before submitting."
+}

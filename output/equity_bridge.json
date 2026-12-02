@@ -1,0 +1,105 @@
+[
+  {
+    "entity": "US",
+    "account": "3100",
+    "functional_amount": "-2000000.00",
+    "source_refs": [
+      "data/group_coa.csv:18",
+      "data/tb_us.csv:16"
+    ],
+    "treatment": "Replaced by opening group equity and acquisition/post-acquisition roll-forward; no guessed historical equity rate."
+  },
+  {
+    "entity": "US",
+    "account": "3200",
+    "functional_amount": "-14069373.43",
+    "source_refs": [
+      "data/group_coa.csv:19",
+      "data/tb_us.csv:17"
+    ],
+    "treatment": "Replaced by opening group equity and acquisition/post-acquisition roll-forward; no guessed historical equity rate."
+  },
+  {
+    "entity": "UK",
+    "account": "3100",
+    "functional_amount": "-1000000.00",
+    "source_refs": [
+      "data/group_coa.csv:18",
+      "data/map_uk.csv:14",
+      "data/tb_uk.csv:14"
+    ],
+    "treatment": "Replaced by opening group equity and acquisition/post-acquisition roll-forward; no guessed historical equity rate."
+  },
+  {
+    "entity": "UK",
+    "account": "3200",
+    "functional_amount": "-1641510.00",
+    "source_refs": [
+      "data/group_coa.csv:19",
+      "data/map_uk.csv:15",
+      "data/tb_uk.csv:15"
+    ],
+    "treatment": "Replaced by opening group equity and acquisition/post-acquisition roll-forward; no guessed historical equity rate."
+  },
+  {
+    "entity": "IN",
+    "account": "3100",
+    "functional_amount": "-250000000.00",
+    "source_refs": [
+      "data/group_coa.csv:18",
+      "data/map_in.csv:12",
+      "data/tb_in.csv:12"
+    ],
+    "treatment": "Replaced by opening group equity and acquisition/post-acquisition roll-forward; no guessed historical equity rate."
+  },
+  {
+    "entity": "IN",
+    "account": "3200",
+    "functional_amount": "-410000000.00",
+    "source_refs": [
+      "data/group_coa.csv:19",
+      "data/map_in.csv:13",
+      "data/tb_in.csv:13"
+    ],
+    "treatment": "Replaced by opening group equity and acquisition/post-acquisition roll-forward; no guessed historical equity rate."
+  },
+  {
+    "entity": "IN",
+    "account": "3200",
+    "functional_amount": "-18000000.00",
+    "source_refs": [
+      "data/acquisition_note.md:11",
+      "data/acquisition_note.md:12",
+      "data/acquisition_note.md:13",
+      "data/acquisition_note.md:14",
+      "data/acquisition_note.md:3",
+      "data/acquisition_note.md:4",
+      "data/acquisition_note.md:5",
+      "data/in_pl_monthly.csv:11",
+      "data/in_pl_monthly.csv:12",
+      "data/in_pl_monthly.csv:13",
+      "data/in_pl_monthly.csv:2",
+      "data/in_pl_monthly.csv:20",
+      "data/in_pl_monthly.csv:21",
+      "data/in_pl_monthly.csv:22",
+      "data/in_pl_monthly.csv:29",
+      "data/in_pl_monthly.csv:3",
+      "data/in_pl_monthly.csv:30",
+      "data/in_pl_monthly.csv:31",
+      "data/in_pl_monthly.csv:38",
+      "data/in_pl_monthly.csv:39",
+      "data/in_pl_monthly.csv:4",
+      "data/in_pl_monthly.csv:40",
+      "data/in_pl_monthly.csv:47",
+      "data/in_pl_monthly.csv:48",
+      "data/in_pl_monthly.csv:49",
+      "data/in_pl_monthly.csv:56",
+      "data/in_pl_monthly.csv:57",
+      "data/in_pl_monthly.csv:58",
+      "data/in_pl_monthly.csv:65",
+      "data/in_pl_monthly.csv:66",
+      "data/in_pl_monthly.csv:67"
+    ],
+    "treatment": "Replaced by opening group equity and acquisition/post-acquisition roll-forward; no guessed historical equity rate."
+  }
+]

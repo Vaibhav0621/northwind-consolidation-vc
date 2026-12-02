@@ -1,0 +1,222 @@
+[
+  {
+    "id": "JE-001",
+    "entity": "US",
+    "status": "posted",
+    "reason": "Valid FY2024 date, mapped accounts, balanced positive debit/credit lines",
+    "source_refs": [
+      "data/adjustments.json:7"
+    ],
+    "debit_total_local": "85000.00",
+    "difference_local": "0.00"
+  },
+  {
+    "id": "JE-002",
+    "entity": "US",
+    "status": "posted",
+    "reason": "Valid FY2024 date, mapped accounts, balanced positive debit/credit lines",
+    "source_refs": [
+      "data/adjustments.json:26"
+    ],
+    "debit_total_local": "42000.00",
+    "difference_local": "0.00"
+  },
+  {
+    "id": "JE-003",
+    "entity": "US",
+    "status": "posted",
+    "reason": "Valid FY2024 date, mapped accounts, balanced positive debit/credit lines",
+    "source_refs": [
+      "data/adjustments.json:45"
+    ],
+    "debit_total_local": "18000.00",
+    "difference_local": "0.00"
+  },
+  {
+    "id": "JE-004",
+    "entity": "US",
+    "status": "posted",
+    "reason": "Valid FY2024 date, mapped accounts, balanced positive debit/credit lines",
+    "source_refs": [
+      "data/adjustments.json:64"
+    ],
+    "debit_total_local": "64500.00",
+    "difference_local": "0.00"
+  },
+  {
+    "id": "JE-005",
+    "entity": "US",
+    "status": "posted",
+    "reason": "Valid FY2024 date, mapped accounts, balanced positive debit/credit lines",
+    "source_refs": [
+      "data/adjustments.json:83"
+    ],
+    "debit_total_local": "31250.00",
+    "difference_local": "0.00"
+  },
+  {
+    "id": "JE-006",
+    "entity": "US",
+    "status": "rejected",
+    "reason": "Debits do not equal credits; difference 1200.00",
+    "source_refs": [
+      "data/adjustments.json:102"
+    ],
+    "debit_total_local": "51200.00",
+    "difference_local": "1200.00"
+  },
+  {
+    "id": "JE-007",
+    "entity": "UK",
+    "status": "posted",
+    "reason": "Valid FY2024 date, mapped accounts, balanced positive debit/credit lines",
+    "source_refs": [
+      "data/adjustments.json:123"
+    ],
+    "debit_total_local": "6800.00",
+    "difference_local": "0.00"
+  },
+  {
+    "id": "JE-008",
+    "entity": "UK",
+    "status": "posted",
+    "reason": "Valid FY2024 date, mapped accounts, balanced positive debit/credit lines",
+    "source_refs": [
+      "data/adjustments.json:142"
+    ],
+    "debit_total_local": "22000.00",
+    "difference_local": "0.00"
+  },
+  {
+    "id": "JE-009",
+    "entity": "UK",
+    "status": "held",
+    "reason": "Accrual reversal exceeds the available credit balance; original accrual not supplied",
+    "source_refs": [
+      "data/adjustments.json:161"
+    ],
+    "debit_total_local": "64000.00",
+    "difference_local": "0.00"
+  },
+  {
+    "id": "JE-010",
+    "entity": "UK",
+    "status": "posted",
+    "reason": "Valid FY2024 date, mapped accounts, balanced positive debit/credit lines",
+    "source_refs": [
+      "data/adjustments.json:180"
+    ],
+    "debit_total_local": "26000.00",
+    "difference_local": "0.00"
+  },
+  {
+    "id": "JE-011",
+    "entity": "UK",
+    "status": "posted",
+    "reason": "Valid FY2024 date, mapped accounts, balanced positive debit/credit lines",
+    "source_refs": [
+      "data/adjustments.json:199"
+    ],
+    "debit_total_local": "9400.00",
+    "difference_local": "0.00"
+  },
+  {
+    "id": "JE-012",
+    "entity": "IN",
+    "status": "posted",
+    "reason": "Valid FY2024 date, mapped accounts, balanced positive debit/credit lines",
+    "source_refs": [
+      "data/adjustments.json:218"
+    ],
+    "debit_total_local": "1850000.00",
+    "difference_local": "0.00"
+  },
+  {
+    "id": "JE-013",
+    "entity": "IN",
+    "status": "posted",
+    "reason": "Valid FY2024 date, mapped accounts, balanced positive debit/credit lines",
+    "source_refs": [
+      "data/adjustments.json:237"
+    ],
+    "debit_total_local": "2400000.00",
+    "difference_local": "0.00"
+  },
+  {
+    "id": "JE-014",
+    "entity": "US",
+    "status": "posted",
+    "reason": "Valid FY2024 date, mapped accounts, balanced positive debit/credit lines",
+    "source_refs": [
+      "data/adjustments.json:256"
+    ],
+    "debit_total_local": "48000.00",
+    "difference_local": "0.00"
+  },
+  {
+    "id": "JE-015",
+    "entity": "IN",
+    "status": "posted",
+    "reason": "Valid FY2024 date, mapped accounts, balanced positive debit/credit lines",
+    "source_refs": [
+      "data/adjustments.json:275"
+    ],
+    "debit_total_local": "1100000.00",
+    "difference_local": "0.00"
+  },
+  {
+    "id": "JE-016",
+    "entity": "IN",
+    "status": "held",
+    "reason": "Unmapped local account IN-GST-ITC; approved group mapping required",
+    "source_refs": [
+      "data/adjustments.json:294"
+    ],
+    "debit_total_local": "540000.00",
+    "difference_local": "0.00"
+  },
+  {
+    "id": "JE-017",
+    "entity": "US",
+    "status": "rejected",
+    "reason": "Journal date is outside FY2024",
+    "source_refs": [
+      "data/adjustments.json:313"
+    ],
+    "debit_total_local": "22000.00",
+    "difference_local": "0.00"
+  },
+  {
+    "id": "JE-018",
+    "entity": "IN",
+    "status": "posted",
+    "reason": "Valid FY2024 date, mapped accounts, balanced positive debit/credit lines",
+    "source_refs": [
+      "data/adjustments.json:332"
+    ],
+    "debit_total_local": "2700000.00",
+    "difference_local": "0.00"
+  },
+  {
+    "id": "JE-019",
+    "entity": "US",
+    "status": "held",
+    "reason": "Same entity/date/account/amount fingerprint as JE-014; possible duplicate",
+    "source_refs": [
+      "data/adjustments.json:351"
+    ],
+    "debit_total_local": "48000.00",
+    "difference_local": "0.00"
+  },
+  {
+    "id": "JE-020",
+    "entity": "IN",
+    "status": "held",
+    "reason": "December depreciation is already represented in the monthly source; incremental charge is unsupported",
+    "source_refs": [
+      "data/adjustments.json:370"
+    ],
+    "debit_total_local": "2250000.00",
+    "difference_local": "0.00"
+  }
+]

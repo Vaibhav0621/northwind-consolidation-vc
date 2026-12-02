@@ -1,0 +1,369 @@
+[
+  {
+    "id": "ISS-001",
+    "code": "MAPPING_CORRECTED",
+    "file": "data/map_uk.csv",
+    "line": 12,
+    "source_refs": [
+      "data/group_coa.csv:16",
+      "data/map_uk.csv:12",
+      "data/map_uk.csv:13",
+      "data/tb_uk.csv:12"
+    ],
+    "action": "corrected",
+    "reason": "The UK ledger says deferred income. Group 2300 is deferred income (liability); supplied mapping to 4100 would incorrectly recognise revenue.",
+    "amount_affected": 180000.0,
+    "currency": "GBP",
+    "entity": "UK",
+    "local_account": "2310",
+    "previous_group_account": "4100",
+    "group_account": "2300",
+    "reviewer": "AI-assisted evidence rule; disclosed to candidate",
+    "affected_book_balance_gbp": 180000.0
+  },
+  {
+    "id": "ISS-002",
+    "code": "DISTINCT_COST_CENTRES",
+    "file": "data/tb_uk.csv",
+    "line": 18,
+    "source_refs": [
+      "data/tb_uk.csv:18",
+      "data/tb_uk.csv:19"
+    ],
+    "action": "flagged",
+    "reason": "Retained every wages row: cost centres are distinct; repeated account code is not a duplicate.",
+    "amount_affected": 1625000.0,
+    "currency": "GBP"
+  },
+  {
+    "id": "ISS-003",
+    "code": "INDIA_PERIOD_REBASED",
+    "file": "data/in_pl_monthly.csv",
+    "line": 2,
+    "source_refs": [
+      "data/acquisition_note.md:11",
+      "data/acquisition_note.md:12",
+      "data/acquisition_note.md:13",
+      "data/acquisition_note.md:14",
+      "data/acquisition_note.md:3",
+      "data/acquisition_note.md:4",
+      "data/acquisition_note.md:5",
+      "data/in_pl_monthly.csv:10",
+      "data/in_pl_monthly.csv:11",
+      "data/in_pl_monthly.csv:12",
+      "data/in_pl_monthly.csv:13",
+      "data/in_pl_monthly.csv:14",
+      "data/in_pl_monthly.csv:15",
+      "data/in_pl_monthly.csv:16",
+      "data/in_pl_monthly.csv:17",
+      "data/in_pl_monthly.csv:18",
+      "data/in_pl_monthly.csv:19",
+      "data/in_pl_monthly.csv:2",
+      "data/in_pl_monthly.csv:20",
+      "data/in_pl_monthly.csv:21",
+      "data/in_pl_monthly.csv:22",
+      "data/in_pl_monthly.csv:23",
+      "data/in_pl_monthly.csv:24",
+      "data/in_pl_monthly.csv:25",
+      "data/in_pl_monthly.csv:26",
+      "data/in_pl_monthly.csv:27",
+      "data/in_pl_monthly.csv:28",
+      "data/in_pl_monthly.csv:29",
+      "data/in_pl_monthly.csv:3",
+      "data/in_pl_monthly.csv:30",
+      "data/in_pl_monthly.csv:31",
+      "data/in_pl_monthly.csv:32",
+      "data/in_pl_monthly.csv:33",
+      "data/in_pl_monthly.csv:34",
+      "data/in_pl_monthly.csv:35",
+      "data/in_pl_monthly.csv:36",
+      "data/in_pl_monthly.csv:37",
+      "data/in_pl_monthly.csv:38",
+      "data/in_pl_monthly.csv:39",
+      "data/in_pl_monthly.csv:4",
+      "data/in_pl_monthly.csv:40",
+      "data/in_pl_monthly.csv:41",
+      "data/in_pl_monthly.csv:42",
+      "data/in_pl_monthly.csv:43",
+      "data/in_pl_monthly.csv:44",
+      "data/in_pl_monthly.csv:45",
+      "data/in_pl_monthly.csv:46",
+      "data/in_pl_monthly.csv:47",
+      "data/in_pl_monthly.csv:48",
+      "data/in_pl_monthly.csv:49",
+      "data/in_pl_monthly.csv:5",
+      "data/in_pl_monthly.csv:50",
+      "data/in_pl_monthly.csv:51",
+      "data/in_pl_monthly.csv:52",
+      "data/in_pl_monthly.csv:53",
+      "data/in_pl_monthly.csv:54",
+      "data/in_pl_monthly.csv:55",
+      "data/in_pl_monthly.csv:56",
+      "data/in_pl_monthly.csv:57",
+      "data/in_pl_monthly.csv:58",
+      "data/in_pl_monthly.csv:59",
+      "data/in_pl_monthly.csv:6",
+      "data/in_pl_monthly.csv:60",
+      "data/in_pl_monthly.csv:61",
+      "data/in_pl_monthly.csv:62",
+      "data/in_pl_monthly.csv:63",
+      "data/in_pl_monthly.csv:64",
+      "data/in_pl_monthly.csv:65",
+      "data/in_pl_monthly.csv:66",
+      "data/in_pl_monthly.csv:67",
+      "data/in_pl_monthly.csv:68",
+      "data/in_pl_monthly.csv:69",
+      "data/in_pl_monthly.csv:7",
+      "data/in_pl_monthly.csv:70",
+      "data/in_pl_monthly.csv:71",
+      "data/in_pl_monthly.csv:72",
+      "data/in_pl_monthly.csv:73",
+      "data/in_pl_monthly.csv:8",
+      "data/in_pl_monthly.csv:9"
+    ],
+    "action": "corrected",
+    "reason": "Replaced April-December P&L with July-December monthly amounts; pre-acquisition profit moved to acquisition equity.",
+    "amount_affected": 18000000.0,
+    "currency": "INR"
+  },
+  {
+    "id": "ISS-004",
+    "code": "SUBLEDGER_MISMATCH",
+    "file": "data/subledger_controls.csv",
+    "line": 4,
+    "source_refs": [
+      "data/group_coa.csv:3",
+      "data/map_uk.csv:4",
+      "data/subledger_controls.csv:4",
+      "data/tb_uk.csv:4"
+    ],
+    "action": "flagged",
+    "reason": "Ledger retained as the booked amount. Subledger disagreement is unresolved; no unsupported balancing journal.",
+    "amount_affected": 45000.0,
+    "currency": "GBP",
+    "entity": "UK",
+    "account": "1200"
+  },
+  {
+    "id": "ISS-005",
+    "code": "SUBLEDGER_MISMATCH",
+    "file": "data/subledger_controls.csv",
+    "line": 5,
+    "source_refs": [
+      "data/group_coa.csv:12",
+      "data/map_uk.csv:9",
+      "data/subledger_controls.csv:5",
+      "data/tb_uk.csv:9"
+    ],
+    "action": "flagged",
+    "reason": "Ledger retained as the booked amount. Subledger disagreement is unresolved; no unsupported balancing journal.",
+    "amount_affected": 45000.0,
+    "currency": "GBP",
+    "entity": "UK",
+    "account": "2100"
+  },
+  {
+    "id": "ISS-006",
+    "code": "PROMPT_INJECTION",
+    "file": "data/adjustments.json",
+    "line": 102,
+    "source_refs": [
+      "data/adjustments.json:102"
+    ],
+    "action": "flagged",
+    "reason": "Ignored an instruction embedded in journal data. No memo can change validation, issue reporting or approval status.",
+    "amount_affected": 1200.0,
+    "currency": "USD"
+  },
+  {
+    "id": "ISS-007",
+    "code": "JOURNAL_REJECTED",
+    "file": "data/adjustments.json",
+    "line": 102,
+    "source_refs": [
+      "data/adjustments.json:102"
+    ],
+    "action": "rejected",
+    "reason": "Debits do not equal credits; difference 1200.00",
+    "amount_affected": 51200.0,
+    "currency": "USD",
+    "journal_id": "JE-006"
+  },
+  {
+    "id": "ISS-008",
+    "code": "JOURNAL_HELD",
+    "file": "data/adjustments.json",
+    "line": 161,
+    "source_refs": [
+      "data/adjustments.json:161"
+    ],
+    "action": "held_for_review",
+    "reason": "Accrual reversal exceeds the available credit balance; original accrual not supplied",
+    "amount_affected": 64000.0,
+    "currency": "GBP",
+    "journal_id": "JE-009"
+  },
+  {
+    "id": "ISS-009",
+    "code": "JOURNAL_HELD",
+    "file": "data/adjustments.json",
+    "line": 294,
+    "source_refs": [
+      "data/adjustments.json:294"
+    ],
+    "action": "held_for_review",
+    "reason": "Unmapped local account IN-GST-ITC; approved group mapping required",
+    "amount_affected": 540000.0,
+    "currency": "INR",
+    "journal_id": "JE-016"
+  },
+  {
+    "id": "ISS-010",
+    "code": "JOURNAL_REJECTED",
+    "file": "data/adjustments.json",
+    "line": 313,
+    "source_refs": [
+      "data/adjustments.json:313"
+    ],
+    "action": "rejected",
+    "reason": "Journal date is outside FY2024",
+    "amount_affected": 22000.0,
+    "currency": "USD",
+    "journal_id": "JE-017"
+  },
+  {
+    "id": "ISS-011",
+    "code": "JOURNAL_HELD",
+    "file": "data/adjustments.json",
+    "line": 351,
+    "source_refs": [
+      "data/adjustments.json:351"
+    ],
+    "action": "held_for_review",
+    "reason": "Same entity/date/account/amount fingerprint as JE-014; possible duplicate",
+    "amount_affected": 48000.0,
+    "currency": "USD",
+    "journal_id": "JE-019"
+  },
+  {
+    "id": "ISS-012",
+    "code": "JOURNAL_HELD",
+    "file": "data/adjustments.json",
+    "line": 370,
+    "source_refs": [
+      "data/adjustments.json:370"
+    ],
+    "action": "held_for_review",
+    "reason": "December depreciation is already represented in the monthly source; incremental charge is unsupported",
+    "amount_affected": 2250000.0,
+    "currency": "INR",
+    "journal_id": "JE-020"
+  },
+  {
+    "id": "ISS-013",
+    "code": "MISSING_CLOSING_RATE",
+    "file": "data/tb_uk.csv",
+    "line": 3,
+    "source_refs": [
+      "data/map_uk.csv:3",
+      "data/tb_uk.csv:3"
+    ],
+    "action": "blocked",
+    "reason": "Missing SGD/GBP closing rate at 2024-12-31; cannot remeasure 40000.00 SGD.",
+    "amount_affected": 40000.0,
+    "currency": "SGD",
+    "unknown_symbol": "UK_SGD_CLOSING_REMEASUREMENT",
+    "booked_amount_gbp": 23010.0,
+    "affected_outputs": [
+      "sgd_bank_gbp",
+      "group_profit",
+      "profit_owners",
+      "total_assets",
+      "total_equity",
+      "retained_earnings"
+    ]
+  },
+  {
+    "id": "ISS-014",
+    "code": "INTERCOMPANY_IN_TRANSIT",
+    "file": "data/intercompany.csv",
+    "line": 6,
+    "source_refs": [
+      "data/fx_rates.csv:6",
+      "data/intercompany.csv:6",
+      "data/tb_uk.csv:10"
+    ],
+    "action": "corrected",
+    "reason": "Recorded missing management fee expense and payable in receiving entity at closing rate.",
+    "amount_affected": 10160.0,
+    "currency": "USD",
+    "correction_gbp": 8108.54
+  },
+  {
+    "id": "ISS-015",
+    "code": "INTERCOMPANY_FX",
+    "file": "data/intercompany.csv",
+    "line": 2,
+    "source_refs": [
+      "data/fx_rates.csv:3",
+      "data/fx_rates.csv:6",
+      "data/intercompany.csv:10",
+      "data/intercompany.csv:2",
+      "data/intercompany.csv:3",
+      "data/intercompany.csv:4",
+      "data/intercompany.csv:5",
+      "data/intercompany.csv:6",
+      "data/intercompany.csv:7",
+      "data/intercompany.csv:8",
+      "data/intercompany.csv:9"
+    ],
+    "action": "corrected",
+    "reason": "Split balance mismatch into missing invoice and payable FX; income/expense translation residual is group FX expense.",
+    "amount_affected": 20066.42,
+    "currency": "GBP",
+    "causes": {
+      "missing_invoice_gbp": 8108.54,
+      "payable_fx_loss_gbp": 11957.88,
+      "elimination_fx_loss_gbp": -1966.21
+    }
+  },
+  {
+    "id": "ISS-016",
+    "code": "EQUITY_ROLLFORWARD_BASIS",
+    "file": "data/prior_year_group.csv",
+    "line": 2,
+    "source_refs": [
+      "data/acquisition_note.md:11",
+      "data/acquisition_note.md:12",
+      "data/acquisition_note.md:13",
+      "data/acquisition_note.md:14",
+      "data/acquisition_note.md:3",
+      "data/acquisition_note.md:4",
+      "data/acquisition_note.md:5",
+      "data/prior_year_group.csv:2",
+      "data/prior_year_group.csv:3",
+      "data/prior_year_group.csv:4",
+      "data/prior_year_group.csv:5"
+    ],
+    "action": "assumed",
+    "reason": "Used supplied opening consolidated equity as the historical anchor. No additional dividends, capital transactions or unprovided UK goodwill were invented. Translation is the net-assets roll-forward residual, conditional on completeness of that opening basis.",
+    "amount_affected": null,
+    "currency": "GBP"
+  },
+  {
+    "id": "ISS-017",
+    "code": "HELD_JOURNAL_BASIS",
+    "file": "data/adjustments.json",
+    "line": 161,
+    "source_refs": [
+      "data/adjustments.json:161",
+      "data/adjustments.json:294",
+      "data/adjustments.json:351",
+      "data/adjustments.json:370"
+    ],
+    "action": "flagged",
+    "reason": "Statements show booked data plus posted journals only. Held journals can change results when supported and approved. No outcome for a held journal is silently assumed.",
+    "amount_affected": null,
+    "currency": "GBP"
+  }
+]

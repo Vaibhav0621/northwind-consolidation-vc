@@ -1,0 +1,103 @@
+{
+  "method": "Exact Fraction recomputation, explicit independent account sets and adjudicated journal IDs; no northwind imports",
+  "scope": "Original NWG-D0BC inputs and default review decisions. Constants of unresolved expressions are not final valuations.",
+  "checks": [
+    {
+      "name": "group_revenue",
+      "independent_gbp": 28301607.81,
+      "engine_gbp": 28301607.81,
+      "pass": true
+    },
+    {
+      "name": "profit_nci",
+      "independent_gbp": 65032.78,
+      "engine_gbp": 65032.78,
+      "pass": true
+    },
+    {
+      "name": "nci_closing",
+      "independent_gbp": 1329302.08,
+      "engine_gbp": 1329302.08,
+      "pass": true
+    },
+    {
+      "name": "goodwill_closing",
+      "independent_gbp": 1375815.07,
+      "engine_gbp": 1375815.07,
+      "pass": true
+    },
+    {
+      "name": "translation_reserve_movement",
+      "independent_gbp": 43786.11,
+      "engine_gbp": 43786.11,
+      "pass": true
+    },
+    {
+      "name": "intercompany_difference",
+      "independent_gbp": 20066.42,
+      "engine_gbp": 20066.42,
+      "pass": true
+    },
+    {
+      "name": "profit_constant_only",
+      "independent_gbp": 2789654.53,
+      "engine_gbp": 2789654.53,
+      "pass": true
+    },
+    {
+      "name": "assets_constant_only",
+      "independent_gbp": 28596245.74,
+      "engine_gbp": 28596245.74,
+      "pass": true
+    },
+    {
+      "name": "equity_constant_only",
+      "independent_gbp": 18364807.88,
+      "engine_gbp": 18364807.88,
+      "pass": true
+    },
+    {
+      "name": "total_liabilities",
+      "independent_gbp": 10231437.86,
+      "engine_gbp": 10231437.86,
+      "pass": true
+    },
+    {
+      "name": "ic_missing_invoice",
+      "independent_gbp": 8108.54,
+      "engine_gbp": 8108.54,
+      "pass": true
+    },
+    {
+      "name": "ic_payable_fx_loss",
+      "independent_gbp": 11957.88,
+      "engine_gbp": 11957.88,
+      "pass": true
+    },
+    {
+      "name": "ic_elimination_fx_signed_loss",
+      "independent_gbp": -1966.21,
+      "engine_gbp": -1966.21,
+      "pass": true
+    },
+    {
+      "name": "India pre-acquisition profit",
+      "independent_inr": 18000000.0,
+      "pass": true
+    },
+    {
+      "name": "India adjusted post-acquisition profit",
+      "independent_inr": 35050000.0,
+      "pass": true
+    },
+    {
+      "name": "unavailable final figures stay null",
+      "pass": true
+    },
+    {
+      "name": "journal counts",
+      "pass": true
+    }
+  ],
+  "all_passed": true
+}

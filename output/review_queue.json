@@ -1,0 +1,66 @@
+[
+  {
+    "kind": "journal",
+    "id": "JE-009",
+    "question": "Accrual reversal exceeds the available credit balance; original accrual not supplied",
+    "source_refs": [
+      "data/adjustments.json:161"
+    ],
+    "allowed_actions": [
+      "supply evidence and approve",
+      "reject",
+      "leave held"
+    ]
+  },
+  {
+    "kind": "journal",
+    "id": "JE-016",
+    "question": "Unmapped local account IN-GST-ITC; approved group mapping required",
+    "source_refs": [
+      "data/adjustments.json:294"
+    ],
+    "allowed_actions": [
+      "supply evidence and approve",
+      "reject",
+      "leave held"
+    ]
+  },
+  {
+    "kind": "journal",
+    "id": "JE-019",
+    "question": "Same entity/date/account/amount fingerprint as JE-014; possible duplicate",
+    "source_refs": [
+      "data/adjustments.json:351"
+    ],
+    "allowed_actions": [
+      "supply evidence and approve",
+      "reject",
+      "leave held"
+    ]
+  },
+  {
+    "kind": "journal",
+    "id": "JE-020",
+    "question": "December depreciation is already represented in the monthly source; incremental charge is unsupported",
+    "source_refs": [
+      "data/adjustments.json:370"
+    ],
+    "allowed_actions": [
+      "supply evidence and approve",
+      "reject",
+      "leave held"
+    ]
+  },
+  {
+    "kind": "missing_rate",
+    "question": "Missing SGD/GBP closing rate at 2024-12-31; cannot remeasure 40000.00 SGD.",
+    "source_refs": [
+      "data/tb_uk.csv:3",
+      "data/map_uk.csv:3"
+    ],
+    "allowed_actions": [
+      "provide an evidenced closing rate in input data",
+      "leave dependent figures null"
+    ]
+  }
+]

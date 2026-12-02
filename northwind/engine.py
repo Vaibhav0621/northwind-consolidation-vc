@@ -7,9 +7,7 @@ The resulting translation movement is a disclosed net-assets roll-forward.
 
 from collections import defaultdict
 from datetime import date
-import hashlib
 import json
-from pathlib import Path
 import re
 
 from .inputs import Sources, Rates, Blocked, acquisition
@@ -31,8 +29,9 @@ class Engine:
         self.stages = []
 
     def issue(self, code, refs, action, reason, amount=None, currency=None, **extra):
+        primary_ref = refs[0] if refs else None
         refs = sorted(set(refs))
-        first = self.sources.registry.get(refs[0], {}) if refs else {}
+        first = self.sources.registry.get(primary_ref, {})
         item = {"id": f"ISS-{len(self.issues)+1:03d}", "code": code,
                 "file": first.get("file"), "line": first.get("line"), "source_refs": refs,
                 "action": action, "reason": reason,
@@ -45,6 +44,7 @@ class Engine:
         self.checks.append({"name": name, "status": "pass" if condition else "fail",
                             "evidence": evidence, **details})
         if not condition:
+            self.issue("VALIDATION_FAILED", evidence, "blocked", f"Validation failed: {name}")
             raise Blocked(f"Validation failed: {name}")
 
     def local_post(self, entity, account, value, refs, stage, reason):
@@ -129,11 +129,15 @@ class Engine:
             if not refs or any(ref not in self.sources.registry for ref in refs):
                 raise Blocked("Mapping decisions must cite existing source lines")
             old = self.maps[entity].get(local)
+            original_mapping_ref = self.map_refs[entity].get(local, refs[0])
             self.maps[entity][local] = target
             self.map_refs[entity][local] = refs[0]
-            self.issue("MAPPING_CORRECTED", refs, "corrected", override["reason"], entity=entity,
+            affected = sum((abs(decimal(r["balance"])) for r in self.raw.get(entity, [])
+                            if entity == "UK" and r["nominal_code"] == local), ZERO)
+            self.issue("MAPPING_CORRECTED", [original_mapping_ref] + refs, "corrected", override["reason"],
+                       amount=affected if entity == "UK" else None, currency="GBP" if entity == "UK" else None, entity=entity,
                        local_account=local, previous_group_account=old, group_account=target,
-                       reviewer=override["reviewer"])
+                       reviewer=override["reviewer"], affected_book_balance_gbp=reported(affected))
         # High-confidence semantic guard: never silently map an explicitly deferred balance to income.
         for row in self.raw["UK"]:
             code = row["nominal_code"]
@@ -469,7 +473,8 @@ class Engine:
         if goodwill_inr < 0:
             raise Blocked("Bargain purchase is outside the supplied acquisition scenario; review required")
         self.goodwill = Amount(goodwill_inr * closing_inr)
-        self.group_post("1700", self.goodwill, self.acq["sources"] + closing_refs, "acquisition", "Proportionate NCI goodwill in INR, translated at closing rate", elimination="ELIM-ACQ-GOODWILL")
+        self.goodwill_refs = self.acq["sources"] + closing_refs
+        self.group_post("1700", self.goodwill, self.goodwill_refs, "acquisition", "Proportionate NCI goodwill in INR, translated at closing rate", elimination="ELIM-ACQ-GOODWILL")
         in_rows = [r for r in self.local if r["entity"] == "IN"]
         in_pl = sum((r["value"] for r in in_rows if self.coa[r["account"]]["statement"] == "PL"), Amount())
         in_net_assets = sum((r["value"] for r in in_rows if self.coa[r["account"]]["account_type"] in {"Asset", "Liability"}), Amount())
@@ -480,6 +485,7 @@ class Engine:
         self.nci_acquisition = Amount(self.acq["net_assets_inr"] * spot_inr * minority)
         self.nci_translation = self.nci_closing - self.nci_acquisition - self.nci_profit
         nci_refs = self.refs(in_rows) + self.acq["sources"] + closing_refs + spot_refs + h2_refs
+        self.nci_refs = nci_refs
         opening_refs = [r["_ref"] for r in self.opening_rows]
         for account in ["3100", "3200", "3300"]:
             self.group_post(account, -self.opening[account], opening_refs, "opening_group_equity", "Supplied opening group equity in GBP")
@@ -516,7 +522,13 @@ class Engine:
         self.check("changes in equity roll-forward", (Amount(opening_total) + self.profit + self.nci_acquisition + self.total_translation_movement - self.equity).exact_zero(), all_refs)
         self.check("all postings map to group COA", all(r["account"] in self.coa for r in self.group), all_refs)
         self.check("all postings retain valid source references", all(r["source_refs"] and all(ref in self.sources.registry for ref in r["source_refs"]) for r in self.group), all_refs)
-        metric = lambda value, formula: self.metric(value, all_refs, formula)
+        pl_refs = self.refs([r for r in self.group if self.coa[r["account"]]["statement"] == "PL"])
+        revenue_refs = self.refs([r for r in self.group if self.coa[r["account"]]["account_type"] == "Revenue"])
+        asset_refs = self.refs([r for r in self.group if self.coa[r["account"]]["account_type"] == "Asset"])
+        liability_refs = self.refs([r for r in self.group if self.coa[r["account"]]["account_type"] == "Liability"])
+        opening_refs = [r["_ref"] for r in self.opening_rows]
+        retained_refs = pl_refs + self.nci_refs + opening_refs
+        metric = lambda value, formula, refs=all_refs: self.metric(value, refs, formula)
         policy_refs = [k for k in self.sources.registry if k.startswith("data/group_policies.md:")]
         common = {"bundle_id": "NWG-D0BC", "period_end": "2024-12-31", "presentation_currency": "GBP",
                   "status": "provisional_with_unresolved_inputs" if self.has_blockers() else "complete_for_human_review", "basis": "Unposted held journals excluded; unreconciled ledger controls disclosed in issues.json.",
@@ -535,13 +547,13 @@ class Engine:
             else:
                 display = self.retained if code == "3200" else value if coa["account_type"] == "Asset" else -value
                 bs_lines.append({"account_code": code, "name": coa["account_name"], "type": coa["account_type"],
-                                 **self.metric(display, all_refs if code == "3200" else refs, "Working TB balance; retained earnings includes current owners' profit")})
-        bs = {**common, "lines": bs_lines, "total_assets": metric(self.assets, "Sum asset balances including contra-assets"),
-              "total_liabilities": metric(self.liabilities, "Negative sum liability balances"), "total_equity": metric(self.equity, "Share capital + retained earnings + owners translation reserve + NCI"),
+                                 **self.metric(display, retained_refs if code == "3200" else refs, "Working TB balance; retained earnings includes current owners' profit")})
+        bs = {**common, "lines": bs_lines, "total_assets": metric(self.assets, "Sum asset balances including contra-assets", asset_refs),
+              "total_liabilities": metric(self.liabilities, "Negative sum liability balances", liability_refs), "total_equity": metric(self.equity, "Share capital + retained earnings + owners translation reserve + NCI"),
               "balance_check_gbp": 0.0}
-        pl = {**common, "lines": pl_lines, "group_revenue": metric(self.revenue, "External revenue after full internal fee elimination"),
-              "group_profit": metric(self.profit, "Revenue less expenses including tax"),
-              "profit_owners": metric(self.owners_profit, "Group profit less NCI profit"), "profit_nci": metric(self.nci_profit, "20% of adjusted India post-acquisition profit at H2 average")}
+        pl = {**common, "lines": pl_lines, "group_revenue": metric(self.revenue, "External revenue after full internal fee elimination", revenue_refs),
+              "group_profit": metric(self.profit, "Revenue less expenses including tax", pl_refs),
+              "profit_owners": metric(self.owners_profit, "Group profit less NCI profit", pl_refs + self.nci_refs), "profit_nci": metric(self.nci_profit, "20% of adjusted India post-acquisition profit at H2 average", self.nci_refs)}
         movements = [
             ("opening", Amount(self.opening["3100"]), Amount(self.opening["3200"]), Amount(self.opening["3300"]), Amount(0)),
             ("acquisition", Amount(0), Amount(0), Amount(0), self.nci_acquisition),
@@ -566,6 +578,10 @@ class Engine:
                    "translation_reserve_movement": self.owners_translation_movement,
                    "total_assets": self.assets, "total_equity": self.equity,
                    "intercompany_difference": Amount(self.ic["original_difference_gbp"]), "sgd_bank_gbp": sgd_bank}
+        figure_refs = {"group_revenue": revenue_refs, "group_profit": pl_refs, "profit_owners": pl_refs + self.nci_refs,
+                       "profit_nci": self.nci_refs, "nci_closing": self.nci_refs, "goodwill_closing": self.goodwill_refs,
+                       "translation_reserve_movement": all_refs, "total_assets": asset_refs, "total_equity": all_refs,
+                       "intercompany_difference": self.ic["sources"], "sgd_bank_gbp": self.refs(sgd_postings)}
         controls = {key: reported(value.constant) if value.known else None for key, value in figures.items()}
         controls["journals"] = {"posted": counts["posted"], "rejected": counts["rejected"], "held_for_review": counts["held"]}
         controls["_reasons"] = {key: value.payload(self.reasons)["reason"] for key, value in figures.items() if not value.known}
@@ -573,7 +589,7 @@ class Engine:
             "intercompany_difference": {key: reported(value) for key, value in self.ic.items() if key != "sources"},
             "translation_reserve_movement": {"basis": "Owners of parent; NCI translation disclosed separately", "nci_translation_movement": reported(self.nci_translation.constant),
                                               "total_translation_movement": reported(self.total_translation_movement.constant)},
-            "journals": self.journals, "source_refs": {k: all_refs for k in figures},
+            "journals": self.journals, "source_refs": {k: sorted(set(figure_refs[k])) for k in figures},
             "status": common["status"], "ownership": str(self.acq["ownership"]),
             "equity_basis": "Opening group equity anchor; no other owner transactions supplied. See issues.json.",
             "unknown_adjustments": self.reasons,

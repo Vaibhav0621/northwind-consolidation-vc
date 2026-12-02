@@ -1,0 +1,5200 @@
+{
+  "convention": "Debit positive. Unclosed working TB; NCI profit appropriation debits 3200. Statement retained earnings adds total current profit.",
+  "unknown_adjustments": {
+    "UK_SGD_CLOSING_REMEASUREMENT": "Missing SGD/GBP closing rate at 2024-12-31; cannot remeasure 40000.00 SGD."
+  },
+  "postings": [
+    {
+      "entity": "US",
+      "account": "1100",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:2",
+        "data/tb_us.csv:2"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 1100; closing to GBP",
+      "amount_gbp": 3890662.41,
+      "unrounded_constant_gbp": "3890662.4102154828411811652035115722266560255387071"
+    },
+    {
+      "entity": "US",
+      "account": "1200",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:3",
+        "data/tb_us.csv:3"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 1200; closing to GBP",
+      "amount_gbp": 2490023.94,
+      "unrounded_constant_gbp": "2490023.9425379090183559457302474062250598563447725"
+    },
+    {
+      "entity": "US",
+      "account": "1250",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:4",
+        "data/tb_us.csv:4"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 1250; closing to GBP",
+      "amount_gbp": 510774.14,
+      "unrounded_constant_gbp": "510774.14205905826017557861133280127693535514764565"
+    },
+    {
+      "entity": "US",
+      "account": "1300",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:5",
+        "data/tb_us.csv:5"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 1300; closing to GBP",
+      "amount_gbp": 1157222.67,
+      "unrounded_constant_gbp": "1157222.6656025538707102952913008778930566640063847"
+    },
+    {
+      "entity": "US",
+      "account": "1400",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:6",
+        "data/tb_us.csv:6"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 1400; closing to GBP",
+      "amount_gbp": 167597.77,
+      "unrounded_constant_gbp": "167597.76536312849162011173184357541899441340782123"
+    },
+    {
+      "entity": "US",
+      "account": "1500",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:7",
+        "data/tb_us.csv:7"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 1500; closing to GBP",
+      "amount_gbp": 5426975.26,
+      "unrounded_constant_gbp": "5426975.2593774940143655227454110135674381484437350"
+    },
+    {
+      "entity": "US",
+      "account": "1510",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:8",
+        "data/tb_us.csv:8"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 1510; closing to GBP",
+      "amount_gbp": -1715881.88,
+      "unrounded_constant_gbp": "-1715881.8834796488427773343974461292897047086991221"
+    },
+    {
+      "entity": "US",
+      "account": "1600",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:9",
+        "data/tb_us.csv:9"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 1600; closing to GBP",
+      "amount_gbp": 1013567.44,
+      "unrounded_constant_gbp": "1013567.4381484437350359138068635275339185953711093"
+    },
+    {
+      "entity": "US",
+      "account": "1610",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:10",
+        "data/tb_us.csv:10"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 1610; closing to GBP",
+      "amount_gbp": 6603649.98,
+      "unrounded_constant_gbp": "6603649.9840383080606544293695131683958499600957702"
+    },
+    {
+      "entity": "US",
+      "account": "2100",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:12",
+        "data/tb_us.csv:11"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 2100; closing to GBP",
+      "amount_gbp": -1328810.85,
+      "unrounded_constant_gbp": "-1328810.8539505187549880287310454908220271348762969"
+    },
+    {
+      "entity": "US",
+      "account": "2200",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:14",
+        "data/tb_us.csv:12"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 2200; closing to GBP",
+      "amount_gbp": -335195.53,
+      "unrounded_constant_gbp": "-335195.53072625698324022346368715083798882681564246"
+    },
+    {
+      "entity": "US",
+      "account": "2300",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:15",
+        "data/tb_us.csv:13"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 2300; closing to GBP",
+      "amount_gbp": -303272.15,
+      "unrounded_constant_gbp": "-303272.14684756584197924980047885075818036711891461"
+    },
+    {
+      "entity": "US",
+      "account": "2400",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:16",
+        "data/tb_us.csv:14"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 2400; closing to GBP",
+      "amount_gbp": -247406.23,
+      "unrounded_constant_gbp": "-247406.22505985634477254588986432561851556264964086"
+    },
+    {
+      "entity": "US",
+      "account": "2500",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:17",
+        "data/tb_us.csv:15"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 2500; closing to GBP",
+      "amount_gbp": -2793296.09,
+      "unrounded_constant_gbp": "-2793296.0893854748603351955307262569832402234636872"
+    },
+    {
+      "entity": "US",
+      "account": "4100",
+      "source_refs": [
+        "data/fx_rates.csv:3",
+        "data/group_coa.csv:22",
+        "data/tb_us.csv:18"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 4100; average to GBP",
+      "amount_gbp": -14397496.09,
+      "unrounded_constant_gbp": "-14397496.087636932707355242566510172143974960876369"
+    },
+    {
+      "entity": "US",
+      "account": "4200",
+      "source_refs": [
+        "data/fx_rates.csv:3",
+        "data/group_coa.csv:23",
+        "data/tb_us.csv:19"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 4200; average to GBP",
+      "amount_gbp": -500782.47,
+      "unrounded_constant_gbp": "-500782.47261345852895148669796557120500782472613459"
+    },
+    {
+      "entity": "US",
+      "account": "5100",
+      "source_refs": [
+        "data/fx_rates.csv:3",
+        "data/group_coa.csv:24",
+        "data/tb_us.csv:20"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 5100; average to GBP",
+      "amount_gbp": 7707355.24,
+      "unrounded_constant_gbp": "7707355.2425665101721439749608763693270735524256651"
+    },
+    {
+      "entity": "US",
+      "account": "6100",
+      "source_refs": [
+        "data/fx_rates.csv:3",
+        "data/group_coa.csv:25",
+        "data/tb_us.csv:21"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 6100; average to GBP",
+      "amount_gbp": 3051643.19,
+      "unrounded_constant_gbp": "3051643.1924882629107981220657276995305164319248826"
+    },
+    {
+      "entity": "US",
+      "account": "6200",
+      "source_refs": [
+        "data/fx_rates.csv:3",
+        "data/group_coa.csv:26",
+        "data/tb_us.csv:22"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 6200; average to GBP",
+      "amount_gbp": 375586.85,
+      "unrounded_constant_gbp": "375586.85446009389671361502347417840375586854460094"
+    },
+    {
+      "entity": "US",
+      "account": "6400",
+      "source_refs": [
+        "data/fx_rates.csv:3",
+        "data/group_coa.csv:28",
+        "data/tb_us.csv:23"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 6400; average to GBP",
+      "amount_gbp": 477308.29,
+      "unrounded_constant_gbp": "477308.29420970266040688575899843505477308294209703"
+    },
+    {
+      "entity": "US",
+      "account": "6500",
+      "source_refs": [
+        "data/fx_rates.csv:3",
+        "data/group_coa.csv:29",
+        "data/tb_us.csv:24"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 6500; average to GBP",
+      "amount_gbp": 876369.33,
+      "unrounded_constant_gbp": "876369.32707355242566510172143974960876369327073552"
+    },
+    {
+      "entity": "US",
+      "account": "7100",
+      "source_refs": [
+        "data/fx_rates.csv:3",
+        "data/group_coa.csv:30",
+        "data/tb_us.csv:25"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 7100; average to GBP",
+      "amount_gbp": 191705.79,
+      "unrounded_constant_gbp": "191705.79029733959311424100156494522691705790297340"
+    },
+    {
+      "entity": "US",
+      "account": "8100",
+      "source_refs": [
+        "data/fx_rates.csv:3",
+        "data/group_coa.csv:32",
+        "data/tb_us.csv:26"
+      ],
+      "stage": "translated_normalization",
+      "reason": "US local account 8100; average to GBP",
+      "amount_gbp": 539906.1,
+      "unrounded_constant_gbp": "539906.10328638497652582159624413145539906103286385"
+    },
+    {
+      "entity": "UK",
+      "account": "1100",
+      "source_refs": [
+        "data/group_coa.csv:2",
+        "data/map_uk.csv:2",
+        "data/tb_uk.csv:2"
+      ],
+      "stage": "translated_normalization",
+      "reason": "UK local account 1200; closing to GBP",
+      "amount_gbp": 1240000.0,
+      "unrounded_constant_gbp": "1240000.00"
+    },
+    {
+      "entity": "UK",
+      "account": "1100",
+      "source_refs": [
+        "data/group_coa.csv:2",
+        "data/map_uk.csv:3",
+        "data/tb_uk.csv:3"
+      ],
+      "stage": "translated_normalization",
+      "reason": "UK local account 1210; closing to GBP",
+      "amount_gbp": 23010.0,
+      "unrounded_constant_gbp": "23010.00"
+    },
+    {
+      "entity": "UK",
+      "account": "1200",
+      "source_refs": [
+        "data/group_coa.csv:3",
+        "data/map_uk.csv:4",
+        "data/tb_uk.csv:4"
+      ],
+      "stage": "translated_normalization",
+      "reason": "UK local account 1100; closing to GBP",
+      "amount_gbp": 1985000.0,
+      "unrounded_constant_gbp": "1985000.00"
+    },
+    {
+      "entity": "UK",
+      "account": "1300",
+      "source_refs": [
+        "data/group_coa.csv:5",
+        "data/map_uk.csv:5",
+        "data/tb_uk.csv:5"
+      ],
+      "stage": "translated_normalization",
+      "reason": "UK local account 1001; closing to GBP",
+      "amount_gbp": 640000.0,
+      "unrounded_constant_gbp": "640000.00"
+    },
+    {
+      "entity": "UK",
+      "account": "1400",
+      "source_refs": [
+        "data/group_coa.csv:6",
+        "data/map_uk.csv:6",
+        "data/tb_uk.csv:6"
+      ],
+      "stage": "translated_normalization",
+      "reason": "UK local account 1103; closing to GBP",
+      "amount_gbp": 95000.0,
+      "unrounded_constant_gbp": "95000.00"
+    },
+    {
+      "entity": "UK",
+      "account": "1500",
+      "source_refs": [
+        "data/group_coa.csv:7",
+        "data/map_uk.csv:7",
+        "data/tb_uk.csv:7"
+      ],
+      "stage": "translated_normalization",
+      "reason": "UK local account 0030; closing to GBP",
+      "amount_gbp": 2900000.0,
+      "unrounded_constant_gbp": "2900000.00"
+    },
+    {
+      "entity": "UK",
+      "account": "1510",
+      "source_refs": [
+        "data/group_coa.csv:8",
+        "data/map_uk.csv:8",
+        "data/tb_uk.csv:8"
+      ],
+      "stage": "translated_normalization",
+      "reason": "UK local account 0031; closing to GBP",
+      "amount_gbp": -1060000.0,
+      "unrounded_constant_gbp": "-1060000.00"
+    },
+    {
+      "entity": "UK",
+      "account": "2100",
+      "source_refs": [
+        "data/group_coa.csv:12",
+        "data/map_uk.csv:9",
+        "data/tb_uk.csv:9"
+      ],
+      "stage": "translated_normalization",
+      "reason": "UK local account 2100; closing to GBP",
+      "amount_gbp": -1210000.0,
+      "unrounded_constant_gbp": "-1210000.00"
+    },
+    {
+      "entity": "UK",
+      "account": "2150",
+      "source_refs": [
+        "data/group_coa.csv:13",
+        "data/map_uk.csv:10",
+        "data/tb_uk.csv:10"
+      ],
+      "stage": "translated_normalization",
+      "reason": "UK local account 2150; closing to GBP",
+      "amount_gbp": -490707.72,
+      "unrounded_constant_gbp": "-490707.72"
+    },
+    {
+      "entity": "UK",
+      "account": "2200",
+      "source_refs": [
+        "data/group_coa.csv:14",
+        "data/map_uk.csv:11",
+        "data/tb_uk.csv:11"
+      ],
+      "stage": "translated_normalization",
+      "reason": "UK local account 2109; closing to GBP",
+      "amount_gbp": -41500.0,
+      "unrounded_constant_gbp": "-41500.00"
+    },
+    {
+      "entity": "UK",
+      "account": "2300",
+      "source_refs": [
+        "data/group_coa.csv:15",
+        "data/tb_uk.csv:12"
+      ],
+      "stage": "translated_normalization",
+      "reason": "UK local account 2310; closing to GBP",
+      "amount_gbp": -180000.0,
+      "unrounded_constant_gbp": "-180000.00"
+    },
+    {
+      "entity": "UK",
+      "account": "2400",
+      "source_refs": [
+        "data/group_coa.csv:16",
+        "data/map_uk.csv:13",
+        "data/tb_uk.csv:13"
+      ],
+      "stage": "translated_normalization",
+      "reason": "UK local account 2202; closing to GBP",
+      "amount_gbp": -215000.0,
+      "unrounded_constant_gbp": "-215000.00"
+    },
+    {
+      "entity": "UK",
+      "account": "4100",
+      "source_refs": [
+        "data/group_coa.csv:22",
+        "data/map_uk.csv:16",
+        "data/tb_uk.csv:16"
+      ],
+      "stage": "translated_normalization",
+      "reason": "UK local account 4000; average to GBP",
+      "amount_gbp": -9850000.0,
+      "unrounded_constant_gbp": "-9850000.00"
+    },
+    {
+      "entity": "UK",
+      "account": "5100",
+      "source_refs": [
+        "data/group_coa.csv:24",
+        "data/map_uk.csv:17",
+        "data/tb_uk.csv:17"
+      ],
+      "stage": "translated_normalization",
+      "reason": "UK local account 5000; average to GBP",
+      "amount_gbp": 5120000.0,
+      "unrounded_constant_gbp": "5120000.00"
+    },
+    {
+      "entity": "UK",
+      "account": "6100",
+      "source_refs": [
+        "data/group_coa.csv:25",
+        "data/map_uk.csv:18",
+        "data/tb_uk.csv:18"
+      ],
+      "stage": "translated_normalization",
+      "reason": "UK local account 7000; average to GBP",
+      "amount_gbp": 812500.0,
+      "unrounded_constant_gbp": "812500.00"
+    },
+    {
+      "entity": "UK",
+      "account": "6100",
+      "source_refs": [
+        "data/group_coa.csv:25",
+        "data/map_uk.csv:18",
+        "data/tb_uk.csv:19"
+      ],
+      "stage": "translated_normalization",
+      "reason": "UK local account 7000; average to GBP",
+      "amount_gbp": 812500.0,
+      "unrounded_constant_gbp": "812500.00"
+    },
+    {
+      "entity": "UK",
+      "account": "6200",
+      "source_refs": [
+        "data/group_coa.csv:26",
+        "data/map_uk.csv:19",
+        "data/tb_uk.csv:20"
+      ],
+      "stage": "translated_normalization",
+      "reason": "UK local account 7100; average to GBP",
+      "amount_gbp": 310000.0,
+      "unrounded_constant_gbp": "310000.00"
+    },
+    {
+      "entity": "UK",
+      "account": "6400",
+      "source_refs": [
+        "data/group_coa.csv:28",
+        "data/map_uk.csv:20",
+        "data/tb_uk.csv:21"
+      ],
+      "stage": "translated_normalization",
+      "reason": "UK local account 8000; average to GBP",
+      "amount_gbp": 290000.0,
+      "unrounded_constant_gbp": "290000.00"
+    },
+    {
+      "entity": "UK",
+      "account": "6300",
+      "source_refs": [
+        "data/group_coa.csv:27",
+        "data/map_uk.csv:21",
+        "data/tb_uk.csv:22"
+      ],
+      "stage": "translated_normalization",
+      "reason": "UK local account 8210; average to GBP",
+      "amount_gbp": 490707.72,
+      "unrounded_constant_gbp": "490707.72"
+    },
+    {
+      "entity": "UK",
+      "account": "6500",
+      "source_refs": [
+        "data/group_coa.csv:29",
+        "data/map_uk.csv:22",
+        "data/tb_uk.csv:23"
+      ],
+      "stage": "translated_normalization",
+      "reason": "UK local account 7500; average to GBP",
+      "amount_gbp": 640000.0,
+      "unrounded_constant_gbp": "640000.00"
+    },
+    {
+      "entity": "UK",
+      "account": "8100",
+      "source_refs": [
+        "data/group_coa.csv:32",
+        "data/map_uk.csv:24",
+        "data/tb_uk.csv:24"
+      ],
+      "stage": "translated_normalization",
+      "reason": "UK local account 9500; average to GBP",
+      "amount_gbp": 330000.0,
+      "unrounded_constant_gbp": "330000.00"
+    },
+    {
+      "entity": "IN",
+      "account": "1100",
+      "source_refs": [
+        "data/fx_rates.csv:11",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:2",
+        "data/map_in.csv:2",
+        "data/tb_in.csv:2"
+      ],
+      "stage": "translated_normalization",
+      "reason": "IN local account IN-BNK-01; closing to GBP",
+      "amount_gbp": 2656553.49,
+      "unrounded_constant_gbp": "2656553.4937593363873445147203823647352870280213262"
+    },
+    {
+      "entity": "IN",
+      "account": "1200",
+      "source_refs": [
+        "data/fx_rates.csv:11",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:3",
+        "data/map_in.csv:3",
+        "data/tb_in.csv:3"
+      ],
+      "stage": "translated_normalization",
+      "reason": "IN local account IN-AR; closing to GBP",
+      "amount_gbp": 2199812.72,
+      "unrounded_constant_gbp": "2199812.7176393101312747560491587300965885565369578"
+    },
+    {
+      "entity": "IN",
+      "account": "1300",
+      "source_refs": [
+        "data/fx_rates.csv:11",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:5",
+        "data/map_in.csv:4",
+        "data/tb_in.csv:4"
+      ],
+      "stage": "translated_normalization",
+      "reason": "IN local account IN-INV; closing to GBP",
+      "amount_gbp": 1472755.97,
+      "unrounded_constant_gbp": "1472755.9719788601726330993888435565900889488679633"
+    },
+    {
+      "entity": "IN",
+      "account": "1500",
+      "source_refs": [
+        "data/fx_rates.csv:11",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:7",
+        "data/map_in.csv:5",
+        "data/tb_in.csv:5"
+      ],
+      "stage": "translated_normalization",
+      "reason": "IN local account IN-PPE; closing to GBP",
+      "amount_gbp": 4847044.97,
+      "unrounded_constant_gbp": "4847044.9710696663909443777354344900433307177932969"
+    },
+    {
+      "entity": "IN",
+      "account": "1510",
+      "source_refs": [
+        "data/fx_rates.csv:11",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:8",
+        "data/map_in.csv:6",
+        "data/tb_in.csv:6"
+      ],
+      "stage": "translated_normalization",
+      "reason": "IN local account IN-ACD; closing to GBP",
+      "amount_gbp": -1314294.89,
+      "unrounded_constant_gbp": "-1314294.8863861980021599178090312751848262138631824"
+    },
+    {
+      "entity": "IN",
+      "account": "1400",
+      "source_refs": [
+        "data/fx_rates.csv:11",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:6",
+        "data/map_in.csv:7",
+        "data/tb_in.csv:7"
+      ],
+      "stage": "translated_normalization",
+      "reason": "IN local account IN-PRE; closing to GBP",
+      "amount_gbp": 223709.77,
+      "unrounded_constant_gbp": "223709.76789552306419743281855851492507680235969063"
+    },
+    {
+      "entity": "IN",
+      "account": "2100",
+      "source_refs": [
+        "data/fx_rates.csv:11",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:12",
+        "data/map_in.csv:8",
+        "data/tb_in.csv:8"
+      ],
+      "stage": "translated_normalization",
+      "reason": "IN local account IN-AP; closing to GBP",
+      "amount_gbp": -1565968.38,
+      "unrounded_constant_gbp": "-1565968.3752686614493820297299096044755376165178344"
+    },
+    {
+      "entity": "IN",
+      "account": "2200",
+      "source_refs": [
+        "data/fx_rates.csv:11",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:14",
+        "data/map_in.csv:9",
+        "data/tb_in.csv:9"
+      ],
+      "stage": "translated_normalization",
+      "reason": "IN local account IN-ACR; closing to GBP",
+      "amount_gbp": -382170.85,
+      "unrounded_constant_gbp": "-382170.85348818523467061439837079633033953736447149"
+    },
+    {
+      "entity": "IN",
+      "account": "2400",
+      "source_refs": [
+        "data/fx_rates.csv:11",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:16",
+        "data/map_in.csv:10",
+        "data/tb_in.csv:10"
+      ],
+      "stage": "translated_normalization",
+      "reason": "IN local account IN-TAX; closing to GBP",
+      "amount_gbp": -307600.93,
+      "unrounded_constant_gbp": "-307600.93085634421327147012551795802198060324457461"
+    },
+    {
+      "entity": "IN",
+      "account": "2500",
+      "source_refs": [
+        "data/fx_rates.csv:11",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:17",
+        "data/map_in.csv:11",
+        "data/tb_in.csv:11"
+      ],
+      "stage": "translated_normalization",
+      "reason": "IN local account IN-TL; closing to GBP",
+      "amount_gbp": -1118548.84,
+      "unrounded_constant_gbp": "-1118548.8394776153209871640927925746253840117984531"
+    },
+    {
+      "entity": "IN",
+      "account": "4100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:5",
+        "data/map_in.csv:14",
+        "data/tb_in.csv:14"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-07; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": -608116.76,
+      "unrounded_constant_gbp": "-608116.75841761618230700294456535654845730380233007"
+    },
+    {
+      "entity": "IN",
+      "account": "4100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:6",
+        "data/map_in.csv:14",
+        "data/tb_in.csv:14"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-08; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": -648657.88,
+      "unrounded_constant_gbp": "-648657.87564545726112746980753638031835445738915208"
+    },
+    {
+      "entity": "IN",
+      "account": "4100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:7",
+        "data/map_in.csv:14",
+        "data/tb_in.csv:14"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-09; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": -689198.99,
+      "unrounded_constant_gbp": "-689198.99287329833994793667050740408825161097597408"
+    },
+    {
+      "entity": "IN",
+      "account": "4100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:8",
+        "data/map_in.csv:14",
+        "data/tb_in.csv:14"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-10; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": -689198.99,
+      "unrounded_constant_gbp": "-689198.99287329833994793667050740408825161097597408"
+    },
+    {
+      "entity": "IN",
+      "account": "4100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:9",
+        "data/map_in.csv:14",
+        "data/tb_in.csv:14"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-11; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": -689198.99,
+      "unrounded_constant_gbp": "-689198.99287329833994793667050740408825161097597408"
+    },
+    {
+      "entity": "IN",
+      "account": "4100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:10",
+        "data/map_in.csv:14",
+        "data/tb_in.csv:14"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-12; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": -729740.11,
+      "unrounded_constant_gbp": "-729740.11010113941876840353347842785814876456279609"
+    },
+    {
+      "entity": "IN",
+      "account": "5100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:14",
+        "data/map_in.csv:15",
+        "data/tb_in.csv:15"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-07; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 349284.45,
+      "unrounded_constant_gbp": "349284.45391950037015802686289680662165396625717357"
+    },
+    {
+      "entity": "IN",
+      "account": "5100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:15",
+        "data/map_in.csv:15",
+        "data/tb_in.csv:15"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-08; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 372570.08,
+      "unrounded_constant_gbp": "372570.08418080039483522865375659372976423067431847"
+    },
+    {
+      "entity": "IN",
+      "account": "5100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:16",
+        "data/map_in.csv:15",
+        "data/tb_in.csv:15"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-09; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 395855.71,
+      "unrounded_constant_gbp": "395855.71444210041951243044461638083787449509146337"
+    },
+    {
+      "entity": "IN",
+      "account": "5100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:17",
+        "data/map_in.csv:15",
+        "data/tb_in.csv:15"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-10; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 395855.71,
+      "unrounded_constant_gbp": "395855.71444210041951243044461638083787449509146337"
+    },
+    {
+      "entity": "IN",
+      "account": "5100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:18",
+        "data/map_in.csv:15",
+        "data/tb_in.csv:15"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-11; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 395855.71,
+      "unrounded_constant_gbp": "395855.71444210041951243044461638083787449509146337"
+    },
+    {
+      "entity": "IN",
+      "account": "5100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:19",
+        "data/map_in.csv:15",
+        "data/tb_in.csv:15"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-12; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 419141.34,
+      "unrounded_constant_gbp": "419141.34470340044418963223547616794598475950860828"
+    },
+    {
+      "entity": "IN",
+      "account": "6100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:23",
+        "data/map_in.csv:16",
+        "data/tb_in.csv:16"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-07; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 91843.72,
+      "unrounded_constant_gbp": "91843.720950944320439959254785614490156022999894244"
+    },
+    {
+      "entity": "IN",
+      "account": "6100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:24",
+        "data/map_in.csv:16",
+        "data/tb_in.csv:16"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-08; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 97966.64,
+      "unrounded_constant_gbp": "97966.635681007275135956538437988789499757866553861"
+    },
+    {
+      "entity": "IN",
+      "account": "6100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:25",
+        "data/map_in.csv:16",
+        "data/tb_in.csv:16"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-09; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 104089.55,
+      "unrounded_constant_gbp": "104089.55041107022983195382209036308884349273321348"
+    },
+    {
+      "entity": "IN",
+      "account": "6100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:26",
+        "data/map_in.csv:16",
+        "data/tb_in.csv:16"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-10; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 104089.55,
+      "unrounded_constant_gbp": "104089.55041107022983195382209036308884349273321348"
+    },
+    {
+      "entity": "IN",
+      "account": "6100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:27",
+        "data/map_in.csv:16",
+        "data/tb_in.csv:16"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-11; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 104089.55,
+      "unrounded_constant_gbp": "104089.55041107022983195382209036308884349273321348"
+    },
+    {
+      "entity": "IN",
+      "account": "6100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:28",
+        "data/map_in.csv:16",
+        "data/tb_in.csv:16"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-12; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 110212.47,
+      "unrounded_constant_gbp": "110212.46514113318452795110574273738818722759987309"
+    },
+    {
+      "entity": "IN",
+      "account": "6200",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:32",
+        "data/map_in.csv:17",
+        "data/tb_in.csv:17"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-07; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 19482.0,
+      "unrounded_constant_gbp": "19482.001413836674032718629803009134275520030280597"
+    },
+    {
+      "entity": "IN",
+      "account": "6200",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:33",
+        "data/map_in.csv:17",
+        "data/tb_in.csv:17"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-08; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 20780.8,
+      "unrounded_constant_gbp": "20780.801508092452301566538456543076560554698965970"
+    },
+    {
+      "entity": "IN",
+      "account": "6200",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:34",
+        "data/map_in.csv:17",
+        "data/tb_in.csv:17"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-09; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 22079.6,
+      "unrounded_constant_gbp": "22079.601602348230570414447110077018845589367651344"
+    },
+    {
+      "entity": "IN",
+      "account": "6200",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:35",
+        "data/map_in.csv:17",
+        "data/tb_in.csv:17"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-10; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 22079.6,
+      "unrounded_constant_gbp": "22079.601602348230570414447110077018845589367651344"
+    },
+    {
+      "entity": "IN",
+      "account": "6200",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:36",
+        "data/map_in.csv:17",
+        "data/tb_in.csv:17"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-11; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 22079.6,
+      "unrounded_constant_gbp": "22079.601602348230570414447110077018845589367651344"
+    },
+    {
+      "entity": "IN",
+      "account": "6200",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:37",
+        "data/map_in.csv:17",
+        "data/tb_in.csv:17"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-12; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 23378.4,
+      "unrounded_constant_gbp": "23378.401696604008839262355763610961130624036336717"
+    },
+    {
+      "entity": "IN",
+      "account": "6400",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:41",
+        "data/map_in.csv:18",
+        "data/tb_in.csv:18"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-07; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 25048.29,
+      "unrounded_constant_gbp": "25048.287532075723756352524032440315497097181789339"
+    },
+    {
+      "entity": "IN",
+      "account": "6400",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:42",
+        "data/map_in.csv:18",
+        "data/tb_in.csv:18"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-08; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 26718.17,
+      "unrounded_constant_gbp": "26718.173367547438673442692301269669863570327241962"
+    },
+    {
+      "entity": "IN",
+      "account": "6400",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:43",
+        "data/map_in.csv:18",
+        "data/tb_in.csv:18"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-09; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 28388.06,
+      "unrounded_constant_gbp": "28388.059203019153590532860570099024230043472694585"
+    },
+    {
+      "entity": "IN",
+      "account": "6400",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:44",
+        "data/map_in.csv:18",
+        "data/tb_in.csv:18"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-10; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 28388.06,
+      "unrounded_constant_gbp": "28388.059203019153590532860570099024230043472694585"
+    },
+    {
+      "entity": "IN",
+      "account": "6400",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:45",
+        "data/map_in.csv:18",
+        "data/tb_in.csv:18"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-11; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 28388.06,
+      "unrounded_constant_gbp": "28388.059203019153590532860570099024230043472694585"
+    },
+    {
+      "entity": "IN",
+      "account": "6400",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:46",
+        "data/map_in.csv:18",
+        "data/tb_in.csv:18"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-12; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 30057.95,
+      "unrounded_constant_gbp": "30057.945038490868507623028838928378596516618147207"
+    },
+    {
+      "entity": "IN",
+      "account": "6500",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:50",
+        "data/map_in.csv:19",
+        "data/tb_in.csv:19"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-07; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 27831.43,
+      "unrounded_constant_gbp": "27831.430591195248618169471147155906107885757543710"
+    },
+    {
+      "entity": "IN",
+      "account": "6500",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:51",
+        "data/map_in.csv:19",
+        "data/tb_in.csv:19"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-08; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 29686.86,
+      "unrounded_constant_gbp": "29686.859297274931859380769223632966515078141379958"
+    },
+    {
+      "entity": "IN",
+      "account": "6500",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:52",
+        "data/map_in.csv:19",
+        "data/tb_in.csv:19"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-09; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 31542.29,
+      "unrounded_constant_gbp": "31542.288003354615100592067300110026922270525216205"
+    },
+    {
+      "entity": "IN",
+      "account": "6500",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:53",
+        "data/map_in.csv:19",
+        "data/tb_in.csv:19"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-10; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 31542.29,
+      "unrounded_constant_gbp": "31542.288003354615100592067300110026922270525216205"
+    },
+    {
+      "entity": "IN",
+      "account": "6500",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:54",
+        "data/map_in.csv:19",
+        "data/tb_in.csv:19"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-11; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 31542.29,
+      "unrounded_constant_gbp": "31542.288003354615100592067300110026922270525216205"
+    },
+    {
+      "entity": "IN",
+      "account": "6500",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:55",
+        "data/map_in.csv:19",
+        "data/tb_in.csv:19"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-12; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 33397.72,
+      "unrounded_constant_gbp": "33397.716709434298341803365376587087329462909052452"
+    },
+    {
+      "entity": "IN",
+      "account": "7100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:59",
+        "data/map_in.csv:20",
+        "data/tb_in.csv:20"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-07; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 8906.06,
+      "unrounded_constant_gbp": "8906.0577891824795578142307670898899545234424139873"
+    },
+    {
+      "entity": "IN",
+      "account": "7100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:60",
+        "data/map_in.csv:20",
+        "data/tb_in.csv:20"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-08; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 9499.79,
+      "unrounded_constant_gbp": "9499.7949751279781950018461515625492848250052415865"
+    },
+    {
+      "entity": "IN",
+      "account": "7100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:61",
+        "data/map_in.csv:20",
+        "data/tb_in.csv:20"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-09; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 10093.53,
+      "unrounded_constant_gbp": "10093.532161073476832189461536035208615126568069186"
+    },
+    {
+      "entity": "IN",
+      "account": "7100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:62",
+        "data/map_in.csv:20",
+        "data/tb_in.csv:20"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-10; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 10093.53,
+      "unrounded_constant_gbp": "10093.532161073476832189461536035208615126568069186"
+    },
+    {
+      "entity": "IN",
+      "account": "7100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:63",
+        "data/map_in.csv:20",
+        "data/tb_in.csv:20"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-11; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 10093.53,
+      "unrounded_constant_gbp": "10093.532161073476832189461536035208615126568069186"
+    },
+    {
+      "entity": "IN",
+      "account": "7100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:64",
+        "data/map_in.csv:20",
+        "data/tb_in.csv:20"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-12; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 10687.27,
+      "unrounded_constant_gbp": "10687.269347018975469377076920507867945428130896785"
+    },
+    {
+      "entity": "IN",
+      "account": "8100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:68",
+        "data/map_in.csv:21",
+        "data/tb_in.csv:21"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-07; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 27274.8,
+      "unrounded_constant_gbp": "27274.801979371343645806081724212787985728042392836"
+    },
+    {
+      "entity": "IN",
+      "account": "8100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:69",
+        "data/map_in.csv:21",
+        "data/tb_in.csv:21"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-08; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 29093.12,
+      "unrounded_constant_gbp": "29093.122111329433222193153839160307184776578552359"
+    },
+    {
+      "entity": "IN",
+      "account": "8100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:70",
+        "data/map_in.csv:21",
+        "data/tb_in.csv:21"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-09; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 30911.44,
+      "unrounded_constant_gbp": "30911.442243287522798580225954107826383825114711881"
+    },
+    {
+      "entity": "IN",
+      "account": "8100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:71",
+        "data/map_in.csv:21",
+        "data/tb_in.csv:21"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-10; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 30911.44,
+      "unrounded_constant_gbp": "30911.442243287522798580225954107826383825114711881"
+    },
+    {
+      "entity": "IN",
+      "account": "8100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:72",
+        "data/map_in.csv:21",
+        "data/tb_in.csv:21"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-11; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 30911.44,
+      "unrounded_constant_gbp": "30911.442243287522798580225954107826383825114711881"
+    },
+    {
+      "entity": "IN",
+      "account": "8100",
+      "source_refs": [
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/in_pl_monthly.csv:73",
+        "data/map_in.csv:21",
+        "data/tb_in.csv:21"
+      ],
+      "stage": "translated_post_acquisition_period",
+      "reason": "India 2024-12; acquisition 1 July; h2_average to GBP",
+      "amount_gbp": 32729.76,
+      "unrounded_constant_gbp": "32729.762375245612374967298069055345582873650871403"
+    },
+    {
+      "entity": "US",
+      "account": "6100",
+      "source_refs": [
+        "data/adjustments.json:7",
+        "data/fx_rates.csv:3",
+        "data/group_coa.csv:25"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-001; average to GBP",
+      "amount_gbp": 66510.17,
+      "unrounded_constant_gbp": "66510.172143974960876369327073552425665101721439750"
+    },
+    {
+      "entity": "US",
+      "account": "2200",
+      "source_refs": [
+        "data/adjustments.json:7",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:14"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-001; closing to GBP",
+      "amount_gbp": -67837.19,
+      "unrounded_constant_gbp": "-67837.190742218675179569034317637669592976855546688"
+    },
+    {
+      "entity": "US",
+      "account": "6400",
+      "source_refs": [
+        "data/adjustments.json:26",
+        "data/fx_rates.csv:3",
+        "data/group_coa.csv:28"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-002; average to GBP",
+      "amount_gbp": 32863.85,
+      "unrounded_constant_gbp": "32863.849765258215962441314553990610328638497652582"
+    },
+    {
+      "entity": "US",
+      "account": "1510",
+      "source_refs": [
+        "data/adjustments.json:26",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:8"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-002; closing to GBP",
+      "amount_gbp": -33519.55,
+      "unrounded_constant_gbp": "-33519.553072625698324022346368715083798882681564246"
+    },
+    {
+      "entity": "US",
+      "account": "6500",
+      "source_refs": [
+        "data/adjustments.json:45",
+        "data/fx_rates.csv:3",
+        "data/group_coa.csv:29"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-003; average to GBP",
+      "amount_gbp": 14084.51,
+      "unrounded_constant_gbp": "14084.507042253521126760563380281690140845070422535"
+    },
+    {
+      "entity": "US",
+      "account": "1400",
+      "source_refs": [
+        "data/adjustments.json:45",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:6"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-003; closing to GBP",
+      "amount_gbp": -14365.52,
+      "unrounded_constant_gbp": "-14365.522745411013567438148443735035913806863527534"
+    },
+    {
+      "entity": "US",
+      "account": "5100",
+      "source_refs": [
+        "data/adjustments.json:64",
+        "data/fx_rates.csv:3",
+        "data/group_coa.csv:24"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-004; average to GBP",
+      "amount_gbp": 50469.48,
+      "unrounded_constant_gbp": "50469.483568075117370892018779342723004694835680751"
+    },
+    {
+      "entity": "US",
+      "account": "1300",
+      "source_refs": [
+        "data/adjustments.json:64",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:5"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-004; closing to GBP",
+      "amount_gbp": -51476.46,
+      "unrounded_constant_gbp": "-51476.456504389465283320031923383878691141260973663"
+    },
+    {
+      "entity": "US",
+      "account": "7100",
+      "source_refs": [
+        "data/adjustments.json:83",
+        "data/fx_rates.csv:3",
+        "data/group_coa.csv:30"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-005; average to GBP",
+      "amount_gbp": 24452.27,
+      "unrounded_constant_gbp": "24452.269170579029733959311424100156494522691705790"
+    },
+    {
+      "entity": "US",
+      "account": "2200",
+      "source_refs": [
+        "data/adjustments.json:83",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:14"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-005; closing to GBP",
+      "amount_gbp": -24940.14,
+      "unrounded_constant_gbp": "-24940.143655227454110135674381484437350359138068635"
+    },
+    {
+      "entity": "UK",
+      "account": "6500",
+      "source_refs": [
+        "data/adjustments.json:123",
+        "data/map_uk.csv:22"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-007; average to GBP",
+      "amount_gbp": 6800.0,
+      "unrounded_constant_gbp": "6800.00"
+    },
+    {
+      "entity": "UK",
+      "account": "2200",
+      "source_refs": [
+        "data/adjustments.json:123",
+        "data/map_uk.csv:11"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-007; closing to GBP",
+      "amount_gbp": -6800.0,
+      "unrounded_constant_gbp": "-6800.00"
+    },
+    {
+      "entity": "UK",
+      "account": "6400",
+      "source_refs": [
+        "data/adjustments.json:142",
+        "data/map_uk.csv:20"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-008; average to GBP",
+      "amount_gbp": 22000.0,
+      "unrounded_constant_gbp": "22000.00"
+    },
+    {
+      "entity": "UK",
+      "account": "1510",
+      "source_refs": [
+        "data/adjustments.json:142",
+        "data/map_uk.csv:8"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-008; closing to GBP",
+      "amount_gbp": -22000.0,
+      "unrounded_constant_gbp": "-22000.00"
+    },
+    {
+      "entity": "UK",
+      "account": "1400",
+      "source_refs": [
+        "data/adjustments.json:180",
+        "data/map_uk.csv:6"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-010; closing to GBP",
+      "amount_gbp": 26000.0,
+      "unrounded_constant_gbp": "26000.00"
+    },
+    {
+      "entity": "UK",
+      "account": "6200",
+      "source_refs": [
+        "data/adjustments.json:180",
+        "data/map_uk.csv:19"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-010; average to GBP",
+      "amount_gbp": -26000.0,
+      "unrounded_constant_gbp": "-26000.00"
+    },
+    {
+      "entity": "UK",
+      "account": "6500",
+      "source_refs": [
+        "data/adjustments.json:199",
+        "data/map_uk.csv:22"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-011; average to GBP",
+      "amount_gbp": 9400.0,
+      "unrounded_constant_gbp": "9400.00"
+    },
+    {
+      "entity": "UK",
+      "account": "1200",
+      "source_refs": [
+        "data/adjustments.json:199",
+        "data/map_uk.csv:4"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-011; closing to GBP",
+      "amount_gbp": -9400.0,
+      "unrounded_constant_gbp": "-9400.00"
+    },
+    {
+      "entity": "IN",
+      "account": "6500",
+      "source_refs": [
+        "data/adjustments.json:218",
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/map_in.csv:19"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-012; h2_average to GBP",
+      "amount_gbp": 17162.72,
+      "unrounded_constant_gbp": "17162.715531237069981204507207412808766529550485288"
+    },
+    {
+      "entity": "IN",
+      "account": "2200",
+      "source_refs": [
+        "data/adjustments.json:218",
+        "data/fx_rates.csv:11",
+        "data/fx_rates.csv:6",
+        "data/map_in.csv:9"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-012; closing to GBP",
+      "amount_gbp": -17244.29,
+      "unrounded_constant_gbp": "-17244.294608613236198552113097218858808003515226152"
+    },
+    {
+      "entity": "IN",
+      "account": "6100",
+      "source_refs": [
+        "data/adjustments.json:237",
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/map_in.csv:16"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-013; h2_average to GBP",
+      "amount_gbp": 22265.14,
+      "unrounded_constant_gbp": "22265.144472956198894535576917724724886308606034968"
+    },
+    {
+      "entity": "IN",
+      "account": "2200",
+      "source_refs": [
+        "data/adjustments.json:237",
+        "data/fx_rates.csv:11",
+        "data/fx_rates.csv:6",
+        "data/map_in.csv:9"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-013; closing to GBP",
+      "amount_gbp": -22370.98,
+      "unrounded_constant_gbp": "-22370.976789552306419743281855851492507680235969063"
+    },
+    {
+      "entity": "US",
+      "account": "6500",
+      "source_refs": [
+        "data/adjustments.json:256",
+        "data/fx_rates.csv:3",
+        "data/group_coa.csv:29"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-014; average to GBP",
+      "amount_gbp": 37558.69,
+      "unrounded_constant_gbp": "37558.685446009389671361502347417840375586854460094"
+    },
+    {
+      "entity": "US",
+      "account": "2200",
+      "source_refs": [
+        "data/adjustments.json:256",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:14"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-014; closing to GBP",
+      "amount_gbp": -38308.06,
+      "unrounded_constant_gbp": "-38308.060654429369513168395849960095770151636073424"
+    },
+    {
+      "entity": "IN",
+      "account": "5100",
+      "source_refs": [
+        "data/adjustments.json:275",
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/map_in.csv:15"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-015; h2_average to GBP",
+      "amount_gbp": 10204.86,
+      "unrounded_constant_gbp": "10204.857883438257826662139420623832239558111099360"
+    },
+    {
+      "entity": "IN",
+      "account": "6500",
+      "source_refs": [
+        "data/adjustments.json:275",
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/map_in.csv:19"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-015; h2_average to GBP",
+      "amount_gbp": -10204.86,
+      "unrounded_constant_gbp": "-10204.857883438257826662139420623832239558111099360"
+    },
+    {
+      "entity": "IN",
+      "account": "7100",
+      "source_refs": [
+        "data/adjustments.json:332",
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:9",
+        "data/map_in.csv:20"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-018; h2_average to GBP",
+      "amount_gbp": 25048.29,
+      "unrounded_constant_gbp": "25048.287532075723756352524032440315497097181789339"
+    },
+    {
+      "entity": "IN",
+      "account": "2200",
+      "source_refs": [
+        "data/adjustments.json:332",
+        "data/fx_rates.csv:11",
+        "data/fx_rates.csv:6",
+        "data/map_in.csv:9"
+      ],
+      "stage": "translated_manual_journal",
+      "reason": "JE-018; closing to GBP",
+      "amount_gbp": -25167.35,
+      "unrounded_constant_gbp": "-25167.348888246344722211192087832929071140265465195"
+    },
+    {
+      "entity": "UK",
+      "account": "1100",
+      "source_refs": [
+        "data/map_uk.csv:3",
+        "data/tb_uk.csv:3"
+      ],
+      "stage": "translated_monetary_remeasurement",
+      "reason": "Missing SGD/GBP closing rate at 2024-12-31; cannot remeasure 40000.00 SGD.",
+      "amount_gbp": null,
+      "constant_component_gbp": 0.0,
+      "unresolved_adjustments": {
+        "UK_SGD_CLOSING_REMEASUREMENT": "1"
+      },
+      "interpretation": "Constant component is not a final valuation; add unresolved adjustments.",
+      "unrounded_constant_gbp": "0"
+    },
+    {
+      "entity": "UK",
+      "account": "7300",
+      "source_refs": [
+        "data/map_uk.csv:3",
+        "data/tb_uk.csv:3"
+      ],
+      "stage": "translated_monetary_remeasurement",
+      "reason": "Missing SGD/GBP closing rate at 2024-12-31; cannot remeasure 40000.00 SGD.",
+      "amount_gbp": null,
+      "constant_component_gbp": -0.0,
+      "unresolved_adjustments": {
+        "UK_SGD_CLOSING_REMEASUREMENT": "-1"
+      },
+      "interpretation": "Constant component is not a final valuation; add unresolved adjustments.",
+      "unrounded_constant_gbp": "-0"
+    },
+    {
+      "entity": "UK",
+      "account": "6300",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/intercompany.csv:6"
+      ],
+      "stage": "translated_item_in_transit",
+      "reason": "Record missing invoice INV-US-2291 at closing rate; average to GBP",
+      "amount_gbp": 8108.54,
+      "unrounded_constant_gbp": "8108.5395051875498802873104549082202713487629688747"
+    },
+    {
+      "entity": "UK",
+      "account": "2150",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/intercompany.csv:6"
+      ],
+      "stage": "translated_item_in_transit",
+      "reason": "Payable for INV-US-2291; closing to GBP",
+      "amount_gbp": -8108.54,
+      "unrounded_constant_gbp": "-8108.5395051875498802873104549082202713487629688747"
+    },
+    {
+      "entity": "UK",
+      "account": "7300",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/intercompany.csv:10",
+        "data/intercompany.csv:2",
+        "data/intercompany.csv:3",
+        "data/intercompany.csv:4",
+        "data/intercompany.csv:5",
+        "data/intercompany.csv:6",
+        "data/intercompany.csv:7",
+        "data/intercompany.csv:8",
+        "data/intercompany.csv:9"
+      ],
+      "stage": "translated_monetary_remeasurement",
+      "reason": "Remeasure previously booked USD payable at closing rate; average to GBP",
+      "amount_gbp": 11957.88,
+      "unrounded_constant_gbp": "11957.88255387071029529130087789305666400638467678"
+    },
+    {
+      "entity": "UK",
+      "account": "2150",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/intercompany.csv:10",
+        "data/intercompany.csv:2",
+        "data/intercompany.csv:3",
+        "data/intercompany.csv:4",
+        "data/intercompany.csv:5",
+        "data/intercompany.csv:6",
+        "data/intercompany.csv:7",
+        "data/intercompany.csv:8",
+        "data/intercompany.csv:9"
+      ],
+      "stage": "translated_monetary_remeasurement",
+      "reason": "Closing USD payable; closing to GBP",
+      "amount_gbp": -11957.88,
+      "unrounded_constant_gbp": "-11957.88255387071029529130087789305666400638467678"
+    },
+    {
+      "entity": "GROUP",
+      "account": "1250",
+      "source_refs": [
+        "data/fx_rates.csv:3",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:13",
+        "data/group_coa.csv:23",
+        "data/group_coa.csv:27",
+        "data/group_coa.csv:4",
+        "data/intercompany.csv:10",
+        "data/intercompany.csv:2",
+        "data/intercompany.csv:3",
+        "data/intercompany.csv:4",
+        "data/intercompany.csv:5",
+        "data/intercompany.csv:6",
+        "data/intercompany.csv:7",
+        "data/intercompany.csv:8",
+        "data/intercompany.csv:9",
+        "data/map_uk.csv:10",
+        "data/map_uk.csv:21",
+        "data/tb_uk.csv:10",
+        "data/tb_uk.csv:22",
+        "data/tb_us.csv:19",
+        "data/tb_us.csv:4"
+      ],
+      "stage": "intercompany_elimination",
+      "reason": "Eliminate reciprocal closing balances",
+      "amount_gbp": -510774.14,
+      "unrounded_constant_gbp": "-510774.14205905826017557861133280127693535514764565"
+    },
+    {
+      "entity": "GROUP",
+      "account": "2150",
+      "source_refs": [
+        "data/fx_rates.csv:3",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:13",
+        "data/group_coa.csv:23",
+        "data/group_coa.csv:27",
+        "data/group_coa.csv:4",
+        "data/intercompany.csv:10",
+        "data/intercompany.csv:2",
+        "data/intercompany.csv:3",
+        "data/intercompany.csv:4",
+        "data/intercompany.csv:5",
+        "data/intercompany.csv:6",
+        "data/intercompany.csv:7",
+        "data/intercompany.csv:8",
+        "data/intercompany.csv:9",
+        "data/map_uk.csv:10",
+        "data/map_uk.csv:21",
+        "data/tb_uk.csv:10",
+        "data/tb_uk.csv:22",
+        "data/tb_us.csv:19",
+        "data/tb_us.csv:4"
+      ],
+      "stage": "intercompany_elimination",
+      "reason": "Eliminate reciprocal closing balances",
+      "amount_gbp": 510774.14,
+      "unrounded_constant_gbp": "510774.14205905826017557861133280127693535514764565"
+    },
+    {
+      "entity": "GROUP",
+      "account": "4200",
+      "source_refs": [
+        "data/fx_rates.csv:3",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:13",
+        "data/group_coa.csv:23",
+        "data/group_coa.csv:27",
+        "data/group_coa.csv:4",
+        "data/intercompany.csv:10",
+        "data/intercompany.csv:2",
+        "data/intercompany.csv:3",
+        "data/intercompany.csv:4",
+        "data/intercompany.csv:5",
+        "data/intercompany.csv:6",
+        "data/intercompany.csv:7",
+        "data/intercompany.csv:8",
+        "data/intercompany.csv:9",
+        "data/map_uk.csv:10",
+        "data/map_uk.csv:21",
+        "data/tb_uk.csv:10",
+        "data/tb_uk.csv:22",
+        "data/tb_us.csv:19",
+        "data/tb_us.csv:4"
+      ],
+      "stage": "intercompany_elimination",
+      "reason": "Eliminate all internal management fees",
+      "amount_gbp": 500782.47,
+      "unrounded_constant_gbp": "500782.47261345852895148669796557120500782472613459"
+    },
+    {
+      "entity": "GROUP",
+      "account": "6300",
+      "source_refs": [
+        "data/fx_rates.csv:3",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:13",
+        "data/group_coa.csv:23",
+        "data/group_coa.csv:27",
+        "data/group_coa.csv:4",
+        "data/intercompany.csv:10",
+        "data/intercompany.csv:2",
+        "data/intercompany.csv:3",
+        "data/intercompany.csv:4",
+        "data/intercompany.csv:5",
+        "data/intercompany.csv:6",
+        "data/intercompany.csv:7",
+        "data/intercompany.csv:8",
+        "data/intercompany.csv:9",
+        "data/map_uk.csv:10",
+        "data/map_uk.csv:21",
+        "data/tb_uk.csv:10",
+        "data/tb_uk.csv:22",
+        "data/tb_us.csv:19",
+        "data/tb_us.csv:4"
+      ],
+      "stage": "intercompany_elimination",
+      "reason": "Eliminate all internal management fees",
+      "amount_gbp": -498816.26,
+      "unrounded_constant_gbp": "-498816.25950518754988028731045490822027134876296887"
+    },
+    {
+      "entity": "GROUP",
+      "account": "7300",
+      "source_refs": [
+        "data/fx_rates.csv:3",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:13",
+        "data/group_coa.csv:23",
+        "data/group_coa.csv:27",
+        "data/group_coa.csv:4",
+        "data/intercompany.csv:10",
+        "data/intercompany.csv:2",
+        "data/intercompany.csv:3",
+        "data/intercompany.csv:4",
+        "data/intercompany.csv:5",
+        "data/intercompany.csv:6",
+        "data/intercompany.csv:7",
+        "data/intercompany.csv:8",
+        "data/intercompany.csv:9",
+        "data/map_uk.csv:10",
+        "data/map_uk.csv:21",
+        "data/tb_uk.csv:10",
+        "data/tb_uk.csv:22",
+        "data/tb_us.csv:19",
+        "data/tb_us.csv:4"
+      ],
+      "stage": "intercompany_elimination",
+      "reason": "Income/expense translation residual to group FX",
+      "amount_gbp": -1966.21,
+      "unrounded_constant_gbp": "-1966.21310827097907119938751066298473647596316572"
+    },
+    {
+      "entity": "GROUP",
+      "account": "1600",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:18",
+        "data/group_coa.csv:19",
+        "data/group_coa.csv:9",
+        "data/map_uk.csv:14",
+        "data/map_uk.csv:15",
+        "data/tb_uk.csv:14",
+        "data/tb_uk.csv:15",
+        "data/tb_us.csv:9"
+      ],
+      "stage": "investment_elimination",
+      "reason": "Eliminate parent investment in UK; subsidiary equity handled in equity bridge",
+      "amount_gbp": -1013567.44,
+      "unrounded_constant_gbp": "-1013567.4381484437350359138068635275339185953711093"
+    },
+    {
+      "entity": "GROUP",
+      "account": "1610",
+      "source_refs": [
+        "data/acquisition_note.md:11",
+        "data/acquisition_note.md:12",
+        "data/acquisition_note.md:13",
+        "data/acquisition_note.md:14",
+        "data/acquisition_note.md:3",
+        "data/acquisition_note.md:4",
+        "data/acquisition_note.md:5",
+        "data/fx_rates.csv:6",
+        "data/group_coa.csv:10",
+        "data/group_coa.csv:18",
+        "data/group_coa.csv:19",
+        "data/in_pl_monthly.csv:11",
+        "data/in_pl_monthly.csv:12",
+        "data/in_pl_monthly.csv:13",
+        "data/in_pl_monthly.csv:2",
+        "data/in_pl_monthly.csv:20",
+        "data/in_pl_monthly.csv:21",
+        "data/in_pl_monthly.csv:22",
+        "data/in_pl_monthly.csv:29",
+        "data/in_pl_monthly.csv:3",
+        "data/in_pl_monthly.csv:30",
+        "data/in_pl_monthly.csv:31",
+        "data/in_pl_monthly.csv:38",
+        "data/in_pl_monthly.csv:39",
+        "data/in_pl_monthly.csv:4",
+        "data/in_pl_monthly.csv:40",
+        "data/in_pl_monthly.csv:47",
+        "data/in_pl_monthly.csv:48",
+        "data/in_pl_monthly.csv:49",
+        "data/in_pl_monthly.csv:56",
+        "data/in_pl_monthly.csv:57",
+        "data/in_pl_monthly.csv:58",
+        "data/in_pl_monthly.csv:65",
+        "data/in_pl_monthly.csv:66",
+        "data/in_pl_monthly.csv:67",
+        "data/map_in.csv:12",
+        "data/map_in.csv:13",
+        "data/tb_in.csv:12",
+        "data/tb_in.csv:13",
+        "data/tb_us.csv:10"
+      ],
+      "stage": "investment_elimination",
+      "reason": "Eliminate parent investment in IN; subsidiary equity handled in equity bridge",
+      "amount_gbp": -6603649.98,
+      "unrounded_constant_gbp": "-6603649.9840383080606544293695131683958499600957702"
+    },
+    {
+      "entity": "GROUP",
+      "account": "1700",
+      "source_refs": [
+        "data/acquisition_note.md:11",
+        "data/acquisition_note.md:12",
+        "data/acquisition_note.md:13",
+        "data/acquisition_note.md:14",
+        "data/acquisition_note.md:3",
+        "data/acquisition_note.md:4",
+        "data/acquisition_note.md:5",
+        "data/fx_rates.csv:11",
+        "data/fx_rates.csv:6"
+      ],
+      "stage": "acquisition",
+      "reason": "Proportionate NCI goodwill in INR, translated at closing rate",
+      "amount_gbp": 1375815.07,
+      "unrounded_constant_gbp": "1375815.0725574668448142118341348667892223345120973"
+    },
+    {
+      "entity": "GROUP",
+      "account": "3100",
+      "source_refs": [
+        "data/prior_year_group.csv:2",
+        "data/prior_year_group.csv:3",
+        "data/prior_year_group.csv:4",
+        "data/prior_year_group.csv:5"
+      ],
+      "stage": "opening_group_equity",
+      "reason": "Supplied opening group equity in GBP",
+      "amount_gbp": -1250000.0,
+      "unrounded_constant_gbp": "-1250000.00"
+    },
+    {
+      "entity": "GROUP",
+      "account": "3200",
+      "source_refs": [
+        "data/prior_year_group.csv:2",
+        "data/prior_year_group.csv:3",
+        "data/prior_year_group.csv:4",
+        "data/prior_year_group.csv:5"
+      ],
+      "stage": "opening_group_equity",
+      "reason": "Supplied opening group equity in GBP",
+      "amount_gbp": -12604747.93,
+      "unrounded_constant_gbp": "-12604747.93"
+    },
+    {
+      "entity": "GROUP",
+      "account": "3300",
+      "source_refs": [
+        "data/prior_year_group.csv:2",
+        "data/prior_year_group.csv:3",
+        "data/prior_year_group.csv:4",
+        "data/prior_year_group.csv:5"
+      ],
+      "stage": "opening_group_equity",
+      "reason": "Supplied opening group equity in GBP",
+      "amount_gbp": -412350.0,
+      "unrounded_constant_gbp": "-412350.00"
+    },
+    {
+      "entity": "GROUP",
+      "account": "3400",
+      "source_refs": [
+        "data/acquisition_note.md:11",
+        "data/acquisition_note.md:12",
+        "data/acquisition_note.md:13",
+        "data/acquisition_note.md:14",
+        "data/acquisition_note.md:3",
+        "data/acquisition_note.md:4",
+        "data/acquisition_note.md:5",
+        "data/adjustments.json:218",
+        "data/adjustments.json:237",
+        "data/adjustments.json:275",
+        "data/adjustments.json:332",
+        "data/fx_rates.csv:10",
+        "data/fx_rates.csv:11",
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:5",
+        "data/fx_rates.csv:6",
+        "data/fx_rates.csv:9",
+        "data/group_coa.csv:12",
+        "data/group_coa.csv:14",
+        "data/group_coa.csv:16",
+        "data/group_coa.csv:17",
+        "data/group_coa.csv:18",
+        "data/group_coa.csv:19",
+        "data/group_coa.csv:2",
+        "data/group_coa.csv:3",
+        "data/group_coa.csv:5",
+        "data/group_coa.csv:6",
+        "data/group_coa.csv:7",
+        "data/group_coa.csv:8",
+        "data/in_pl_monthly.csv:10",
+        "data/in_pl_monthly.csv:11",
+        "data/in_pl_monthly.csv:12",
+        "data/in_pl_monthly.csv:13",
+        "data/in_pl_monthly.csv:14",
+        "data/in_pl_monthly.csv:15",
+        "data/in_pl_monthly.csv:16",
+        "data/in_pl_monthly.csv:17",
+        "data/in_pl_monthly.csv:18",
+        "data/in_pl_monthly.csv:19",
+        "data/in_pl_monthly.csv:2",
+        "data/in_pl_monthly.csv:20",
+        "data/in_pl_monthly.csv:21",
+        "data/in_pl_monthly.csv:22",
+        "data/in_pl_monthly.csv:23",
+        "data/in_pl_monthly.csv:24",
+        "data/in_pl_monthly.csv:25",
+        "data/in_pl_monthly.csv:26",
+        "data/in_pl_monthly.csv:27",
+        "data/in_pl_monthly.csv:28",
+        "data/in_pl_monthly.csv:29",
+        "data/in_pl_monthly.csv:3",
+        "data/in_pl_monthly.csv:30",
+        "data/in_pl_monthly.csv:31",
+        "data/in_pl_monthly.csv:32",
+        "data/in_pl_monthly.csv:33",
+        "data/in_pl_monthly.csv:34",
+        "data/in_pl_monthly.csv:35",
+        "data/in_pl_monthly.csv:36",
+        "data/in_pl_monthly.csv:37",
+        "data/in_pl_monthly.csv:38",
+        "data/in_pl_monthly.csv:39",
+        "data/in_pl_monthly.csv:4",
+        "data/in_pl_monthly.csv:40",
+        "data/in_pl_monthly.csv:41",
+        "data/in_pl_monthly.csv:42",
+        "data/in_pl_monthly.csv:43",
+        "data/in_pl_monthly.csv:44",
+        "data/in_pl_monthly.csv:45",
+        "data/in_pl_monthly.csv:46",
+        "data/in_pl_monthly.csv:47",
+        "data/in_pl_monthly.csv:48",
+        "data/in_pl_monthly.csv:49",
+        "data/in_pl_monthly.csv:5",
+        "data/in_pl_monthly.csv:50",
+        "data/in_pl_monthly.csv:51",
+        "data/in_pl_monthly.csv:52",
+        "data/in_pl_monthly.csv:53",
+        "data/in_pl_monthly.csv:54",
+        "data/in_pl_monthly.csv:55",
+        "data/in_pl_monthly.csv:56",
+        "data/in_pl_monthly.csv:57",
+        "data/in_pl_monthly.csv:58",
+        "data/in_pl_monthly.csv:59",
+        "data/in_pl_monthly.csv:6",
+        "data/in_pl_monthly.csv:60",
+        "data/in_pl_monthly.csv:61",
+        "data/in_pl_monthly.csv:62",
+        "data/in_pl_monthly.csv:63",
+        "data/in_pl_monthly.csv:64",
+        "data/in_pl_monthly.csv:65",
+        "data/in_pl_monthly.csv:66",
+        "data/in_pl_monthly.csv:67",
+        "data/in_pl_monthly.csv:68",
+        "data/in_pl_monthly.csv:69",
+        "data/in_pl_monthly.csv:7",
+        "data/in_pl_monthly.csv:70",
+        "data/in_pl_monthly.csv:71",
+        "data/in_pl_monthly.csv:72",
+        "data/in_pl_monthly.csv:73",
+        "data/in_pl_monthly.csv:8",
+        "data/in_pl_monthly.csv:9",
+        "data/map_in.csv:10",
+        "data/map_in.csv:11",
+        "data/map_in.csv:12",
+        "data/map_in.csv:13",
+        "data/map_in.csv:14",
+        "data/map_in.csv:15",
+        "data/map_in.csv:16",
+        "data/map_in.csv:17",
+        "data/map_in.csv:18",
+        "data/map_in.csv:19",
+        "data/map_in.csv:2",
+        "data/map_in.csv:20",
+        "data/map_in.csv:21",
+        "data/map_in.csv:3",
+        "data/map_in.csv:4",
+        "data/map_in.csv:5",
+        "data/map_in.csv:6",
+        "data/map_in.csv:7",
+        "data/map_in.csv:8",
+        "data/map_in.csv:9",
+        "data/tb_in.csv:10",
+        "data/tb_in.csv:11",
+        "data/tb_in.csv:12",
+        "data/tb_in.csv:13",
+        "data/tb_in.csv:14",
+        "data/tb_in.csv:15",
+        "data/tb_in.csv:16",
+        "data/tb_in.csv:17",
+        "data/tb_in.csv:18",
+        "data/tb_in.csv:19",
+        "data/tb_in.csv:2",
+        "data/tb_in.csv:20",
+        "data/tb_in.csv:21",
+        "data/tb_in.csv:3",
+        "data/tb_in.csv:4",
+        "data/tb_in.csv:5",
+        "data/tb_in.csv:6",
+        "data/tb_in.csv:7",
+        "data/tb_in.csv:8",
+        "data/tb_in.csv:9"
+      ],
+      "stage": "acquisition_nci",
+      "reason": "20% of acquisition net assets at acquisition spot rate",
+      "amount_gbp": -1285958.29,
+      "unrounded_constant_gbp": "-1285958.2885772905740822219538400720250443221740889"
+    },
+    {
+      "entity": "GROUP",
+      "account": "3300",
+      "source_refs": [
+        "data/acquisition_note.md:11",
+        "data/acquisition_note.md:12",
+        "data/acquisition_note.md:13",
+        "data/acquisition_note.md:14",
+        "data/acquisition_note.md:3",
+        "data/acquisition_note.md:4",
+        "data/acquisition_note.md:5",
+        "data/adjustments.json:123",
+        "data/adjustments.json:142",
+        "data/adjustments.json:180",
+        "data/adjustments.json:199",
+        "data/adjustments.json:218",
+        "data/adjustments.json:237",
+        "data/adjustments.json:256",
+        "data/adjustments.json:26",
+        "data/adjustments.json:275",
+        "data/adjustments.json:332",
+        "data/adjustments.json:45",
+        "data/adjustments.json:64",
+        "data/adjustments.json:7",
+        "data/adjustments.json:83",
+        "data/fx_rates.csv:10",
+        "data/fx_rates.csv:11",
+        "data/fx_rates.csv:3",
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:5",
+        "data/fx_rates.csv:6",
+        "data/fx_rates.csv:9",
+        "data/group_coa.csv:10",
+        "data/group_coa.csv:12",
+        "data/group_coa.csv:13",
+        "data/group_coa.csv:14",
+        "data/group_coa.csv:15",
+        "data/group_coa.csv:16",
+        "data/group_coa.csv:17",
+        "data/group_coa.csv:18",
+        "data/group_coa.csv:19",
+        "data/group_coa.csv:2",
+        "data/group_coa.csv:22",
+        "data/group_coa.csv:23",
+        "data/group_coa.csv:24",
+        "data/group_coa.csv:25",
+        "data/group_coa.csv:26",
+        "data/group_coa.csv:27",
+        "data/group_coa.csv:28",
+        "data/group_coa.csv:29",
+        "data/group_coa.csv:3",
+        "data/group_coa.csv:30",
+        "data/group_coa.csv:32",
+        "data/group_coa.csv:4",
+        "data/group_coa.csv:5",
+        "data/group_coa.csv:6",
+        "data/group_coa.csv:7",
+        "data/group_coa.csv:8",
+        "data/group_coa.csv:9",
+        "data/in_pl_monthly.csv:10",
+        "data/in_pl_monthly.csv:11",
+        "data/in_pl_monthly.csv:12",
+        "data/in_pl_monthly.csv:13",
+        "data/in_pl_monthly.csv:14",
+        "data/in_pl_monthly.csv:15",
+        "data/in_pl_monthly.csv:16",
+        "data/in_pl_monthly.csv:17",
+        "data/in_pl_monthly.csv:18",
+        "data/in_pl_monthly.csv:19",
+        "data/in_pl_monthly.csv:2",
+        "data/in_pl_monthly.csv:20",
+        "data/in_pl_monthly.csv:21",
+        "data/in_pl_monthly.csv:22",
+        "data/in_pl_monthly.csv:23",
+        "data/in_pl_monthly.csv:24",
+        "data/in_pl_monthly.csv:25",
+        "data/in_pl_monthly.csv:26",
+        "data/in_pl_monthly.csv:27",
+        "data/in_pl_monthly.csv:28",
+        "data/in_pl_monthly.csv:29",
+        "data/in_pl_monthly.csv:3",
+        "data/in_pl_monthly.csv:30",
+        "data/in_pl_monthly.csv:31",
+        "data/in_pl_monthly.csv:32",
+        "data/in_pl_monthly.csv:33",
+        "data/in_pl_monthly.csv:34",
+        "data/in_pl_monthly.csv:35",
+        "data/in_pl_monthly.csv:36",
+        "data/in_pl_monthly.csv:37",
+        "data/in_pl_monthly.csv:38",
+        "data/in_pl_monthly.csv:39",
+        "data/in_pl_monthly.csv:4",
+        "data/in_pl_monthly.csv:40",
+        "data/in_pl_monthly.csv:41",
+        "data/in_pl_monthly.csv:42",
+        "data/in_pl_monthly.csv:43",
+        "data/in_pl_monthly.csv:44",
+        "data/in_pl_monthly.csv:45",
+        "data/in_pl_monthly.csv:46",
+        "data/in_pl_monthly.csv:47",
+        "data/in_pl_monthly.csv:48",
+        "data/in_pl_monthly.csv:49",
+        "data/in_pl_monthly.csv:5",
+        "data/in_pl_monthly.csv:50",
+        "data/in_pl_monthly.csv:51",
+        "data/in_pl_monthly.csv:52",
+        "data/in_pl_monthly.csv:53",
+        "data/in_pl_monthly.csv:54",
+        "data/in_pl_monthly.csv:55",
+        "data/in_pl_monthly.csv:56",
+        "data/in_pl_monthly.csv:57",
+        "data/in_pl_monthly.csv:58",
+        "data/in_pl_monthly.csv:59",
+        "data/in_pl_monthly.csv:6",
+        "data/in_pl_monthly.csv:60",
+        "data/in_pl_monthly.csv:61",
+        "data/in_pl_monthly.csv:62",
+        "data/in_pl_monthly.csv:63",
+        "data/in_pl_monthly.csv:64",
+        "data/in_pl_monthly.csv:65",
+        "data/in_pl_monthly.csv:66",
+        "data/in_pl_monthly.csv:67",
+        "data/in_pl_monthly.csv:68",
+        "data/in_pl_monthly.csv:69",
+        "data/in_pl_monthly.csv:7",
+        "data/in_pl_monthly.csv:70",
+        "data/in_pl_monthly.csv:71",
+        "data/in_pl_monthly.csv:72",
+        "data/in_pl_monthly.csv:73",
+        "data/in_pl_monthly.csv:8",
+        "data/in_pl_monthly.csv:9",
+        "data/intercompany.csv:10",
+        "data/intercompany.csv:2",
+        "data/intercompany.csv:3",
+        "data/intercompany.csv:4",
+        "data/intercompany.csv:5",
+        "data/intercompany.csv:6",
+        "data/intercompany.csv:7",
+        "data/intercompany.csv:8",
+        "data/intercompany.csv:9",
+        "data/map_in.csv:10",
+        "data/map_in.csv:11",
+        "data/map_in.csv:12",
+        "data/map_in.csv:13",
+        "data/map_in.csv:14",
+        "data/map_in.csv:15",
+        "data/map_in.csv:16",
+        "data/map_in.csv:17",
+        "data/map_in.csv:18",
+        "data/map_in.csv:19",
+        "data/map_in.csv:2",
+        "data/map_in.csv:20",
+        "data/map_in.csv:21",
+        "data/map_in.csv:3",
+        "data/map_in.csv:4",
+        "data/map_in.csv:5",
+        "data/map_in.csv:6",
+        "data/map_in.csv:7",
+        "data/map_in.csv:8",
+        "data/map_in.csv:9",
+        "data/map_uk.csv:10",
+        "data/map_uk.csv:11",
+        "data/map_uk.csv:13",
+        "data/map_uk.csv:14",
+        "data/map_uk.csv:15",
+        "data/map_uk.csv:16",
+        "data/map_uk.csv:17",
+        "data/map_uk.csv:18",
+        "data/map_uk.csv:19",
+        "data/map_uk.csv:2",
+        "data/map_uk.csv:20",
+        "data/map_uk.csv:21",
+        "data/map_uk.csv:22",
+        "data/map_uk.csv:24",
+        "data/map_uk.csv:3",
+        "data/map_uk.csv:4",
+        "data/map_uk.csv:5",
+        "data/map_uk.csv:6",
+        "data/map_uk.csv:7",
+        "data/map_uk.csv:8",
+        "data/map_uk.csv:9",
+        "data/prior_year_group.csv:2",
+        "data/prior_year_group.csv:3",
+        "data/prior_year_group.csv:4",
+        "data/prior_year_group.csv:5",
+        "data/tb_in.csv:10",
+        "data/tb_in.csv:11",
+        "data/tb_in.csv:12",
+        "data/tb_in.csv:13",
+        "data/tb_in.csv:14",
+        "data/tb_in.csv:15",
+        "data/tb_in.csv:16",
+        "data/tb_in.csv:17",
+        "data/tb_in.csv:18",
+        "data/tb_in.csv:19",
+        "data/tb_in.csv:2",
+        "data/tb_in.csv:20",
+        "data/tb_in.csv:21",
+        "data/tb_in.csv:3",
+        "data/tb_in.csv:4",
+        "data/tb_in.csv:5",
+        "data/tb_in.csv:6",
+        "data/tb_in.csv:7",
+        "data/tb_in.csv:8",
+        "data/tb_in.csv:9",
+        "data/tb_uk.csv:10",
+        "data/tb_uk.csv:11",
+        "data/tb_uk.csv:12",
+        "data/tb_uk.csv:13",
+        "data/tb_uk.csv:14",
+        "data/tb_uk.csv:15",
+        "data/tb_uk.csv:16",
+        "data/tb_uk.csv:17",
+        "data/tb_uk.csv:18",
+        "data/tb_uk.csv:19",
+        "data/tb_uk.csv:2",
+        "data/tb_uk.csv:20",
+        "data/tb_uk.csv:21",
+        "data/tb_uk.csv:22",
+        "data/tb_uk.csv:23",
+        "data/tb_uk.csv:24",
+        "data/tb_uk.csv:3",
+        "data/tb_uk.csv:4",
+        "data/tb_uk.csv:5",
+        "data/tb_uk.csv:6",
+        "data/tb_uk.csv:7",
+        "data/tb_uk.csv:8",
+        "data/tb_uk.csv:9",
+        "data/tb_us.csv:10",
+        "data/tb_us.csv:11",
+        "data/tb_us.csv:12",
+        "data/tb_us.csv:13",
+        "data/tb_us.csv:14",
+        "data/tb_us.csv:15",
+        "data/tb_us.csv:18",
+        "data/tb_us.csv:19",
+        "data/tb_us.csv:2",
+        "data/tb_us.csv:20",
+        "data/tb_us.csv:21",
+        "data/tb_us.csv:22",
+        "data/tb_us.csv:23",
+        "data/tb_us.csv:24",
+        "data/tb_us.csv:25",
+        "data/tb_us.csv:26",
+        "data/tb_us.csv:3",
+        "data/tb_us.csv:4",
+        "data/tb_us.csv:5",
+        "data/tb_us.csv:6",
+        "data/tb_us.csv:7",
+        "data/tb_us.csv:8",
+        "data/tb_us.csv:9"
+      ],
+      "stage": "translation_rollforward",
+      "reason": "Closing group net assets less opening equity, acquisition NCI and current profit; bank FX symbol cancels",
+      "amount_gbp": -22097.13,
+      "unrounded_constant_gbp": "-22097.1294186006474333926326293112013264667874471"
+    },
+    {
+      "entity": "GROUP",
+      "account": "3300",
+      "source_refs": [
+        "data/acquisition_note.md:11",
+        "data/acquisition_note.md:12",
+        "data/acquisition_note.md:13",
+        "data/acquisition_note.md:14",
+        "data/acquisition_note.md:3",
+        "data/acquisition_note.md:4",
+        "data/acquisition_note.md:5",
+        "data/adjustments.json:218",
+        "data/adjustments.json:237",
+        "data/adjustments.json:275",
+        "data/adjustments.json:332",
+        "data/fx_rates.csv:10",
+        "data/fx_rates.csv:11",
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:5",
+        "data/fx_rates.csv:6",
+        "data/fx_rates.csv:9",
+        "data/group_coa.csv:12",
+        "data/group_coa.csv:14",
+        "data/group_coa.csv:16",
+        "data/group_coa.csv:17",
+        "data/group_coa.csv:18",
+        "data/group_coa.csv:19",
+        "data/group_coa.csv:2",
+        "data/group_coa.csv:3",
+        "data/group_coa.csv:5",
+        "data/group_coa.csv:6",
+        "data/group_coa.csv:7",
+        "data/group_coa.csv:8",
+        "data/in_pl_monthly.csv:10",
+        "data/in_pl_monthly.csv:11",
+        "data/in_pl_monthly.csv:12",
+        "data/in_pl_monthly.csv:13",
+        "data/in_pl_monthly.csv:14",
+        "data/in_pl_monthly.csv:15",
+        "data/in_pl_monthly.csv:16",
+        "data/in_pl_monthly.csv:17",
+        "data/in_pl_monthly.csv:18",
+        "data/in_pl_monthly.csv:19",
+        "data/in_pl_monthly.csv:2",
+        "data/in_pl_monthly.csv:20",
+        "data/in_pl_monthly.csv:21",
+        "data/in_pl_monthly.csv:22",
+        "data/in_pl_monthly.csv:23",
+        "data/in_pl_monthly.csv:24",
+        "data/in_pl_monthly.csv:25",
+        "data/in_pl_monthly.csv:26",
+        "data/in_pl_monthly.csv:27",
+        "data/in_pl_monthly.csv:28",
+        "data/in_pl_monthly.csv:29",
+        "data/in_pl_monthly.csv:3",
+        "data/in_pl_monthly.csv:30",
+        "data/in_pl_monthly.csv:31",
+        "data/in_pl_monthly.csv:32",
+        "data/in_pl_monthly.csv:33",
+        "data/in_pl_monthly.csv:34",
+        "data/in_pl_monthly.csv:35",
+        "data/in_pl_monthly.csv:36",
+        "data/in_pl_monthly.csv:37",
+        "data/in_pl_monthly.csv:38",
+        "data/in_pl_monthly.csv:39",
+        "data/in_pl_monthly.csv:4",
+        "data/in_pl_monthly.csv:40",
+        "data/in_pl_monthly.csv:41",
+        "data/in_pl_monthly.csv:42",
+        "data/in_pl_monthly.csv:43",
+        "data/in_pl_monthly.csv:44",
+        "data/in_pl_monthly.csv:45",
+        "data/in_pl_monthly.csv:46",
+        "data/in_pl_monthly.csv:47",
+        "data/in_pl_monthly.csv:48",
+        "data/in_pl_monthly.csv:49",
+        "data/in_pl_monthly.csv:5",
+        "data/in_pl_monthly.csv:50",
+        "data/in_pl_monthly.csv:51",
+        "data/in_pl_monthly.csv:52",
+        "data/in_pl_monthly.csv:53",
+        "data/in_pl_monthly.csv:54",
+        "data/in_pl_monthly.csv:55",
+        "data/in_pl_monthly.csv:56",
+        "data/in_pl_monthly.csv:57",
+        "data/in_pl_monthly.csv:58",
+        "data/in_pl_monthly.csv:59",
+        "data/in_pl_monthly.csv:6",
+        "data/in_pl_monthly.csv:60",
+        "data/in_pl_monthly.csv:61",
+        "data/in_pl_monthly.csv:62",
+        "data/in_pl_monthly.csv:63",
+        "data/in_pl_monthly.csv:64",
+        "data/in_pl_monthly.csv:65",
+        "data/in_pl_monthly.csv:66",
+        "data/in_pl_monthly.csv:67",
+        "data/in_pl_monthly.csv:68",
+        "data/in_pl_monthly.csv:69",
+        "data/in_pl_monthly.csv:7",
+        "data/in_pl_monthly.csv:70",
+        "data/in_pl_monthly.csv:71",
+        "data/in_pl_monthly.csv:72",
+        "data/in_pl_monthly.csv:73",
+        "data/in_pl_monthly.csv:8",
+        "data/in_pl_monthly.csv:9",
+        "data/map_in.csv:10",
+        "data/map_in.csv:11",
+        "data/map_in.csv:12",
+        "data/map_in.csv:13",
+        "data/map_in.csv:14",
+        "data/map_in.csv:15",
+        "data/map_in.csv:16",
+        "data/map_in.csv:17",
+        "data/map_in.csv:18",
+        "data/map_in.csv:19",
+        "data/map_in.csv:2",
+        "data/map_in.csv:20",
+        "data/map_in.csv:21",
+        "data/map_in.csv:3",
+        "data/map_in.csv:4",
+        "data/map_in.csv:5",
+        "data/map_in.csv:6",
+        "data/map_in.csv:7",
+        "data/map_in.csv:8",
+        "data/map_in.csv:9",
+        "data/tb_in.csv:10",
+        "data/tb_in.csv:11",
+        "data/tb_in.csv:12",
+        "data/tb_in.csv:13",
+        "data/tb_in.csv:14",
+        "data/tb_in.csv:15",
+        "data/tb_in.csv:16",
+        "data/tb_in.csv:17",
+        "data/tb_in.csv:18",
+        "data/tb_in.csv:19",
+        "data/tb_in.csv:2",
+        "data/tb_in.csv:20",
+        "data/tb_in.csv:21",
+        "data/tb_in.csv:3",
+        "data/tb_in.csv:4",
+        "data/tb_in.csv:5",
+        "data/tb_in.csv:6",
+        "data/tb_in.csv:7",
+        "data/tb_in.csv:8",
+        "data/tb_in.csv:9"
+      ],
+      "stage": "nci_translation_allocation",
+      "reason": "Reallocate NCI share of translation from owners to NCI",
+      "amount_gbp": -21688.98,
+      "unrounded_constant_gbp": "-21688.981409527463970182357477684097932965872737670"
+    },
+    {
+      "entity": "GROUP",
+      "account": "3400",
+      "source_refs": [
+        "data/acquisition_note.md:11",
+        "data/acquisition_note.md:12",
+        "data/acquisition_note.md:13",
+        "data/acquisition_note.md:14",
+        "data/acquisition_note.md:3",
+        "data/acquisition_note.md:4",
+        "data/acquisition_note.md:5",
+        "data/adjustments.json:218",
+        "data/adjustments.json:237",
+        "data/adjustments.json:275",
+        "data/adjustments.json:332",
+        "data/fx_rates.csv:10",
+        "data/fx_rates.csv:11",
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:5",
+        "data/fx_rates.csv:6",
+        "data/fx_rates.csv:9",
+        "data/group_coa.csv:12",
+        "data/group_coa.csv:14",
+        "data/group_coa.csv:16",
+        "data/group_coa.csv:17",
+        "data/group_coa.csv:18",
+        "data/group_coa.csv:19",
+        "data/group_coa.csv:2",
+        "data/group_coa.csv:3",
+        "data/group_coa.csv:5",
+        "data/group_coa.csv:6",
+        "data/group_coa.csv:7",
+        "data/group_coa.csv:8",
+        "data/in_pl_monthly.csv:10",
+        "data/in_pl_monthly.csv:11",
+        "data/in_pl_monthly.csv:12",
+        "data/in_pl_monthly.csv:13",
+        "data/in_pl_monthly.csv:14",
+        "data/in_pl_monthly.csv:15",
+        "data/in_pl_monthly.csv:16",
+        "data/in_pl_monthly.csv:17",
+        "data/in_pl_monthly.csv:18",
+        "data/in_pl_monthly.csv:19",
+        "data/in_pl_monthly.csv:2",
+        "data/in_pl_monthly.csv:20",
+        "data/in_pl_monthly.csv:21",
+        "data/in_pl_monthly.csv:22",
+        "data/in_pl_monthly.csv:23",
+        "data/in_pl_monthly.csv:24",
+        "data/in_pl_monthly.csv:25",
+        "data/in_pl_monthly.csv:26",
+        "data/in_pl_monthly.csv:27",
+        "data/in_pl_monthly.csv:28",
+        "data/in_pl_monthly.csv:29",
+        "data/in_pl_monthly.csv:3",
+        "data/in_pl_monthly.csv:30",
+        "data/in_pl_monthly.csv:31",
+        "data/in_pl_monthly.csv:32",
+        "data/in_pl_monthly.csv:33",
+        "data/in_pl_monthly.csv:34",
+        "data/in_pl_monthly.csv:35",
+        "data/in_pl_monthly.csv:36",
+        "data/in_pl_monthly.csv:37",
+        "data/in_pl_monthly.csv:38",
+        "data/in_pl_monthly.csv:39",
+        "data/in_pl_monthly.csv:4",
+        "data/in_pl_monthly.csv:40",
+        "data/in_pl_monthly.csv:41",
+        "data/in_pl_monthly.csv:42",
+        "data/in_pl_monthly.csv:43",
+        "data/in_pl_monthly.csv:44",
+        "data/in_pl_monthly.csv:45",
+        "data/in_pl_monthly.csv:46",
+        "data/in_pl_monthly.csv:47",
+        "data/in_pl_monthly.csv:48",
+        "data/in_pl_monthly.csv:49",
+        "data/in_pl_monthly.csv:5",
+        "data/in_pl_monthly.csv:50",
+        "data/in_pl_monthly.csv:51",
+        "data/in_pl_monthly.csv:52",
+        "data/in_pl_monthly.csv:53",
+        "data/in_pl_monthly.csv:54",
+        "data/in_pl_monthly.csv:55",
+        "data/in_pl_monthly.csv:56",
+        "data/in_pl_monthly.csv:57",
+        "data/in_pl_monthly.csv:58",
+        "data/in_pl_monthly.csv:59",
+        "data/in_pl_monthly.csv:6",
+        "data/in_pl_monthly.csv:60",
+        "data/in_pl_monthly.csv:61",
+        "data/in_pl_monthly.csv:62",
+        "data/in_pl_monthly.csv:63",
+        "data/in_pl_monthly.csv:64",
+        "data/in_pl_monthly.csv:65",
+        "data/in_pl_monthly.csv:66",
+        "data/in_pl_monthly.csv:67",
+        "data/in_pl_monthly.csv:68",
+        "data/in_pl_monthly.csv:69",
+        "data/in_pl_monthly.csv:7",
+        "data/in_pl_monthly.csv:70",
+        "data/in_pl_monthly.csv:71",
+        "data/in_pl_monthly.csv:72",
+        "data/in_pl_monthly.csv:73",
+        "data/in_pl_monthly.csv:8",
+        "data/in_pl_monthly.csv:9",
+        "data/map_in.csv:10",
+        "data/map_in.csv:11",
+        "data/map_in.csv:12",
+        "data/map_in.csv:13",
+        "data/map_in.csv:14",
+        "data/map_in.csv:15",
+        "data/map_in.csv:16",
+        "data/map_in.csv:17",
+        "data/map_in.csv:18",
+        "data/map_in.csv:19",
+        "data/map_in.csv:2",
+        "data/map_in.csv:20",
+        "data/map_in.csv:21",
+        "data/map_in.csv:3",
+        "data/map_in.csv:4",
+        "data/map_in.csv:5",
+        "data/map_in.csv:6",
+        "data/map_in.csv:7",
+        "data/map_in.csv:8",
+        "data/map_in.csv:9",
+        "data/tb_in.csv:10",
+        "data/tb_in.csv:11",
+        "data/tb_in.csv:12",
+        "data/tb_in.csv:13",
+        "data/tb_in.csv:14",
+        "data/tb_in.csv:15",
+        "data/tb_in.csv:16",
+        "data/tb_in.csv:17",
+        "data/tb_in.csv:18",
+        "data/tb_in.csv:19",
+        "data/tb_in.csv:2",
+        "data/tb_in.csv:20",
+        "data/tb_in.csv:21",
+        "data/tb_in.csv:3",
+        "data/tb_in.csv:4",
+        "data/tb_in.csv:5",
+        "data/tb_in.csv:6",
+        "data/tb_in.csv:7",
+        "data/tb_in.csv:8",
+        "data/tb_in.csv:9"
+      ],
+      "stage": "nci_translation_allocation",
+      "reason": "NCI share of translation",
+      "amount_gbp": 21688.98,
+      "unrounded_constant_gbp": "21688.981409527463970182357477684097932965872737670"
+    },
+    {
+      "entity": "GROUP",
+      "account": "3200",
+      "source_refs": [
+        "data/acquisition_note.md:11",
+        "data/acquisition_note.md:12",
+        "data/acquisition_note.md:13",
+        "data/acquisition_note.md:14",
+        "data/acquisition_note.md:3",
+        "data/acquisition_note.md:4",
+        "data/acquisition_note.md:5",
+        "data/adjustments.json:218",
+        "data/adjustments.json:237",
+        "data/adjustments.json:275",
+        "data/adjustments.json:332",
+        "data/fx_rates.csv:10",
+        "data/fx_rates.csv:11",
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:5",
+        "data/fx_rates.csv:6",
+        "data/fx_rates.csv:9",
+        "data/group_coa.csv:12",
+        "data/group_coa.csv:14",
+        "data/group_coa.csv:16",
+        "data/group_coa.csv:17",
+        "data/group_coa.csv:18",
+        "data/group_coa.csv:19",
+        "data/group_coa.csv:2",
+        "data/group_coa.csv:3",
+        "data/group_coa.csv:5",
+        "data/group_coa.csv:6",
+        "data/group_coa.csv:7",
+        "data/group_coa.csv:8",
+        "data/in_pl_monthly.csv:10",
+        "data/in_pl_monthly.csv:11",
+        "data/in_pl_monthly.csv:12",
+        "data/in_pl_monthly.csv:13",
+        "data/in_pl_monthly.csv:14",
+        "data/in_pl_monthly.csv:15",
+        "data/in_pl_monthly.csv:16",
+        "data/in_pl_monthly.csv:17",
+        "data/in_pl_monthly.csv:18",
+        "data/in_pl_monthly.csv:19",
+        "data/in_pl_monthly.csv:2",
+        "data/in_pl_monthly.csv:20",
+        "data/in_pl_monthly.csv:21",
+        "data/in_pl_monthly.csv:22",
+        "data/in_pl_monthly.csv:23",
+        "data/in_pl_monthly.csv:24",
+        "data/in_pl_monthly.csv:25",
+        "data/in_pl_monthly.csv:26",
+        "data/in_pl_monthly.csv:27",
+        "data/in_pl_monthly.csv:28",
+        "data/in_pl_monthly.csv:29",
+        "data/in_pl_monthly.csv:3",
+        "data/in_pl_monthly.csv:30",
+        "data/in_pl_monthly.csv:31",
+        "data/in_pl_monthly.csv:32",
+        "data/in_pl_monthly.csv:33",
+        "data/in_pl_monthly.csv:34",
+        "data/in_pl_monthly.csv:35",
+        "data/in_pl_monthly.csv:36",
+        "data/in_pl_monthly.csv:37",
+        "data/in_pl_monthly.csv:38",
+        "data/in_pl_monthly.csv:39",
+        "data/in_pl_monthly.csv:4",
+        "data/in_pl_monthly.csv:40",
+        "data/in_pl_monthly.csv:41",
+        "data/in_pl_monthly.csv:42",
+        "data/in_pl_monthly.csv:43",
+        "data/in_pl_monthly.csv:44",
+        "data/in_pl_monthly.csv:45",
+        "data/in_pl_monthly.csv:46",
+        "data/in_pl_monthly.csv:47",
+        "data/in_pl_monthly.csv:48",
+        "data/in_pl_monthly.csv:49",
+        "data/in_pl_monthly.csv:5",
+        "data/in_pl_monthly.csv:50",
+        "data/in_pl_monthly.csv:51",
+        "data/in_pl_monthly.csv:52",
+        "data/in_pl_monthly.csv:53",
+        "data/in_pl_monthly.csv:54",
+        "data/in_pl_monthly.csv:55",
+        "data/in_pl_monthly.csv:56",
+        "data/in_pl_monthly.csv:57",
+        "data/in_pl_monthly.csv:58",
+        "data/in_pl_monthly.csv:59",
+        "data/in_pl_monthly.csv:6",
+        "data/in_pl_monthly.csv:60",
+        "data/in_pl_monthly.csv:61",
+        "data/in_pl_monthly.csv:62",
+        "data/in_pl_monthly.csv:63",
+        "data/in_pl_monthly.csv:64",
+        "data/in_pl_monthly.csv:65",
+        "data/in_pl_monthly.csv:66",
+        "data/in_pl_monthly.csv:67",
+        "data/in_pl_monthly.csv:68",
+        "data/in_pl_monthly.csv:69",
+        "data/in_pl_monthly.csv:7",
+        "data/in_pl_monthly.csv:70",
+        "data/in_pl_monthly.csv:71",
+        "data/in_pl_monthly.csv:72",
+        "data/in_pl_monthly.csv:73",
+        "data/in_pl_monthly.csv:8",
+        "data/in_pl_monthly.csv:9",
+        "data/map_in.csv:10",
+        "data/map_in.csv:11",
+        "data/map_in.csv:12",
+        "data/map_in.csv:13",
+        "data/map_in.csv:14",
+        "data/map_in.csv:15",
+        "data/map_in.csv:16",
+        "data/map_in.csv:17",
+        "data/map_in.csv:18",
+        "data/map_in.csv:19",
+        "data/map_in.csv:2",
+        "data/map_in.csv:20",
+        "data/map_in.csv:21",
+        "data/map_in.csv:3",
+        "data/map_in.csv:4",
+        "data/map_in.csv:5",
+        "data/map_in.csv:6",
+        "data/map_in.csv:7",
+        "data/map_in.csv:8",
+        "data/map_in.csv:9",
+        "data/tb_in.csv:10",
+        "data/tb_in.csv:11",
+        "data/tb_in.csv:12",
+        "data/tb_in.csv:13",
+        "data/tb_in.csv:14",
+        "data/tb_in.csv:15",
+        "data/tb_in.csv:16",
+        "data/tb_in.csv:17",
+        "data/tb_in.csv:18",
+        "data/tb_in.csv:19",
+        "data/tb_in.csv:2",
+        "data/tb_in.csv:20",
+        "data/tb_in.csv:21",
+        "data/tb_in.csv:3",
+        "data/tb_in.csv:4",
+        "data/tb_in.csv:5",
+        "data/tb_in.csv:6",
+        "data/tb_in.csv:7",
+        "data/tb_in.csv:8",
+        "data/tb_in.csv:9"
+      ],
+      "stage": "nci_profit_allocation",
+      "reason": "Working TB appropriation of profit to NCI",
+      "amount_gbp": 65032.78,
+      "unrounded_constant_gbp": "65032.776148092897604455997580520967272093053460470"
+    },
+    {
+      "entity": "GROUP",
+      "account": "3400",
+      "source_refs": [
+        "data/acquisition_note.md:11",
+        "data/acquisition_note.md:12",
+        "data/acquisition_note.md:13",
+        "data/acquisition_note.md:14",
+        "data/acquisition_note.md:3",
+        "data/acquisition_note.md:4",
+        "data/acquisition_note.md:5",
+        "data/adjustments.json:218",
+        "data/adjustments.json:237",
+        "data/adjustments.json:275",
+        "data/adjustments.json:332",
+        "data/fx_rates.csv:10",
+        "data/fx_rates.csv:11",
+        "data/fx_rates.csv:4",
+        "data/fx_rates.csv:5",
+        "data/fx_rates.csv:6",
+        "data/fx_rates.csv:9",
+        "data/group_coa.csv:12",
+        "data/group_coa.csv:14",
+        "data/group_coa.csv:16",
+        "data/group_coa.csv:17",
+        "data/group_coa.csv:18",
+        "data/group_coa.csv:19",
+        "data/group_coa.csv:2",
+        "data/group_coa.csv:3",
+        "data/group_coa.csv:5",
+        "data/group_coa.csv:6",
+        "data/group_coa.csv:7",
+        "data/group_coa.csv:8",
+        "data/in_pl_monthly.csv:10",
+        "data/in_pl_monthly.csv:11",
+        "data/in_pl_monthly.csv:12",
+        "data/in_pl_monthly.csv:13",
+        "data/in_pl_monthly.csv:14",
+        "data/in_pl_monthly.csv:15",
+        "data/in_pl_monthly.csv:16",
+        "data/in_pl_monthly.csv:17",
+        "data/in_pl_monthly.csv:18",
+        "data/in_pl_monthly.csv:19",
+        "data/in_pl_monthly.csv:2",
+        "data/in_pl_monthly.csv:20",
+        "data/in_pl_monthly.csv:21",
+        "data/in_pl_monthly.csv:22",
+        "data/in_pl_monthly.csv:23",
+        "data/in_pl_monthly.csv:24",
+        "data/in_pl_monthly.csv:25",
+        "data/in_pl_monthly.csv:26",
+        "data/in_pl_monthly.csv:27",
+        "data/in_pl_monthly.csv:28",
+        "data/in_pl_monthly.csv:29",
+        "data/in_pl_monthly.csv:3",
+        "data/in_pl_monthly.csv:30",
+        "data/in_pl_monthly.csv:31",
+        "data/in_pl_monthly.csv:32",
+        "data/in_pl_monthly.csv:33",
+        "data/in_pl_monthly.csv:34",
+        "data/in_pl_monthly.csv:35",
+        "data/in_pl_monthly.csv:36",
+        "data/in_pl_monthly.csv:37",
+        "data/in_pl_monthly.csv:38",
+        "data/in_pl_monthly.csv:39",
+        "data/in_pl_monthly.csv:4",
+        "data/in_pl_monthly.csv:40",
+        "data/in_pl_monthly.csv:41",
+        "data/in_pl_monthly.csv:42",
+        "data/in_pl_monthly.csv:43",
+        "data/in_pl_monthly.csv:44",
+        "data/in_pl_monthly.csv:45",
+        "data/in_pl_monthly.csv:46",
+        "data/in_pl_monthly.csv:47",
+        "data/in_pl_monthly.csv:48",
+        "data/in_pl_monthly.csv:49",
+        "data/in_pl_monthly.csv:5",
+        "data/in_pl_monthly.csv:50",
+        "data/in_pl_monthly.csv:51",
+        "data/in_pl_monthly.csv:52",
+        "data/in_pl_monthly.csv:53",
+        "data/in_pl_monthly.csv:54",
+        "data/in_pl_monthly.csv:55",
+        "data/in_pl_monthly.csv:56",
+        "data/in_pl_monthly.csv:57",
+        "data/in_pl_monthly.csv:58",
+        "data/in_pl_monthly.csv:59",
+        "data/in_pl_monthly.csv:6",
+        "data/in_pl_monthly.csv:60",
+        "data/in_pl_monthly.csv:61",
+        "data/in_pl_monthly.csv:62",
+        "data/in_pl_monthly.csv:63",
+        "data/in_pl_monthly.csv:64",
+        "data/in_pl_monthly.csv:65",
+        "data/in_pl_monthly.csv:66",
+        "data/in_pl_monthly.csv:67",
+        "data/in_pl_monthly.csv:68",
+        "data/in_pl_monthly.csv:69",
+        "data/in_pl_monthly.csv:7",
+        "data/in_pl_monthly.csv:70",
+        "data/in_pl_monthly.csv:71",
+        "data/in_pl_monthly.csv:72",
+        "data/in_pl_monthly.csv:73",
+        "data/in_pl_monthly.csv:8",
+        "data/in_pl_monthly.csv:9",
+        "data/map_in.csv:10",
+        "data/map_in.csv:11",
+        "data/map_in.csv:12",
+        "data/map_in.csv:13",
+        "data/map_in.csv:14",
+        "data/map_in.csv:15",
+        "data/map_in.csv:16",
+        "data/map_in.csv:17",
+        "data/map_in.csv:18",
+        "data/map_in.csv:19",
+        "data/map_in.csv:2",
+        "data/map_in.csv:20",
+        "data/map_in.csv:21",
+        "data/map_in.csv:3",
+        "data/map_in.csv:4",
+        "data/map_in.csv:5",
+        "data/map_in.csv:6",
+        "data/map_in.csv:7",
+        "data/map_in.csv:8",
+        "data/map_in.csv:9",
+        "data/tb_in.csv:10",
+        "data/tb_in.csv:11",
+        "data/tb_in.csv:12",
+        "data/tb_in.csv:13",
+        "data/tb_in.csv:14",
+        "data/tb_in.csv:15",
+        "data/tb_in.csv:16",
+        "data/tb_in.csv:17",
+        "data/tb_in.csv:18",
+        "data/tb_in.csv:19",
+        "data/tb_in.csv:2",
+        "data/tb_in.csv:20",
+        "data/tb_in.csv:21",
+        "data/tb_in.csv:3",
+        "data/tb_in.csv:4",
+        "data/tb_in.csv:5",
+        "data/tb_in.csv:6",
+        "data/tb_in.csv:7",
+        "data/tb_in.csv:8",
+        "data/tb_in.csv:9"
+      ],
+      "stage": "nci_profit_allocation",
+      "reason": "NCI profit for post-acquisition period",
+      "amount_gbp": -65032.78,
+      "unrounded_constant_gbp": "-65032.776148092897604455997580520967272093053460470"
+    }
+  ],
+  "functional_postings": [
+    {
+      "entity": "US",
+      "account": "1100",
+      "source_refs": [
+        "data/group_coa.csv:2",
+        "data/tb_us.csv:2"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 1100",
+      "currency": "USD",
+      "unrounded_constant_local": "4875000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "1200",
+      "source_refs": [
+        "data/group_coa.csv:3",
+        "data/tb_us.csv:3"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 1200",
+      "currency": "USD",
+      "unrounded_constant_local": "3120000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "1250",
+      "source_refs": [
+        "data/group_coa.csv:4",
+        "data/tb_us.csv:4"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 1250",
+      "currency": "USD",
+      "unrounded_constant_local": "640000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "1300",
+      "source_refs": [
+        "data/group_coa.csv:5",
+        "data/tb_us.csv:5"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 1300",
+      "currency": "USD",
+      "unrounded_constant_local": "1450000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "1400",
+      "source_refs": [
+        "data/group_coa.csv:6",
+        "data/tb_us.csv:6"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 1400",
+      "currency": "USD",
+      "unrounded_constant_local": "210000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "1500",
+      "source_refs": [
+        "data/group_coa.csv:7",
+        "data/tb_us.csv:7"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 1500",
+      "currency": "USD",
+      "unrounded_constant_local": "6800000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "1510",
+      "source_refs": [
+        "data/group_coa.csv:8",
+        "data/tb_us.csv:8"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 1510",
+      "currency": "USD",
+      "unrounded_constant_local": "-2150000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "1600",
+      "source_refs": [
+        "data/group_coa.csv:9",
+        "data/tb_us.csv:9"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 1600",
+      "currency": "USD",
+      "unrounded_constant_local": "1270000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "1610",
+      "source_refs": [
+        "data/group_coa.csv:10",
+        "data/tb_us.csv:10"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 1610",
+      "currency": "USD",
+      "unrounded_constant_local": "8274373.43",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "2100",
+      "source_refs": [
+        "data/group_coa.csv:12",
+        "data/tb_us.csv:11"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 2100",
+      "currency": "USD",
+      "unrounded_constant_local": "-1665000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "2200",
+      "source_refs": [
+        "data/group_coa.csv:14",
+        "data/tb_us.csv:12"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 2200",
+      "currency": "USD",
+      "unrounded_constant_local": "-420000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "2300",
+      "source_refs": [
+        "data/group_coa.csv:15",
+        "data/tb_us.csv:13"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 2300",
+      "currency": "USD",
+      "unrounded_constant_local": "-380000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "2400",
+      "source_refs": [
+        "data/group_coa.csv:16",
+        "data/tb_us.csv:14"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 2400",
+      "currency": "USD",
+      "unrounded_constant_local": "-310000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "2500",
+      "source_refs": [
+        "data/group_coa.csv:17",
+        "data/tb_us.csv:15"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 2500",
+      "currency": "USD",
+      "unrounded_constant_local": "-3500000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "3100",
+      "source_refs": [
+        "data/group_coa.csv:18",
+        "data/tb_us.csv:16"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 3100",
+      "currency": "USD",
+      "unrounded_constant_local": "-2000000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "3200",
+      "source_refs": [
+        "data/group_coa.csv:19",
+        "data/tb_us.csv:17"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 3200",
+      "currency": "USD",
+      "unrounded_constant_local": "-14069373.43",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "4100",
+      "source_refs": [
+        "data/group_coa.csv:22",
+        "data/tb_us.csv:18"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 4100",
+      "currency": "USD",
+      "unrounded_constant_local": "-18400000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "4200",
+      "source_refs": [
+        "data/group_coa.csv:23",
+        "data/tb_us.csv:19"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 4200",
+      "currency": "USD",
+      "unrounded_constant_local": "-640000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "5100",
+      "source_refs": [
+        "data/group_coa.csv:24",
+        "data/tb_us.csv:20"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 5100",
+      "currency": "USD",
+      "unrounded_constant_local": "9850000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "6100",
+      "source_refs": [
+        "data/group_coa.csv:25",
+        "data/tb_us.csv:21"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 6100",
+      "currency": "USD",
+      "unrounded_constant_local": "3900000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "6200",
+      "source_refs": [
+        "data/group_coa.csv:26",
+        "data/tb_us.csv:22"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 6200",
+      "currency": "USD",
+      "unrounded_constant_local": "480000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "6400",
+      "source_refs": [
+        "data/group_coa.csv:28",
+        "data/tb_us.csv:23"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 6400",
+      "currency": "USD",
+      "unrounded_constant_local": "610000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "6500",
+      "source_refs": [
+        "data/group_coa.csv:29",
+        "data/tb_us.csv:24"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 6500",
+      "currency": "USD",
+      "unrounded_constant_local": "1120000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "7100",
+      "source_refs": [
+        "data/group_coa.csv:30",
+        "data/tb_us.csv:25"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 7100",
+      "currency": "USD",
+      "unrounded_constant_local": "245000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "8100",
+      "source_refs": [
+        "data/group_coa.csv:32",
+        "data/tb_us.csv:26"
+      ],
+      "stage": "normalization",
+      "reason": "US local account 8100",
+      "currency": "USD",
+      "unrounded_constant_local": "690000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "1100",
+      "source_refs": [
+        "data/group_coa.csv:2",
+        "data/map_uk.csv:2",
+        "data/tb_uk.csv:2"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 1200",
+      "currency": "GBP",
+      "unrounded_constant_local": "1240000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "1100",
+      "source_refs": [
+        "data/group_coa.csv:2",
+        "data/map_uk.csv:3",
+        "data/tb_uk.csv:3"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 1210",
+      "currency": "GBP",
+      "unrounded_constant_local": "23010.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "1200",
+      "source_refs": [
+        "data/group_coa.csv:3",
+        "data/map_uk.csv:4",
+        "data/tb_uk.csv:4"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 1100",
+      "currency": "GBP",
+      "unrounded_constant_local": "1985000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "1300",
+      "source_refs": [
+        "data/group_coa.csv:5",
+        "data/map_uk.csv:5",
+        "data/tb_uk.csv:5"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 1001",
+      "currency": "GBP",
+      "unrounded_constant_local": "640000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "1400",
+      "source_refs": [
+        "data/group_coa.csv:6",
+        "data/map_uk.csv:6",
+        "data/tb_uk.csv:6"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 1103",
+      "currency": "GBP",
+      "unrounded_constant_local": "95000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "1500",
+      "source_refs": [
+        "data/group_coa.csv:7",
+        "data/map_uk.csv:7",
+        "data/tb_uk.csv:7"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 0030",
+      "currency": "GBP",
+      "unrounded_constant_local": "2900000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "1510",
+      "source_refs": [
+        "data/group_coa.csv:8",
+        "data/map_uk.csv:8",
+        "data/tb_uk.csv:8"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 0031",
+      "currency": "GBP",
+      "unrounded_constant_local": "-1060000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "2100",
+      "source_refs": [
+        "data/group_coa.csv:12",
+        "data/map_uk.csv:9",
+        "data/tb_uk.csv:9"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 2100",
+      "currency": "GBP",
+      "unrounded_constant_local": "-1210000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "2150",
+      "source_refs": [
+        "data/group_coa.csv:13",
+        "data/map_uk.csv:10",
+        "data/tb_uk.csv:10"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 2150",
+      "currency": "GBP",
+      "unrounded_constant_local": "-490707.72",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "2200",
+      "source_refs": [
+        "data/group_coa.csv:14",
+        "data/map_uk.csv:11",
+        "data/tb_uk.csv:11"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 2109",
+      "currency": "GBP",
+      "unrounded_constant_local": "-41500.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "2300",
+      "source_refs": [
+        "data/group_coa.csv:15",
+        "data/tb_uk.csv:12"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 2310",
+      "currency": "GBP",
+      "unrounded_constant_local": "-180000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "2400",
+      "source_refs": [
+        "data/group_coa.csv:16",
+        "data/map_uk.csv:13",
+        "data/tb_uk.csv:13"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 2202",
+      "currency": "GBP",
+      "unrounded_constant_local": "-215000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "3100",
+      "source_refs": [
+        "data/group_coa.csv:18",
+        "data/map_uk.csv:14",
+        "data/tb_uk.csv:14"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 3000",
+      "currency": "GBP",
+      "unrounded_constant_local": "-1000000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "3200",
+      "source_refs": [
+        "data/group_coa.csv:19",
+        "data/map_uk.csv:15",
+        "data/tb_uk.csv:15"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 3200",
+      "currency": "GBP",
+      "unrounded_constant_local": "-1641510.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "4100",
+      "source_refs": [
+        "data/group_coa.csv:22",
+        "data/map_uk.csv:16",
+        "data/tb_uk.csv:16"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 4000",
+      "currency": "GBP",
+      "unrounded_constant_local": "-9850000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "5100",
+      "source_refs": [
+        "data/group_coa.csv:24",
+        "data/map_uk.csv:17",
+        "data/tb_uk.csv:17"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 5000",
+      "currency": "GBP",
+      "unrounded_constant_local": "5120000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "6100",
+      "source_refs": [
+        "data/group_coa.csv:25",
+        "data/map_uk.csv:18",
+        "data/tb_uk.csv:18"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 7000",
+      "currency": "GBP",
+      "unrounded_constant_local": "812500.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "6100",
+      "source_refs": [
+        "data/group_coa.csv:25",
+        "data/map_uk.csv:18",
+        "data/tb_uk.csv:19"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 7000",
+      "currency": "GBP",
+      "unrounded_constant_local": "812500.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "6200",
+      "source_refs": [
+        "data/group_coa.csv:26",
+        "data/map_uk.csv:19",
+        "data/tb_uk.csv:20"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 7100",
+      "currency": "GBP",
+      "unrounded_constant_local": "310000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "6400",
+      "source_refs": [
+        "data/group_coa.csv:28",
+        "data/map_uk.csv:20",
+        "data/tb_uk.csv:21"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 8000",
+      "currency": "GBP",
+      "unrounded_constant_local": "290000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "6300",
+      "source_refs": [
+        "data/group_coa.csv:27",
+        "data/map_uk.csv:21",
+        "data/tb_uk.csv:22"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 8210",
+      "currency": "GBP",
+      "unrounded_constant_local": "490707.72",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "6500",
+      "source_refs": [
+        "data/group_coa.csv:29",
+        "data/map_uk.csv:22",
+        "data/tb_uk.csv:23"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 7500",
+      "currency": "GBP",
+      "unrounded_constant_local": "640000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "8100",
+      "source_refs": [
+        "data/group_coa.csv:32",
+        "data/map_uk.csv:24",
+        "data/tb_uk.csv:24"
+      ],
+      "stage": "normalization",
+      "reason": "UK local account 9500",
+      "currency": "GBP",
+      "unrounded_constant_local": "330000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "1100",
+      "source_refs": [
+        "data/group_coa.csv:2",
+        "data/map_in.csv:2",
+        "data/tb_in.csv:2"
+      ],
+      "stage": "normalization",
+      "reason": "IN local account IN-BNK-01",
+      "currency": "INR",
+      "unrounded_constant_local": "285000000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "1200",
+      "source_refs": [
+        "data/group_coa.csv:3",
+        "data/map_in.csv:3",
+        "data/tb_in.csv:3"
+      ],
+      "stage": "normalization",
+      "reason": "IN local account IN-AR",
+      "currency": "INR",
+      "unrounded_constant_local": "236000000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "1300",
+      "source_refs": [
+        "data/group_coa.csv:5",
+        "data/map_in.csv:4",
+        "data/tb_in.csv:4"
+      ],
+      "stage": "normalization",
+      "reason": "IN local account IN-INV",
+      "currency": "INR",
+      "unrounded_constant_local": "158000000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "1500",
+      "source_refs": [
+        "data/group_coa.csv:7",
+        "data/map_in.csv:5",
+        "data/tb_in.csv:5"
+      ],
+      "stage": "normalization",
+      "reason": "IN local account IN-PPE",
+      "currency": "INR",
+      "unrounded_constant_local": "520000000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "1510",
+      "source_refs": [
+        "data/group_coa.csv:8",
+        "data/map_in.csv:6",
+        "data/tb_in.csv:6"
+      ],
+      "stage": "normalization",
+      "reason": "IN local account IN-ACD",
+      "currency": "INR",
+      "unrounded_constant_local": "-141000000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "1400",
+      "source_refs": [
+        "data/group_coa.csv:6",
+        "data/map_in.csv:7",
+        "data/tb_in.csv:7"
+      ],
+      "stage": "normalization",
+      "reason": "IN local account IN-PRE",
+      "currency": "INR",
+      "unrounded_constant_local": "24000000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "2100",
+      "source_refs": [
+        "data/group_coa.csv:12",
+        "data/map_in.csv:8",
+        "data/tb_in.csv:8"
+      ],
+      "stage": "normalization",
+      "reason": "IN local account IN-AP",
+      "currency": "INR",
+      "unrounded_constant_local": "-168000000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "2200",
+      "source_refs": [
+        "data/group_coa.csv:14",
+        "data/map_in.csv:9",
+        "data/tb_in.csv:9"
+      ],
+      "stage": "normalization",
+      "reason": "IN local account IN-ACR",
+      "currency": "INR",
+      "unrounded_constant_local": "-41000000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "2400",
+      "source_refs": [
+        "data/group_coa.csv:16",
+        "data/map_in.csv:10",
+        "data/tb_in.csv:10"
+      ],
+      "stage": "normalization",
+      "reason": "IN local account IN-TAX",
+      "currency": "INR",
+      "unrounded_constant_local": "-33000000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "2500",
+      "source_refs": [
+        "data/group_coa.csv:17",
+        "data/map_in.csv:11",
+        "data/tb_in.csv:11"
+      ],
+      "stage": "normalization",
+      "reason": "IN local account IN-TL",
+      "currency": "INR",
+      "unrounded_constant_local": "-120000000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "3100",
+      "source_refs": [
+        "data/group_coa.csv:18",
+        "data/map_in.csv:12",
+        "data/tb_in.csv:12"
+      ],
+      "stage": "normalization",
+      "reason": "IN local account IN-SC",
+      "currency": "INR",
+      "unrounded_constant_local": "-250000000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "3200",
+      "source_refs": [
+        "data/group_coa.csv:19",
+        "data/map_in.csv:13",
+        "data/tb_in.csv:13"
+      ],
+      "stage": "normalization",
+      "reason": "IN local account IN-RE",
+      "currency": "INR",
+      "unrounded_constant_local": "-410000000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "4100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:5",
+        "data/map_in.csv:14",
+        "data/tb_in.csv:14"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-07; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "-65550000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "4100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:6",
+        "data/map_in.csv:14",
+        "data/tb_in.csv:14"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-08; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "-69920000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "4100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:7",
+        "data/map_in.csv:14",
+        "data/tb_in.csv:14"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-09; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "-74290000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "4100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:8",
+        "data/map_in.csv:14",
+        "data/tb_in.csv:14"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-10; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "-74290000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "4100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:9",
+        "data/map_in.csv:14",
+        "data/tb_in.csv:14"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-11; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "-74290000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "4100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:10",
+        "data/map_in.csv:14",
+        "data/tb_in.csv:14"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-12; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "-78660000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "5100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:14",
+        "data/map_in.csv:15",
+        "data/tb_in.csv:15"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-07; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "37650000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "5100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:15",
+        "data/map_in.csv:15",
+        "data/tb_in.csv:15"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-08; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "40160000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "5100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:16",
+        "data/map_in.csv:15",
+        "data/tb_in.csv:15"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-09; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "42670000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "5100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:17",
+        "data/map_in.csv:15",
+        "data/tb_in.csv:15"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-10; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "42670000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "5100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:18",
+        "data/map_in.csv:15",
+        "data/tb_in.csv:15"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-11; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "42670000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "5100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:19",
+        "data/map_in.csv:15",
+        "data/tb_in.csv:15"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-12; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "45180000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:23",
+        "data/map_in.csv:16",
+        "data/tb_in.csv:16"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-07; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "9900000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:24",
+        "data/map_in.csv:16",
+        "data/tb_in.csv:16"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-08; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "10560000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:25",
+        "data/map_in.csv:16",
+        "data/tb_in.csv:16"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-09; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "11220000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:26",
+        "data/map_in.csv:16",
+        "data/tb_in.csv:16"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-10; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "11220000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:27",
+        "data/map_in.csv:16",
+        "data/tb_in.csv:16"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-11; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "11220000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:28",
+        "data/map_in.csv:16",
+        "data/tb_in.csv:16"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-12; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "11880000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6200",
+      "source_refs": [
+        "data/in_pl_monthly.csv:32",
+        "data/map_in.csv:17",
+        "data/tb_in.csv:17"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-07; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "2100000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6200",
+      "source_refs": [
+        "data/in_pl_monthly.csv:33",
+        "data/map_in.csv:17",
+        "data/tb_in.csv:17"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-08; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "2240000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6200",
+      "source_refs": [
+        "data/in_pl_monthly.csv:34",
+        "data/map_in.csv:17",
+        "data/tb_in.csv:17"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-09; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "2380000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6200",
+      "source_refs": [
+        "data/in_pl_monthly.csv:35",
+        "data/map_in.csv:17",
+        "data/tb_in.csv:17"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-10; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "2380000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6200",
+      "source_refs": [
+        "data/in_pl_monthly.csv:36",
+        "data/map_in.csv:17",
+        "data/tb_in.csv:17"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-11; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "2380000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6200",
+      "source_refs": [
+        "data/in_pl_monthly.csv:37",
+        "data/map_in.csv:17",
+        "data/tb_in.csv:17"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-12; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "2520000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6400",
+      "source_refs": [
+        "data/in_pl_monthly.csv:41",
+        "data/map_in.csv:18",
+        "data/tb_in.csv:18"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-07; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "2700000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6400",
+      "source_refs": [
+        "data/in_pl_monthly.csv:42",
+        "data/map_in.csv:18",
+        "data/tb_in.csv:18"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-08; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "2880000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6400",
+      "source_refs": [
+        "data/in_pl_monthly.csv:43",
+        "data/map_in.csv:18",
+        "data/tb_in.csv:18"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-09; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "3060000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6400",
+      "source_refs": [
+        "data/in_pl_monthly.csv:44",
+        "data/map_in.csv:18",
+        "data/tb_in.csv:18"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-10; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "3060000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6400",
+      "source_refs": [
+        "data/in_pl_monthly.csv:45",
+        "data/map_in.csv:18",
+        "data/tb_in.csv:18"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-11; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "3060000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6400",
+      "source_refs": [
+        "data/in_pl_monthly.csv:46",
+        "data/map_in.csv:18",
+        "data/tb_in.csv:18"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-12; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "3240000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6500",
+      "source_refs": [
+        "data/in_pl_monthly.csv:50",
+        "data/map_in.csv:19",
+        "data/tb_in.csv:19"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-07; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "3000000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6500",
+      "source_refs": [
+        "data/in_pl_monthly.csv:51",
+        "data/map_in.csv:19",
+        "data/tb_in.csv:19"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-08; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "3200000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6500",
+      "source_refs": [
+        "data/in_pl_monthly.csv:52",
+        "data/map_in.csv:19",
+        "data/tb_in.csv:19"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-09; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "3400000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6500",
+      "source_refs": [
+        "data/in_pl_monthly.csv:53",
+        "data/map_in.csv:19",
+        "data/tb_in.csv:19"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-10; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "3400000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6500",
+      "source_refs": [
+        "data/in_pl_monthly.csv:54",
+        "data/map_in.csv:19",
+        "data/tb_in.csv:19"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-11; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "3400000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6500",
+      "source_refs": [
+        "data/in_pl_monthly.csv:55",
+        "data/map_in.csv:19",
+        "data/tb_in.csv:19"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-12; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "3600000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "7100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:59",
+        "data/map_in.csv:20",
+        "data/tb_in.csv:20"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-07; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "960000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "7100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:60",
+        "data/map_in.csv:20",
+        "data/tb_in.csv:20"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-08; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "1024000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "7100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:61",
+        "data/map_in.csv:20",
+        "data/tb_in.csv:20"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-09; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "1088000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "7100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:62",
+        "data/map_in.csv:20",
+        "data/tb_in.csv:20"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-10; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "1088000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "7100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:63",
+        "data/map_in.csv:20",
+        "data/tb_in.csv:20"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-11; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "1088000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "7100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:64",
+        "data/map_in.csv:20",
+        "data/tb_in.csv:20"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-12; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "1152000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "8100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:68",
+        "data/map_in.csv:21",
+        "data/tb_in.csv:21"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-07; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "2940000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "8100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:69",
+        "data/map_in.csv:21",
+        "data/tb_in.csv:21"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-08; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "3136000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "8100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:70",
+        "data/map_in.csv:21",
+        "data/tb_in.csv:21"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-09; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "3332000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "8100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:71",
+        "data/map_in.csv:21",
+        "data/tb_in.csv:21"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-10; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "3332000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "8100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:72",
+        "data/map_in.csv:21",
+        "data/tb_in.csv:21"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-11; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "3332000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "8100",
+      "source_refs": [
+        "data/in_pl_monthly.csv:73",
+        "data/map_in.csv:21",
+        "data/tb_in.csv:21"
+      ],
+      "stage": "post_acquisition_period",
+      "reason": "India 2024-12; acquisition 1 July",
+      "currency": "INR",
+      "unrounded_constant_local": "3528000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "3200",
+      "source_refs": [
+        "data/acquisition_note.md:11",
+        "data/acquisition_note.md:12",
+        "data/acquisition_note.md:13",
+        "data/acquisition_note.md:14",
+        "data/acquisition_note.md:3",
+        "data/acquisition_note.md:4",
+        "data/acquisition_note.md:5",
+        "data/in_pl_monthly.csv:11",
+        "data/in_pl_monthly.csv:12",
+        "data/in_pl_monthly.csv:13",
+        "data/in_pl_monthly.csv:2",
+        "data/in_pl_monthly.csv:20",
+        "data/in_pl_monthly.csv:21",
+        "data/in_pl_monthly.csv:22",
+        "data/in_pl_monthly.csv:29",
+        "data/in_pl_monthly.csv:3",
+        "data/in_pl_monthly.csv:30",
+        "data/in_pl_monthly.csv:31",
+        "data/in_pl_monthly.csv:38",
+        "data/in_pl_monthly.csv:39",
+        "data/in_pl_monthly.csv:4",
+        "data/in_pl_monthly.csv:40",
+        "data/in_pl_monthly.csv:47",
+        "data/in_pl_monthly.csv:48",
+        "data/in_pl_monthly.csv:49",
+        "data/in_pl_monthly.csv:56",
+        "data/in_pl_monthly.csv:57",
+        "data/in_pl_monthly.csv:58",
+        "data/in_pl_monthly.csv:65",
+        "data/in_pl_monthly.csv:66",
+        "data/in_pl_monthly.csv:67"
+      ],
+      "stage": "acquisition_equity_rebase",
+      "reason": "Move April-June profit to acquisition-date equity; never group P&L",
+      "currency": "INR",
+      "unrounded_constant_local": "-18000000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "6100",
+      "source_refs": [
+        "data/adjustments.json:7",
+        "data/group_coa.csv:25"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-001",
+      "currency": "USD",
+      "unrounded_constant_local": "85000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "2200",
+      "source_refs": [
+        "data/adjustments.json:7",
+        "data/group_coa.csv:14"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-001",
+      "currency": "USD",
+      "unrounded_constant_local": "-85000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "6400",
+      "source_refs": [
+        "data/adjustments.json:26",
+        "data/group_coa.csv:28"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-002",
+      "currency": "USD",
+      "unrounded_constant_local": "42000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "1510",
+      "source_refs": [
+        "data/adjustments.json:26",
+        "data/group_coa.csv:8"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-002",
+      "currency": "USD",
+      "unrounded_constant_local": "-42000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "6500",
+      "source_refs": [
+        "data/adjustments.json:45",
+        "data/group_coa.csv:29"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-003",
+      "currency": "USD",
+      "unrounded_constant_local": "18000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "1400",
+      "source_refs": [
+        "data/adjustments.json:45",
+        "data/group_coa.csv:6"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-003",
+      "currency": "USD",
+      "unrounded_constant_local": "-18000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "5100",
+      "source_refs": [
+        "data/adjustments.json:64",
+        "data/group_coa.csv:24"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-004",
+      "currency": "USD",
+      "unrounded_constant_local": "64500.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "1300",
+      "source_refs": [
+        "data/adjustments.json:64",
+        "data/group_coa.csv:5"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-004",
+      "currency": "USD",
+      "unrounded_constant_local": "-64500.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "7100",
+      "source_refs": [
+        "data/adjustments.json:83",
+        "data/group_coa.csv:30"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-005",
+      "currency": "USD",
+      "unrounded_constant_local": "31250.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "2200",
+      "source_refs": [
+        "data/adjustments.json:83",
+        "data/group_coa.csv:14"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-005",
+      "currency": "USD",
+      "unrounded_constant_local": "-31250.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "6500",
+      "source_refs": [
+        "data/adjustments.json:123",
+        "data/map_uk.csv:22"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-007",
+      "currency": "GBP",
+      "unrounded_constant_local": "6800.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "2200",
+      "source_refs": [
+        "data/adjustments.json:123",
+        "data/map_uk.csv:11"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-007",
+      "currency": "GBP",
+      "unrounded_constant_local": "-6800.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "6400",
+      "source_refs": [
+        "data/adjustments.json:142",
+        "data/map_uk.csv:20"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-008",
+      "currency": "GBP",
+      "unrounded_constant_local": "22000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "1510",
+      "source_refs": [
+        "data/adjustments.json:142",
+        "data/map_uk.csv:8"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-008",
+      "currency": "GBP",
+      "unrounded_constant_local": "-22000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "1400",
+      "source_refs": [
+        "data/adjustments.json:180",
+        "data/map_uk.csv:6"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-010",
+      "currency": "GBP",
+      "unrounded_constant_local": "26000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "6200",
+      "source_refs": [
+        "data/adjustments.json:180",
+        "data/map_uk.csv:19"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-010",
+      "currency": "GBP",
+      "unrounded_constant_local": "-26000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "6500",
+      "source_refs": [
+        "data/adjustments.json:199",
+        "data/map_uk.csv:22"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-011",
+      "currency": "GBP",
+      "unrounded_constant_local": "9400.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "1200",
+      "source_refs": [
+        "data/adjustments.json:199",
+        "data/map_uk.csv:4"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-011",
+      "currency": "GBP",
+      "unrounded_constant_local": "-9400.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6500",
+      "source_refs": [
+        "data/adjustments.json:218",
+        "data/map_in.csv:19"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-012",
+      "currency": "INR",
+      "unrounded_constant_local": "1850000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "2200",
+      "source_refs": [
+        "data/adjustments.json:218",
+        "data/map_in.csv:9"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-012",
+      "currency": "INR",
+      "unrounded_constant_local": "-1850000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6100",
+      "source_refs": [
+        "data/adjustments.json:237",
+        "data/map_in.csv:16"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-013",
+      "currency": "INR",
+      "unrounded_constant_local": "2400000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "2200",
+      "source_refs": [
+        "data/adjustments.json:237",
+        "data/map_in.csv:9"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-013",
+      "currency": "INR",
+      "unrounded_constant_local": "-2400000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "6500",
+      "source_refs": [
+        "data/adjustments.json:256",
+        "data/group_coa.csv:29"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-014",
+      "currency": "USD",
+      "unrounded_constant_local": "48000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "US",
+      "account": "2200",
+      "source_refs": [
+        "data/adjustments.json:256",
+        "data/group_coa.csv:14"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-014",
+      "currency": "USD",
+      "unrounded_constant_local": "-48000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "5100",
+      "source_refs": [
+        "data/adjustments.json:275",
+        "data/map_in.csv:15"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-015",
+      "currency": "INR",
+      "unrounded_constant_local": "1100000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "6500",
+      "source_refs": [
+        "data/adjustments.json:275",
+        "data/map_in.csv:19"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-015",
+      "currency": "INR",
+      "unrounded_constant_local": "-1100000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "7100",
+      "source_refs": [
+        "data/adjustments.json:332",
+        "data/map_in.csv:20"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-018",
+      "currency": "INR",
+      "unrounded_constant_local": "2700000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "IN",
+      "account": "2200",
+      "source_refs": [
+        "data/adjustments.json:332",
+        "data/map_in.csv:9"
+      ],
+      "stage": "manual_journal",
+      "reason": "JE-018",
+      "currency": "INR",
+      "unrounded_constant_local": "-2700000.00",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "1100",
+      "source_refs": [
+        "data/map_uk.csv:3",
+        "data/tb_uk.csv:3"
+      ],
+      "stage": "monetary_remeasurement",
+      "reason": "Closing foreign-currency bank valuation",
+      "currency": "GBP",
+      "unrounded_constant_local": "0",
+      "unresolved_adjustments": {
+        "UK_SGD_CLOSING_REMEASUREMENT": "1"
+      }
+    },
+    {
+      "entity": "UK",
+      "account": "7300",
+      "source_refs": [
+        "data/map_uk.csv:3",
+        "data/tb_uk.csv:3"
+      ],
+      "stage": "monetary_remeasurement",
+      "reason": "Exchange gain/loss on bank valuation",
+      "currency": "GBP",
+      "unrounded_constant_local": "-0",
+      "unresolved_adjustments": {
+        "UK_SGD_CLOSING_REMEASUREMENT": "-1"
+      }
+    },
+    {
+      "entity": "UK",
+      "account": "6300",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/intercompany.csv:6"
+      ],
+      "stage": "item_in_transit",
+      "reason": "Record missing invoice INV-US-2291 at closing rate",
+      "currency": "GBP",
+      "unrounded_constant_local": "8108.5395051875498802873104549082202713487629688747",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "2150",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/intercompany.csv:6"
+      ],
+      "stage": "item_in_transit",
+      "reason": "Payable for INV-US-2291",
+      "currency": "GBP",
+      "unrounded_constant_local": "-8108.5395051875498802873104549082202713487629688747",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "7300",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/intercompany.csv:10",
+        "data/intercompany.csv:2",
+        "data/intercompany.csv:3",
+        "data/intercompany.csv:4",
+        "data/intercompany.csv:5",
+        "data/intercompany.csv:6",
+        "data/intercompany.csv:7",
+        "data/intercompany.csv:8",
+        "data/intercompany.csv:9"
+      ],
+      "stage": "monetary_remeasurement",
+      "reason": "Remeasure previously booked USD payable at closing rate",
+      "currency": "GBP",
+      "unrounded_constant_local": "11957.88255387071029529130087789305666400638467678",
+      "unresolved_adjustments": {}
+    },
+    {
+      "entity": "UK",
+      "account": "2150",
+      "source_refs": [
+        "data/fx_rates.csv:6",
+        "data/intercompany.csv:10",
+        "data/intercompany.csv:2",
+        "data/intercompany.csv:3",
+        "data/intercompany.csv:4",
+        "data/intercompany.csv:5",
+        "data/intercompany.csv:6",
+        "data/intercompany.csv:7",
+        "data/intercompany.csv:8",
+        "data/intercompany.csv:9"
+      ],
+      "stage": "monetary_remeasurement",
+      "reason": "Closing USD payable",
+      "currency": "GBP",
+      "unrounded_constant_local": "-11957.88255387071029529130087789305666400638467678",
+      "unresolved_adjustments": {}
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "status": "completed_with_issues",
+  "final_signoff_ready": false,
+  "run_id": "a41008e8fa91116be0d327226317bfcae9519fd7750ba7f8f04c53c1869efbd1",
+  "checks_passed": 62,
+  "control_exceptions": 2,
+  "unresolved_measurements": 1,
+  "held_journals": 4,
+  "issue_count": 17,
+  "reason": "Review issues.json and review_queue.json before human sign-off. Mechanical readiness is not an accounting approval."
+}
