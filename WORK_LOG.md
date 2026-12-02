@@ -32,3 +32,12 @@ A mutation test changed JE-019's amounts from `48000.00` to `4.8e4` and `48000`,
 ## Implementation error 3: release status was hard-coded
 
 I initially made `--strict` always return 2 and labelled every successful run as incomplete. A test on a disposable copy supplied a closing SGD rate, reconciled the controls and explicitly rejected the held journals. Even with every outstanding issue resolved, the program still reported failure. The release gate now derives its status from unresolved measurements, held reviews and control exceptions. Original inputs remain unchanged and still correctly return 2 in strict mode.
+
+## Other development corrections
+
+- One documentation patch used delete/add on README in the same patch and was rejected before any changes were applied. It was reissued as an update.
+- The first transcript export stalled on an unbounded email-scanning regular expression. It was interrupted and the scanner changed to bounded components with a left boundary. This affects optional export tooling, not financial calculations.
+
+## Source-control byte preservation
+
+Git's initial automatic line-ending conversion stored LF blobs even though the untouched supplied CSV files contain CRLF. A later generic CSV attribute would have checked them out as LF and changed the input hashes on a fresh clone. Inspection compared a stored baseline blob against the original file and proved identical text but different bytes. The fix is `data/** -text`, recording the original CRLF exports without editing them. This correction preserves actual supplied bytes and is checked in a fresh clone.

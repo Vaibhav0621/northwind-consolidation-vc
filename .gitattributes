@@ -5,3 +5,5 @@
 *.csv text eol=lf
 *.jsonl text eol=lf
 *.pdf binary
+# The supplied ERP exports have CRLF bytes. Do not let Git clean or convert them.
+data/** -text
