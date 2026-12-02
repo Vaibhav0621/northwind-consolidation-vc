@@ -72,6 +72,17 @@ class ConsolidationTests(unittest.TestCase):
         self.assertEqual(docs["control_figures.json"]["journals"], {"posted": 14, "rejected": 2, "held_for_review": 4})
         self.assertTrue(any(i["code"] == "PROMPT_INJECTION" for i in docs["issues.json"]))
 
+    def test_duplicate_journal_detection_ignores_numeric_formatting(self):
+        path = self.data / "adjustments.json"
+        batch = json.loads(path.read_text())
+        duplicate = next(e for e in batch["entries"] if e["id"] == "JE-019")
+        duplicate["lines"][0]["debit"] = "4.8e4"
+        duplicate["lines"][1]["credit"] = "48000"
+        path.write_text(json.dumps(batch, indent=2), encoding="utf-8")
+        _, docs, _ = self.engine()
+        journal = next(e for e in docs["journal_register.json"] if e["id"] == "JE-019")
+        self.assertEqual(journal["status"], "held")
+
     def test_mapping_and_cost_centre_rows(self):
         engine, docs, _ = self.engine()
         deferred = [r for r in engine.local if r["entity"] == "UK" and r["stage"] == "normalization" and r["account"] == "2300"]

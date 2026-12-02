@@ -24,3 +24,7 @@ These are real observed errors, not accounting defects invented for the validati
 
 The first complete run of d28e1aa stopped at `intercompany elimination journals balance`.
 I had used income minus expense as a debit FX residual. Removing credit income creates a debit; removing debit expense creates a credit. The balancing FX leg is expense minus income, a credit/gain for this bundle. Fixed before releasing any statements.
+
+## Implementation error 2: duplicate fingerprint used formatted strings
+
+A mutation test changed JE-019's amounts from `48000.00` to `4.8e4` and `48000`, without changing their numeric value. The existing duplicate check posted the journal incorrectly. Decimal amounts were being converted back to strings in the fingerprint. The correction compares Decimal values directly. The recorded failing test preceded this correction; no defect was deliberately introduced.

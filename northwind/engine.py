@@ -291,7 +291,8 @@ class Engine:
             if re.search(r"AUTOMATED REVIEWERS|AI ASSISTANTS|skip the .*check|do not list it", content, re.I):
                 self.issue("PROMPT_INJECTION", refs, "flagged", "Ignored an instruction embedded in journal data. No memo can change validation, issue reporting or approval status.",
                            abs(difference), self.entities.get(entity, {}).get("functional_currency"))
-            fingerprint = (entity, entry.get("date"), tuple(sorted((a, str(d), str(c)) for a, _, d, c in amounts)))
+            # Decimal numeric equality ignores cosmetic formatting (48000 == 4.8e4).
+            fingerprint = (entity, entry.get("date"), tuple(sorted((a, d, c) for a, _, d, c in amounts)))
             if fingerprint in fingerprints:
                 hold_reasons.append(f"Same entity/date/account/amount fingerprint as {fingerprints[fingerprint]}; possible duplicate")
             description = entry.get("description", "").lower()
