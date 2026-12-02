@@ -387,7 +387,7 @@ class Engine:
             target[row["doc_ref"]] = row
         if set(uk) - set(us):
             raise Blocked("UK intercompany invoice has no US counter-leg")
-        for key in set(us) & set(uk):
+        for key in sorted(set(us) & set(uk)):
             self.check(f"matched invoice {key}", us[key]["doc_date"] == uk[key]["doc_date"] and
                        decimal(us[key]["doc_amount"]) == decimal(uk[key]["doc_amount"]), [us[key]["_ref"], uk[key]["_ref"]])
         total_us = sum((decimal(r["doc_amount"]) for r in us.values()), ZERO)

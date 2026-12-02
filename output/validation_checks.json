@@ -1150,6 +1150,14 @@
     ]
   },
   {
+    "name": "matched invoice INV-US-2201",
+    "status": "pass",
+    "evidence": [
+      "data/intercompany.csv:2",
+      "data/intercompany.csv:7"
+    ]
+  },
+  {
     "name": "matched invoice INV-US-2224",
     "status": "pass",
     "evidence": [
@@ -1163,14 +1171,6 @@
     "evidence": [
       "data/intercompany.csv:4",
       "data/intercompany.csv:9"
-    ]
-  },
-  {
-    "name": "matched invoice INV-US-2201",
-    "status": "pass",
-    "evidence": [
-      "data/intercompany.csv:2",
-      "data/intercompany.csv:7"
     ]
   },
   {

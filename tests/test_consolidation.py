@@ -3,8 +3,11 @@ import csv
 from decimal import Decimal as D
 import io
 import json
+import os
 from pathlib import Path
 import shutil
+import subprocess
+import sys
 import tempfile
 import unittest
 
@@ -134,6 +137,17 @@ class ConsolidationTests(unittest.TestCase):
         self.assertEqual(source_before, {p.name: p.read_bytes() for p in self.data.iterdir()})
         self.assertEqual(first["control_figures_vc.json"], first["control_figures.json"])
         self.assertEqual(self.run_cli("--strict"), 2)
+
+    def test_reproducibility_across_process_hash_seeds(self):
+        snapshots = []
+        for seed in ["1", "2", "3"]:
+            environment = dict(os.environ, PYTHONHASHSEED=seed)
+            result = subprocess.run([sys.executable, "-S", "-m", "northwind", "--input", str(self.data), "--output", str(self.output)],
+                                    cwd=ROOT, env=environment, capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            snapshots.append({p.name: p.read_bytes() for p in self.output.iterdir()})
+        self.assertEqual(snapshots[0], snapshots[1])
+        self.assertEqual(snapshots[1], snapshots[2])
 
     def test_resolved_input_copy_passes_strict_release_gate(self):
         with (self.data / "fx_rates.csv").open("a", encoding="utf-8") as stream:

@@ -43,3 +43,7 @@ I initially made `--strict` always return 2 and labelled every successful run as
 Git's initial automatic line-ending conversion stored LF blobs even though the untouched supplied CSV files contain CRLF. A later generic CSV attribute would have checked them out as LF and changed the input hashes on a fresh clone. Inspection compared a stored baseline blob against the original file and proved identical text but different bytes. The fix is `data/** -text`, recording the original CRLF exports without editing them. This correction preserves actual supplied bytes and is checked in a fresh clone.
 
 Git also warned that optional verification/transcript JSON writers used Windows default CRLF while repository JSON is LF. Those writers now explicitly use LF, keeping a rerun in a fresh checkout clean. Calculation outputs already used byte writes with explicit LF.
+
+## Fresh-clone audit ordering defect
+
+The first fresh clone (90e84c7) passed its run, all tests and independent recomputation. Source bytes and all financial outputs matched, but `validation_checks.json` differed and dirtied the checkout. The cause was iteration of the matched-invoice set without sorting. A regression using three separate process hash seeds failed before correction. Sorting the keys fixes audit ordering; the final fresh-clone check is repeated after this change.
