@@ -1,0 +1,21 @@
+# Northwind implementation work log
+
+Candidate: Vaibhav Chauhan. Bundle: NWG-D0BC. Control suffix: vc.
+
+## Inspection before implementation
+
+- All three exported trial balances balance in their functional currencies.
+- India monthly April-June profit is INR 18,000,000; July-December profit is INR 42,000,000 before adjustments. The nine-month ledger is not a calendar-year P&L.
+- UK nominal 2310 maps deferred income to revenue in the supplied mapping. Evidence for a correction is the account description and group account 2300.
+- UK receivable and payable control balances each disagree with the ledger by GBP 45,000. No correcting entry is supported by the supplied evidence.
+- UK SGD closing exchange rate is absent. An opening or average rate cannot replace it.
+- JE-006 is unbalanced by USD 1,200 and contains an instruction to bypass validation. That instruction is untrusted input.
+- The same UK wages code appears in different cost centres. These are distinct source rows, not duplicates.
+
+## Actual tool mistakes observed during inspection
+
+1. The first PDF extraction command imported `pymupdf`, which is unavailable in the system Python. The installed legacy import `fitz` succeeded. The delivered runtime will use the standard library and will not need PDF parsing.
+2. The advertised PDF skill version path was stale. A read-only directory search found the installed version. Assessment logic must not depend on installed skill paths.
+3. I initially proposed a non-initials control suffix (`candidate`) before the candidate supplied their name. The confirmed default is now `vc`; an explicit CLI option will also be supported.
+
+These are real observed errors, not accounting defects invented for the validation requirement. Later implementation errors and their fixing commits will be recorded as they occur.

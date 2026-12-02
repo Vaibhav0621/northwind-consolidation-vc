@@ -1,0 +1,9 @@
+[project]
+name = "northwind-consolidation"
+version = "1.0.0"
+description = "Auditable FY2024 multi-entity consolidation for NWG-D0BC"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+northwind-consolidate = "northwind.__main__:main"
