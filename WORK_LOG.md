@@ -47,3 +47,7 @@ Git also warned that optional verification/transcript JSON writers used Windows 
 ## Fresh-clone audit ordering defect
 
 The first fresh clone (90e84c7) passed its run, all tests and independent recomputation. Source bytes and all financial outputs matched, but `validation_checks.json` differed and dirtied the checkout. The cause was iteration of the matched-invoice set without sorting. A regression using three separate process hash seeds failed before correction. Sorting the keys fixes audit ordering; the final fresh-clone check is repeated after this change.
+
+## Final verification
+
+Fresh checkout 3644309 passes `python -S -m northwind`, all 15 unittest cases and all 17 independent rational checks. Every source byte and generated output byte matches the working submission, and the checkout remains clean. Architecture has five visually inspected pages; reflection has one. The final package remains provisional for the explicitly unresolved SGD rate, two control disagreements and four held journals. No repository was published and no email was sent.

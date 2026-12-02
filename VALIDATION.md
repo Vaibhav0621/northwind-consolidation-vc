@@ -53,6 +53,8 @@ All tests modify temporary copies and verify original sources remain unchanged:
 
 Source-control check: initial Git auto-normalization stored LF versions of the supplied CRLF CSVs. The original working inputs were never changed. `data/** -text` restores byte preservation in repository blobs/checkouts; the correction is recorded transparently in the work log. Fresh-clone verification checks source hashes and generated outputs, not just text equality.
 
+Final fresh-clone evidence is committed in `verification/fresh_clone_check.json`: checkout 3644309 ran consolidation, all 15 tests and all 17 independent checks successfully with Python site packages disabled (`-S`). All source bytes and all generated output bytes matched this workspace, and the checkout remained clean. Later commits add only documentation/evidence/transcript snapshots, not calculation changes.
+
 ## Three real AI implementation mistakes
 
 These are actual failures observed during development; none was deliberately inserted to satisfy the assessment. Full failing tool outputs are in the transcript.

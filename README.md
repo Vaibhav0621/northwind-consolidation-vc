@@ -61,6 +61,8 @@ python -m northwind --trace 1700
 
 The independent checker uses exact rational arithmetic, separately specified account sets and journal decisions, and no imports from the engine. It writes `verification/independent_results.json`; it is specific to this original bundle/default decisions. Account `1700` traces goodwill; `7300` traces FX. The trace prints contributions and original source lines. For statement totals, follow the formula/source references and account postings in `audit_trail.json`.
 
+`verification/fresh_clone_check.json` records a successful fresh-clone run with site packages disabled, all 15 tests/17 independent checks, identical source/output bytes and a clean checkout.
+
 ## Changed inputs and review
 
 ```sh

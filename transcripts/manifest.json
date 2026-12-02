@@ -1,16 +1,16 @@
 {
   "format": "Original JSONL response-item records for all user/assistant messages and tool calls/results, plus interruption records",
-  "source_log_sha256_at_snapshot": "e155c9d8d3261f9b7761da37c3a5f296b7982315b06ace1be2ea5e5a93f00648",
-  "export_sha256": "164c35d5699c31e0434b76a530ef3dcca33c166823c0c1c2478ec63a7487e378",
-  "exported_at_utc": "2026-12-02T10:57:52.364952+00:00",
-  "conversation_cutoff_utc": "2026-12-02T10:57:45.156Z",
-  "exported_record_count": 134,
+  "source_log_sha256_at_snapshot": "c75aafa55021aa03306e906b1f6b935102fa92bb52118ccae3f9d636d6391f90",
+  "export_sha256": "ffc3e58fb199fdaf99add772a843decd44f0136cd5a2b3fd7b36d630d39ccabc",
+  "exported_at_utc": "2026-12-02T11:29:25.504637+00:00",
+  "conversation_cutoff_utc": "2026-12-02T11:29:24.175Z",
+  "exported_record_count": 141,
   "record_counts": {
-    "message": 20,
-    "custom_tool_call": 46,
-    "custom_tool_call_output": 45,
-    "function_call_output": 13,
-    "function_call": 9,
+    "message": 21,
+    "custom_tool_call": 48,
+    "custom_tool_call_output": 47,
+    "function_call_output": 14,
+    "function_call": 10,
     "turn_aborted": 1
   },
   "redactions": {
