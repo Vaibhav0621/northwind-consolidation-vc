@@ -1,8 +1,8 @@
 {
   "status": "completed_with_issues",
   "final_signoff_ready": false,
-  "run_id": "ee03d3d7af9811e3e33ef17188b7f7f0f2200214823d414c43afc94b7339dad7",
-  "checks_passed": 62,
+  "run_id": "dadb6146865715100610a64bbc8bbfe2b4cf1d2b7a6bca1fc3b5bd78dc7f81fb",
+  "checks_passed": 77,
   "control_exceptions": 2,
   "unresolved_measurements": 1,
   "held_journals": 4,

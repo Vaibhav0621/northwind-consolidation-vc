@@ -54,6 +54,33 @@ class ConsolidationTests(unittest.TestCase):
         fx = next(r for r in engine.eliminations if r["entry_id"] == "ELIM-IC-PL" and r["account"] == "7300")
         self.assertLess(fx["value"].constant, 0)
 
+    def test_all_consolidation_batches_balance_with_explicit_acquisition_legs(self):
+        engine, docs, _ = self.engine()
+        batches = {r["entry_id"] for r in engine.eliminations}
+        self.assertEqual(batches, {"ELIM-IC-BS", "ELIM-IC-PL", "ELIM-INV-UK", "ELIM-ACQ-IN",
+                                   "ELIM-OPENING-EQUITY", "ELIM-NCI-TRANSLATION", "ELIM-NCI-PROFIT"})
+        for entry in batches:
+            rows = [r for r in engine.eliminations if r["entry_id"] == entry]
+            self.assertTrue(sum((r["value"] for r in rows), Amount()).exact_zero(), entry)
+            self.assertTrue(all(r["source_refs"] for r in rows))
+        acquisition = [r for r in engine.eliminations if r["entry_id"] == "ELIM-ACQ-IN"]
+        self.assertEqual({r["account"] for r in acquisition}, {"3100", "3200", "1610", "1700", "3400", "3300"})
+        self.assertEqual(len(docs["consolidation_journals.json"]), 7)
+        self.assertTrue(all(j["balanced"] for j in docs["consolidation_journals.json"]))
+
+    def test_ownership_change_updates_nci_and_goodwill_without_prorating_revenue(self):
+        before, _, _ = self.engine()
+        self.edit_csv("entities.csv", lambda rows: next(r for r in rows if r["entity_id"] == "IN").update(ownership_pct="70"))
+        path = self.data / "acquisition_note.md"
+        path.write_bytes(path.read_bytes().replace(b"80%", b"70%"))
+        after, _, _ = self.engine()
+        self.assertLess(abs(after.nci_profit.constant - before.nci_profit.constant * D("1.5")), D("1e-35"))
+        self.assertLess(abs(after.nci_closing.constant - before.nci_closing.constant * D("1.5")), D("1e-35"))
+        expected_goodwill_change = D("67800000") / (D("1.2530") * D("85.62"))
+        self.assertLess(abs(after.goodwill.constant - before.goodwill.constant - expected_goodwill_change), D("1e-35"))
+        self.assertTrue((after.revenue - before.revenue).exact_zero())
+        self.assertTrue((after.profit - before.profit).exact_zero())
+
     def test_missing_rate_propagates_but_cancels_from_translation(self):
         engine, docs, _ = self.engine()
         figures = docs["control_figures.json"]

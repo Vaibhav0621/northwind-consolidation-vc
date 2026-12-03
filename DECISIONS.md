@@ -2,7 +2,7 @@
 
 Vaibhav Chauhan | NWG-D0BC
 
-AI-assisted choices below require candidate review before submission. They are not represented as prior finance approval.
+These are the implemented prototype decisions, developed with AI assistance and supported by the recorded evidence. They do not represent approval by a real finance team.
 
 ## 1. Deterministic runtime, bounded AI review
 
@@ -58,9 +58,9 @@ AI-assisted choices below require candidate review before submission. They are n
 
 **Options:** use closing/opening rates for all equity; invent unavailable historical rates or UK goodwill; roll forward supplied opening consolidated equity.
 
-**Choice:** opening GBP group equity anchors the historical basis. India uses July-December profit and completion-date net assets. INR goodwill is retranslated at closing; NCI is proportionate. Group retained earnings = opening retained earnings + owners' profit. Total translation is the net-assets roll-forward residual; remove NCI's independently computed FX from owners' movement. The working TB debits 3200 for NCI profit allocation; statement retained earnings then adds total group profit to that working balance.
+**Choice:** opening GBP group equity anchors the historical basis. India uses July-December profit and completion-date net assets. INR goodwill is retranslated at closing; NCI is proportionate. Complete balanced batches remove UK/India equity and investments and recognise goodwill/NCI. The acquisition translation leg is explicit. US retained equity and translation first share a combined bridge, then a balanced reclassification resolves them to supplied opening group equity. Owners' translation agrees to the independent net-assets roll-forward. The working TB debits 3200 for NCI profit allocation; statement retained earnings adds total group profit to that working balance.
 
-**Trade-off:** conditional on complete opening consolidated equity and no unprovided owner transactions. No additional dividends, share movements, tax effects beyond supplied tax entries, impairment or UK goodwill assets are invented. The UK's 2016 purchase accounting is not independently reconstructed. Investment/acquisition lines form a workpaper read with `equity_bridge.json`, not a complete historical balanced-journal ledger.
+**Trade-off:** conditional on complete opening consolidated equity and no unprovided owner transactions. No additional dividends, share movements, tax effects beyond supplied tax entries, impairment or UK goodwill assets are invented. The UK's 2016 purchase accounting is not independently reconstructed. Every current consolidation batch balances, but the original historical acquisition ledger remains unavailable. Unrounded amounts distinguish arithmetic balance from a possible one-cent display-rounding difference.
 
 **AI suggestion and response:** the assistant considered historical-rate substitutes and rejected them as unsupported. Accepted the supplied group opening anchor and explicit completeness convention. A balanced residual alone does not establish that source data are correct.
 

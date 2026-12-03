@@ -97,6 +97,48 @@
     {
       "name": "journal counts",
       "pass": true
+    },
+    {
+      "name": "exported batch ELIM-ACQ-IN",
+      "unrounded_difference_gbp": "0",
+      "tolerance_gbp": "1e-35",
+      "pass": true
+    },
+    {
+      "name": "exported batch ELIM-IC-BS",
+      "unrounded_difference_gbp": "0",
+      "tolerance_gbp": "1e-35",
+      "pass": true
+    },
+    {
+      "name": "exported batch ELIM-IC-PL",
+      "unrounded_difference_gbp": "0",
+      "tolerance_gbp": "1e-35",
+      "pass": true
+    },
+    {
+      "name": "exported batch ELIM-INV-UK",
+      "unrounded_difference_gbp": "0",
+      "tolerance_gbp": "1e-35",
+      "pass": true
+    },
+    {
+      "name": "exported batch ELIM-NCI-PROFIT",
+      "unrounded_difference_gbp": "0",
+      "tolerance_gbp": "1e-35",
+      "pass": true
+    },
+    {
+      "name": "exported batch ELIM-NCI-TRANSLATION",
+      "unrounded_difference_gbp": "0",
+      "tolerance_gbp": "1e-35",
+      "pass": true
+    },
+    {
+      "name": "exported batch ELIM-OPENING-EQUITY",
+      "unrounded_difference_gbp": "0",
+      "tolerance_gbp": "1e-35",
+      "pass": true
     }
   ],
   "all_passed": true

@@ -1,20 +1,20 @@
 {
   "format": "Original JSONL response-item records for all user/assistant messages and tool calls/results, plus interruption records",
-  "source_log_sha256_at_snapshot": "c75aafa55021aa03306e906b1f6b935102fa92bb52118ccae3f9d636d6391f90",
-  "export_sha256": "ffc3e58fb199fdaf99add772a843decd44f0136cd5a2b3fd7b36d630d39ccabc",
-  "exported_at_utc": "2026-12-02T11:29:25.504637+00:00",
-  "conversation_cutoff_utc": "2026-12-02T11:29:24.175Z",
-  "exported_record_count": 141,
+  "source_log_sha256_at_snapshot": "514c81cb00121803b6dab9e2a326142ddebe4bd9f7ae69aef76cf68594f02051",
+  "export_sha256": "2e27f81e1f6b6aa2ba55b4d4eb28165b7657b878b71c12e2052810b03b18ae7d",
+  "exported_at_utc": "2026-12-03T05:46:50.439176+00:00",
+  "conversation_cutoff_utc": "2026-12-03T05:46:48.847Z",
+  "exported_record_count": 218,
   "record_counts": {
-    "message": 21,
-    "custom_tool_call": 48,
-    "custom_tool_call_output": 47,
-    "function_call_output": 14,
+    "message": 50,
+    "custom_tool_call": 71,
+    "custom_tool_call_output": 70,
+    "function_call_output": 16,
     "function_call": 10,
     "turn_aborted": 1
   },
   "redactions": {
-    "personal_email": 1,
+    "personal_email": 3,
     "secret": 0
   },
   "coverage": "All conversation/tool records in the selected source up to the cutoff; includes failed attempts and dead ends. No summaries substituted.",

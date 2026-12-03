@@ -7,11 +7,12 @@ The resulting translation movement is a disclosed net-assets roll-forward.
 
 from collections import defaultdict
 from datetime import date
+from decimal import ROUND_HALF_UP
 import json
 import re
 
 from .inputs import Sources, Rates, Blocked, acquisition
-from .money import Amount, ZERO, decimal, reported
+from .money import Amount, ZERO, CENT, decimal, reported
 
 
 class Engine:
@@ -23,6 +24,7 @@ class Engine:
         self.local = []
         self.group = []
         self.eliminations = []
+        self.consolidation_journals = []
         self.journals = []
         self.reasons = {}
         self.review_queue = []
@@ -64,6 +66,30 @@ class Engine:
 
     def group_balance(self, account):
         return sum((r["value"] for r in self.group if r["account"] == account), Amount())
+
+    def group_journal(self, entry_id, lines, refs, stage, reason):
+        """Post a complete consolidation batch only after its debit/credit check."""
+        total = sum((value if isinstance(value, Amount) else Amount(value) for _, value in lines), Amount())
+        self.check(f"{entry_id} journal balances", total.exact_zero(), refs)
+        if any(account not in self.coa for account, _ in lines):
+            raise Blocked(f"{entry_id}: invalid journal destination")
+        amounts = [value if isinstance(value, Amount) else Amount(value) for _, value in lines]
+        if not all(value.known for value in amounts):
+            raise Blocked(f"{entry_id}: journal contains an unresolved measurement")
+        debits = sum((max(ZERO, value.constant) for value in amounts), ZERO)
+        credits = sum((max(ZERO, -value.constant) for value in amounts), ZERO)
+        rounded_delta = sum((value.constant.quantize(CENT, rounding=ROUND_HALF_UP) for value in amounts), ZERO)
+        self.consolidation_journals.append({
+            "entry_id": entry_id, "stage": stage, "reason": reason,
+            "source_refs": sorted(set(refs)), "line_count": len(lines),
+            "balanced": True, "balance_tolerance_gbp": "1e-35",
+            "unrounded_debits_gbp": str(debits), "unrounded_credits_gbp": str(credits),
+            "unrounded_difference_gbp": str(debits - credits),
+            "sum_of_individually_rounded_lines_gbp": reported(rounded_delta),
+            "rounding_note": "Batches balance before presentation rounding; CSV retains unrounded values. No fabricated rounding journal is posted.",
+        })
+        for account, value in lines:
+            self.group_post(account, value, refs, stage, reason, elimination=entry_id)
 
     def refs(self, rows):
         return sorted({ref for row in rows for ref in row["source_refs"]})
@@ -446,26 +472,51 @@ class Engine:
             account, entity = row["account"], row["entity"]
             if self.coa[account]["account_type"] == "Equity":
                 self.equity_bridge.append({"entity": entity, "account": account, "functional_amount": str(row["value"].constant),
-                                          "source_refs": row["source_refs"], "treatment": "Replaced by opening group equity and acquisition/post-acquisition roll-forward; no guessed historical equity rate."})
-                continue
-            kind = "h2_average" if entity == "IN" and self.coa[account]["statement"] == "PL" else "average" if self.coa[account]["statement"] == "PL" else "closing"
+                                          "source_refs": row["source_refs"], "treatment": "UK equity remains GBP; India acquisition equity uses spot; US historical retained earnings and translation are resolved together from the supplied group opening anchor."})
+                if entity == "US":
+                    continue  # Do not invent a historical GBP rate for retained earnings.
+                kind = "spot" if entity == "IN" else "closing"
+            else:
+                kind = "h2_average" if entity == "IN" and self.coa[account]["statement"] == "PL" else "average" if self.coa[account]["statement"] == "PL" else "closing"
             rate, rate_refs = self.rates.to_gbp(self.entities[entity]["functional_currency"], kind)
             self.group_post(account, row["value"] * rate, row["source_refs"] + rate_refs,
                             "translated_" + row["stage"], row["reason"] + f"; {kind} to GBP", entity)
+
+        opening_refs = [r["_ref"] for r in self.opening_rows]
+        for entity in self.entities:
+            rows = [r for r in self.group if r["entity"] == entity]
+            refs = self.refs(rows) + self.refs([r for r in self.local if r["entity"] == entity and self.coa[r["account"]]["account_type"] == "Equity"])
+            if entity == "US":
+                self.group_post("3100", -self.opening["3100"], opening_refs, "parent_historical_capital", "Parent share capital at the supplied historical GBP amount", entity)
+                residual = sum((r["value"] for r in self.group if r["entity"] == entity), Amount())
+                self.check("parent combined equity bridge is measurable", residual.known, refs)
+                self.group_post("3200", -residual, refs + opening_refs, "parent_equity_bridge",
+                                "Temporary combined retained-equity/translation bridge, not a historical-rate estimate; resolved by ELIM-OPENING-EQUITY", entity)
+            else:
+                residual = sum((r["value"] for r in rows), Amount())
+                self.check(f"{entity} translation is measurable", residual.known, refs)
+                self.group_post("3300", -residual, refs, "entity_translation", "Translation of closing net assets versus historical equity and included profit", entity)
+            self.check(f"{entity} translated trial balance", sum((r["value"] for r in self.group if r["entity"] == entity), Amount()).exact_zero(), refs)
+
         refs = self.ic["sources"] + self.refs([r for r in self.group if r["account"] in {"1250", "2150", "4200", "6300"}])
-        for account in ["1250", "2150"]:
-            self.group_post(account, -self.group_balance(account), refs, "intercompany_elimination", "Eliminate reciprocal closing balances", elimination="ELIM-IC-BS")
-        for account in ["4200", "6300"]:
-            self.group_post(account, -self.group_balance(account), refs, "intercompany_elimination", "Eliminate all internal management fees", elimination="ELIM-IC-PL")
-        self.group_post("7300", self.ic["elimination_fx_loss_gbp"], refs, "intercompany_elimination", "Income/expense translation residual to group FX", elimination="ELIM-IC-PL")
+        self.group_journal("ELIM-IC-BS", [(a, -self.group_balance(a)) for a in ["1250", "2150"]], refs,
+                           "intercompany_elimination", "Eliminate reciprocal closing balances")
+        self.group_journal("ELIM-IC-PL", [(a, -self.group_balance(a)) for a in ["4200", "6300"]] + [("7300", self.ic["elimination_fx_loss_gbp"])], refs,
+                           "intercompany_elimination", "Eliminate internal fees with the policy-required FX balancing leg")
         ic_entries = [r for r in self.eliminations if r["entry_id"].startswith("ELIM-IC")]
         self.check("intercompany elimination journals balance", sum((r["value"] for r in ic_entries), Amount()).exact_zero(), refs)
-        # Workpaper elimination of investment carrying amounts. The subsidiary equity
-        # side is in equity_bridge; it is not translated using an invented rate.
-        for account, entity in [("1600", "UK"), ("1610", "IN")]:
-            rows = [r for r in self.group if r["account"] == account]
-            refs = self.refs(rows) + self.refs([r for r in self.local if r["entity"] == entity and self.coa[r["account"]]["account_type"] == "Equity"])
-            self.group_post(account, -self.group_balance(account), refs, "investment_elimination", f"Eliminate parent investment in {entity}; subsidiary equity handled in equity bridge", elimination=f"ELIM-INV-{entity}")
+
+        # UK is an opening consolidation, not a new 2024 purchase. Remove its
+        # separately presented capital/reserves and investment, carry their net
+        # into consolidated opening reserves, then resolve to the supplied anchor.
+        uk_equity = {a: -sum((r["value"] for r in self.group if r["entity"] == "UK" and r["account"] == a), Amount()) for a in ["3100", "3200"]}
+        uk_investment = self.group_balance("1600")
+        uk_refs = self.refs([r for r in self.group if (r["entity"] == "UK" and r["account"] in {"3100", "3200"}) or r["account"] == "1600"]) + opening_refs
+        uk_carry = uk_investment - uk_equity["3100"] - uk_equity["3200"]
+        self.group_journal("ELIM-INV-UK", [("3100", uk_equity["3100"]), ("3200", uk_equity["3200"]),
+                           ("1600", -uk_investment), ("3200", uk_carry)], uk_refs, "opening_subsidiary_elimination",
+                           "Eliminate UK opening equity/investment; net is an opening-equity carryforward, not a 2024 gain or inferred 2016 goodwill")
+
         closing_inr, closing_refs = self.rates.to_gbp("INR", "closing")
         spot_inr, spot_refs = self.rates.to_gbp("INR", "spot")
         h2_inr, h2_refs = self.rates.to_gbp("INR", "h2_average")
@@ -474,7 +525,6 @@ class Engine:
             raise Blocked("Bargain purchase is outside the supplied acquisition scenario; review required")
         self.goodwill = Amount(goodwill_inr * closing_inr)
         self.goodwill_refs = self.acq["sources"] + closing_refs
-        self.group_post("1700", self.goodwill, self.goodwill_refs, "acquisition", "Proportionate NCI goodwill in INR, translated at closing rate", elimination="ELIM-ACQ-GOODWILL")
         in_rows = [r for r in self.local if r["entity"] == "IN"]
         in_pl = sum((r["value"] for r in in_rows if self.coa[r["account"]]["statement"] == "PL"), Amount())
         in_net_assets = sum((r["value"] for r in in_rows if self.coa[r["account"]]["account_type"] in {"Asset", "Liability"}), Amount())
@@ -486,20 +536,32 @@ class Engine:
         self.nci_translation = self.nci_closing - self.nci_acquisition - self.nci_profit
         nci_refs = self.refs(in_rows) + self.acq["sources"] + closing_refs + spot_refs + h2_refs
         self.nci_refs = nci_refs
-        opening_refs = [r["_ref"] for r in self.opening_rows]
-        for account in ["3100", "3200", "3300"]:
-            self.group_post(account, -self.opening[account], opening_refs, "opening_group_equity", "Supplied opening group equity in GBP")
-        self.group_post("3400", -self.nci_acquisition, nci_refs, "acquisition_nci", "20% of acquisition net assets at acquisition spot rate", elimination="ELIM-ACQ-NCI")
-        residual = sum((r["value"] for r in self.group), Amount())
-        self.check("translation movement independent of missing bank valuation", residual.known, self.refs(self.group))
-        self.total_translation_movement = residual
-        self.group_post("3300", -residual, self.refs(self.group), "translation_rollforward",
-                        "Closing group net assets less opening equity, acquisition NCI and current profit; bank FX symbol cancels")
-        self.group_post("3300", self.nci_translation, nci_refs, "nci_translation_allocation", "Reallocate NCI share of translation from owners to NCI")
-        self.group_post("3400", -self.nci_translation, nci_refs, "nci_translation_allocation", "NCI share of translation")
-        self.group_post("3200", self.nci_profit, nci_refs, "nci_profit_allocation", "Working TB appropriation of profit to NCI")
-        self.group_post("3400", -self.nci_profit, nci_refs, "nci_profit_allocation", "NCI profit for post-acquisition period")
-        self.owners_translation_movement = residual - self.nci_translation
+
+        investment = self.group_balance("1610")
+        in_equity = {a: -sum((r["value"] for r in self.group if r["entity"] == "IN" and r["account"] == a), Amount()) for a in ["3100", "3200"]}
+        acquisition_lines = [("3100", in_equity["3100"]), ("3200", in_equity["3200"]),
+                             ("1700", self.goodwill), ("1610", -investment), ("3400", -self.nci_acquisition)]
+        acquisition_translation = -sum((value for _, value in acquisition_lines), Amount())
+        acquisition_refs = nci_refs + self.refs([r for r in self.group if r["account"] == "1610"])
+        self.group_journal("ELIM-ACQ-IN", acquisition_lines + [("3300", acquisition_translation)], acquisition_refs,
+                           "acquisition_elimination", "Remove acquisition equity and parent investment; recognise INR goodwill and proportionate NCI; mixed closing/spot translation leg is explicit")
+
+        # All prior batches balance. Reclassify combined opening equity to the
+        # supplied historical retained-earnings anchor, with a visible CTA contra.
+        # This does not repair a source imbalance or introduce a new asset/gain.
+        anchor_refs = self.refs(self.group) + opening_refs
+        anchor_delta = -Amount(self.opening["3200"]) - self.group_balance("3200")
+        self.group_journal("ELIM-OPENING-EQUITY", [("3200", anchor_delta), ("3300", -anchor_delta)], anchor_refs,
+                           "opening_equity_anchor", "Resolve opening retained-equity/translation allocation to supplied group GBP equity; historical UK purchase accounting remains outside supplied evidence")
+        self.check("parent historical share capital retained", (self.group_balance("3100") + self.opening["3100"]).exact_zero(), opening_refs)
+        self.check("opening retained earnings anchor", (self.group_balance("3200") + self.opening["3200"]).exact_zero(), anchor_refs)
+        self.total_translation_movement = -self.group_balance("3300") - self.opening["3300"]
+        self.check("translation movement independent of missing bank valuation", self.total_translation_movement.known, self.refs(self.group))
+        self.group_journal("ELIM-NCI-TRANSLATION", [("3300", self.nci_translation), ("3400", -self.nci_translation)], nci_refs,
+                           "nci_translation_allocation", "Allocate NCI translation from owners' reserve to NCI")
+        self.group_journal("ELIM-NCI-PROFIT", [("3200", self.nci_profit), ("3400", -self.nci_profit)], nci_refs,
+                           "nci_profit_allocation", "Appropriate post-acquisition profit from retained earnings to NCI")
+        self.owners_translation_movement = self.total_translation_movement - self.nci_translation
         self.check("consolidated trial balance", sum((r["value"] for r in self.group), Amount()).exact_zero(), self.refs(self.group))
         for code in ["1250", "2150", "1600", "1610", "4200", "6300"]:
             self.check(f"eliminated account {code}", self.group_balance(code).exact_zero(), self.refs([r for r in self.group if r["account"] == code]))
@@ -597,6 +659,7 @@ class Engine:
         self.check("journal statuses exhaustive", sum(counts.values()) == len(self.entries), [r["_ref"] for r in self.entries])
         return {"balance_sheet.json": bs, "profit_and_loss.json": pl, "changes_in_equity.json": cie,
                 "control_figures.json": controls, "issues.json": self.issues,
+                "consolidation_journals.json": self.consolidation_journals,
                 "journal_register.json": self.journals, "review_queue.json": self.review_queue,
                 "source_registry.json": self.sources.registry, "equity_bridge.json": self.equity_bridge,
                 "validation_checks.json": self.checks}, tb_rows

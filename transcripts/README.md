@@ -4,9 +4,9 @@
 
 The export copies original conversation records verbatim, except personal-email/recognized-secret redactions. It excludes platform-internal instructions, private reasoning, telemetry and duplicate internal event mirrors; those are not user/assistant/tool conversation. See `manifest.json` for the cutoff, record counts, redactions and hashes. The committed snapshot is taken while the chat is active and therefore cannot include interactions after its explicit cutoff.
 
-## Refresh before sending
+## Final snapshot and subsequent changes
 
-After the final contributing interaction, obtain the session export through Codex or refresh the local-log export:
+The included snapshot is refreshed during local submission finalization. Its explicit cutoff is in `manifest.json`; all contributing conversation/tool records through that cutoff are retained. Publishing the prepared repository does not itself require another AI transcript. If additional AI work later changes the submission, include that full contributing session too. To refresh the local-log export:
 
 ```sh
 python scripts/export_transcript.py --session "PATH_TO_THIS_CONTRIBUTING_SESSION.jsonl"

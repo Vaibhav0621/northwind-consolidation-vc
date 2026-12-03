@@ -18,6 +18,7 @@ BASE_FILES = {
     "eliminations.csv", "issues.json", "control_figures.json", "journal_register.json",
     "review_queue.json", "source_registry.json", "equity_bridge.json", "validation_checks.json",
     "audit_trail.json", "run_manifest.json", "run_status.json",
+    "consolidation_journals.json",
 }
 
 
@@ -49,6 +50,7 @@ def write_csv(path, rows, fields):
 def csv_amount(amount, reasons):
     data = amount.payload(reasons)
     return {"balance_gbp": f"{data['amount_gbp']:.2f}" if amount.known else "null",
+            "unrounded_balance_gbp": str(amount.constant) if amount.known else "null",
             "debit_gbp": f"{max(0, data['amount_gbp']):.2f}" if amount.known else "null",
             "credit_gbp": f"{max(0, -data['amount_gbp']):.2f}" if amount.known else "null",
             "constant_component_gbp": f"{reported(amount.constant):.2f}",
@@ -108,7 +110,7 @@ def main(argv=None):
                     "code_sha256": code_hashes, "decision_sha256": hashlib.sha256(raw_decisions).hexdigest(),
                     "stages": engine.stages, "initials": args.initials.lower(), "python_requirement": ">=3.11",
                     "arithmetic": "Decimal, 50 significant digits; no intermediate currency rounding",
-                    "elimination_format": "Signed workpaper contributions. IC entries are balanced journals; investment/acquisition lines are paired with subsidiary equity replaced in equity_bridge.json and opening group equity, not stand-alone journals."}
+                    "elimination_format": "Complete balanced journal batches, including subsidiary-equity, investment, goodwill, NCI, acquisition translation and supplied opening-equity anchor. See consolidation_journals.json for unrounded balance checks."}
         manifest["run_id"] = hashlib.sha256(json_bytes(manifest)).hexdigest()
         documents["run_manifest.json"] = manifest
         unresolved = engine.has_blockers()
@@ -123,11 +125,11 @@ def main(argv=None):
         for name, value in documents.items():
             if name != "run_status.json":
                 atomic_write(output / name, json_bytes(value))
-        fields = ["account_code", "account_name", "statement", "balance_gbp", "debit_gbp", "credit_gbp",
+        fields = ["account_code", "account_name", "statement", "balance_gbp", "unrounded_balance_gbp", "debit_gbp", "credit_gbp",
                   "constant_component_gbp", "unresolved_adjustments", "reason", "source_rows"]
         write_csv(output / "consolidated_tb.csv", [{**r, **csv_amount(r["value"], engine.reasons),
                    "source_rows": json.dumps(r["source_refs"])} for r in tb_rows], fields)
-        fields = ["entry_id", "entity", "account", "balance_gbp", "debit_gbp", "credit_gbp",
+        fields = ["entry_id", "entity", "account", "balance_gbp", "unrounded_balance_gbp", "debit_gbp", "credit_gbp",
                   "constant_component_gbp", "unresolved_adjustments", "reason", "explanation", "source_rows"]
         write_csv(output / "eliminations.csv", [{**r, **csv_amount(r["value"], engine.reasons), "explanation": r["reason"],
                    "source_rows": json.dumps(r["source_refs"])} for r in engine.eliminations], fields)

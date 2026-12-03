@@ -1,4 +1,4 @@
-# Northwind implementation work log
+# Northwind development notes
 
 Candidate: Vaibhav Chauhan. Bundle: NWG-D0BC. Control suffix: vc.
 
@@ -51,3 +51,9 @@ The first fresh clone (90e84c7) passed its run, all tests and independent recomp
 ## Final verification
 
 Fresh checkout 3644309 passes `python -S -m northwind`, all 15 unittest cases and all 17 independent rational checks. Every source byte and generated output byte matches the working submission, and the checkout remains clean. Architecture has five visually inspected pages; reflection has one. The final package remains provisional for the explicitly unresolved SGD rate, two control disagreements and four held journals. No repository was published and no email was sent.
+
+## Submission finalization
+
+The user authorized completion of all local preparation while explicitly excluding GitHub publishing. The investment/acquisition workpaper was strengthened into complete balanced journal batches. Subsidiary equity removals, parent investment credits, INR goodwill, proportionate NCI, the mixed-rate acquisition translation leg, the supplied opening-equity anchor and NCI allocations are now explicit in the elimination ledger. Unrounded amounts and a journal register distinguish exact balance from display rounding. The existing independent arithmetic path confirms that all financial control figures remain unchanged.
+
+Two further tests cover all consolidation batches and a changed ownership percentage. This version runs 77 mechanical checks, 17 regression tests and 24 independent checks, including exported journal batches. Supporting development/walkthrough documents were moved under docs; the submission root retains the required documents. Actual finance approval, external exchange rates, UK historical goodwill and personal experience were not invented.

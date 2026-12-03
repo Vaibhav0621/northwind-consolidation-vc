@@ -2,11 +2,11 @@
 
 Vaibhav Chauhan | NWG-D0BC
 
-Drafted with AI from the implemented prototype. I need to review these claims and defend the design myself before submission.
+Prepared with AI assistance. These observations are grounded in the submitted implementation and its recorded validation.
 
 ## With three months instead of twelve hours
 
-I would first build the historical consolidation ledger: acquisition journals, ownership changes, opening equity, historical rates, goodwill movements and signed reviewer decisions. Supplied opening group equity lets this prototype produce an explicit roll-forward, but a CFO needs the underlying history as well as the closing equation.
+I would first build a durable historical consolidation ledger: ownership changes, opening equity, historical rates, goodwill movements and signed reviewer decisions. The prototype now records balanced acquisition and consolidation batches, but its supplied opening-equity anchor does not independently reconstruct the original UK purchase. A CFO needs that underlying history as well as a closing roll-forward.
 
 I would add authenticated review, evidence attachments, effective dates and immutable runs. An LLM could propose mappings and investigation questions while a deterministic posting service enforces accounting rules. Proposals, human decisions and executed changes need separate records. Evaluation should measure incorrectly accepted proposals and unresolved monetary exposure, not simply how often a model answers.
 

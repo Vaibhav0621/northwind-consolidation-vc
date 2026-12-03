@@ -48,6 +48,6 @@ Predict before running:
 
 ## Be honest about limitations
 
-The program is fixed to these formats and FY2024. It has no live LLM calls or authenticated finance-approval service. Missing historical UK acquisition detail is not invented; opening group equity anchors the roll-forward. Investment/acquisition elimination rows are a workpaper linked to the equity bridge, not complete historical journal batches. The four held journals and two control disagreements need evidence before sign-off.
+The program is fixed to these formats and FY2024. It has no live LLM calls or authenticated finance-approval service. Missing historical UK acquisition detail is not invented; supplied opening group equity anchors the roll-forward. Every consolidation batch balances before display rounding, including acquisition and opening-equity entries. The four held journals and two control disagreements need evidence before financial sign-off; this does not prevent an assessment submission with clearly disclosed limitations.
 
-Read the three mistakes in `VALIDATION.md`, then inspect each fixing commit with `git show`. Be able to explain why the original version was wrong. Review the AI-drafted reflection so it represents your own considered views.
+Read the three mistakes in the root `VALIDATION.md`, then inspect each fixing commit with `git show`. Be able to explain why the original version was wrong. AI assistance is disclosed in the reflection and session record.

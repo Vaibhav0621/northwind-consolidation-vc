@@ -124,6 +124,13 @@ def main():
     checks.append({"name": "India adjusted post-acquisition profit", "independent_inr": number(in_profit), "pass": in_profit == F(35050000)})
     checks.append({"name": "unavailable final figures stay null", "pass": all(controls[k] is None for k in ["group_profit", "profit_owners", "total_assets", "total_equity", "sgd_bank_gbp"])})
     checks.append({"name": "journal counts", "pass": controls["journals"] == {"posted": 14, "rejected": 2, "held_for_review": 4}})
+    with (args.output / "eliminations.csv").open(newline="", encoding="utf-8") as stream:
+        eliminations = list(csv.DictReader(stream))
+    for entry_id in sorted({row["entry_id"] for row in eliminations}):
+        lines = [row for row in eliminations if row["entry_id"] == entry_id]
+        difference = sum((F(row["unrounded_balance_gbp"]) for row in lines), F(0))
+        checks.append({"name": f"exported batch {entry_id}", "unrounded_difference_gbp": str(difference),
+                       "tolerance_gbp": "1e-35", "pass": abs(difference) <= F("1e-35")})
     report = {"method": "Exact Fraction recomputation, explicit independent account sets and adjudicated journal IDs; no northwind imports",
               "scope": "Original NWG-D0BC inputs and default review decisions. Constants of unresolved expressions are not final valuations.",
               "checks": checks, "all_passed": all(c["pass"] for c in checks)}

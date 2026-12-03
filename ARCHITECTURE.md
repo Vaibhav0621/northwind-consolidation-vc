@@ -26,7 +26,7 @@ Assets/liabilities use closing rates; US P&L uses annual average; India post-acq
 
 Reconcile India's April-June profit to completion net assets, then move it into acquisition equity. Proportionate NCI is 20% of acquisition net assets at spot, plus post-acquisition profit at H2 average and its translation movement. Goodwill equals INR consideration less 80% of completion net assets, held in INR and translated at closing.
 
-Match intercompany legs by reference, direction, currency, date and original amount. Record a missing receiving-side management-fee invoice at closing. Remeasure the existing USD payable in UK books. Eliminate reciprocal closing balances and income/expense, with a balancing FX leg under the supplied policy. Remove parent investments; disclose the subsidiary-equity side in `equity_bridge.json`.
+Match intercompany legs by reference, direction, currency, date and original amount. Record a missing receiving-side management-fee invoice at closing. Remeasure the existing USD payable in UK books. Eliminate reciprocal balances and internal fees with the policy-required FX leg. Acquisition entries remove historical subsidiary equity and parent investment, recognise goodwill/NCI and disclose the acquisition translation leg. Every batch balances before posting.
 
 ## 3. Judgment, missing measurements and equity
 
@@ -36,11 +36,11 @@ Journals require a valid FY2024 date/entity, positive one-sided debit/credit lin
 
 For missing SGD closing FX, define **D = 40000 / closing_GBP_SGD - 23010**. Cash and FX profit each increase by D. Dependent published values are null with reasons and separately labelled constant components. Symbols cancel only algebraically; a supplied rate on a disposable test copy confirms the predicted cancellation from translation movement.
 
-Opening consolidated GBP equity is the historical anchor. Retained earnings roll forward by owners' profit. Total translation movement is closing net assets less opening equity, acquisition NCI and current profit; NCI's independently computed translation share is then allocated out of owners' reserve. This bridge is conditional on complete opening equity and no unprovided owner transactions/opening goodwill. We neither fabricate a historical US retained-earnings rate nor reconstruct the UK's 2016 acquisition. Extra tax effects are not inferred from absent tax rules. This convention is not proof of historical purchase accounting.
+Opening consolidated GBP equity is the historical anchor. UK equity stays in GBP; India's acquisition equity uses spot. US retained equity and translation initially share a combined bridge, because their historical split is unavailable. A balanced retained-equity/translation journal resolves it to the supplied group opening balance. NCI profit and translation are allocated separately. The resulting translation agrees with the independent net-assets roll-forward. This is conditional on complete opening equity and no unprovided owner transactions/opening goodwill. The UK's 2016 purchase accounting and extra tax effects are not invented.
 
 ## 4. Validation, correction and trust boundaries
 
-Checks precede release: raw/normalized/post-journal TBs, monthly-to-ledger ties, completion facts, six subledger controls, invoice legs, corrected intercompany balance, balanced IC batches, zero eliminated accounts, India net assets, consolidated TB, NCI/profit attribution, changes in equity, balance sheet and reference resolution.
+Checks precede release: raw/normalized/post-journal/translated TBs, monthly ties, completion facts, six subledger controls, invoice legs, corrected intercompany balances, every consolidation batch, eliminated accounts, opening equity, India net assets, NCI/profit attribution, changes in equity, balance sheet and reference resolution.
 
 Failure classes:
 
@@ -57,7 +57,7 @@ File text is untrusted, including CFO-approval claims. Runtime has no shell exec
 
 Trace a statement total through its formula and source references to account contributions in `audit_trail.json`, then physical source lines in `source_registry.json`. The TB retains all contributions, adjustments and eliminations. Goodwill links to consideration, ownership, completion net assets and closing cross-rate rows. Original amounts, unrounded calculations, assumptions and excluded journals stay distinct.
 
-`eliminations.csv` is a signed consolidation workpaper. IC batches are balanced double entries. Investment/acquisition lines are read with the subsidiary-equity replacement/opening-equity bridge, not mislabelled as independent balanced batches. This avoids inventing historical translations. Production needs fully balanced historical acquisition and consolidation journals.
+`eliminations.csv` contains complete balanced batches for IC, UK opening consolidation, India acquisition, the supplied opening-equity anchor and NCI allocations. The acquisition batch exposes equity debits, investment credit, goodwill, NCI and translation. Unrounded CSV values and `consolidation_journals.json` prove batch balance; independently rounded display lines can differ by a cent. No fabricated rounding entry is posted. Production still needs durable historical acquisition records and authenticated approval.
 
 One command generates all required outputs and audit evidence. Identical code/inputs/decisions yield byte-identical files. Each file is replaced atomically; status is written last. Multi-file publication is not transactional. Strict mode returns a readiness error while exceptions remain. An independent exact-rational checker specifies its own account sets/journal choices and never imports the engine. Mutation tests exercise rates, expenses, duplicate formats and failed reruns.
 

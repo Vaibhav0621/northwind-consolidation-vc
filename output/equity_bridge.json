@@ -7,7 +7,7 @@
       "data/group_coa.csv:18",
       "data/tb_us.csv:16"
     ],
-    "treatment": "Replaced by opening group equity and acquisition/post-acquisition roll-forward; no guessed historical equity rate."
+    "treatment": "UK equity remains GBP; India acquisition equity uses spot; US historical retained earnings and translation are resolved together from the supplied group opening anchor."
   },
   {
     "entity": "US",
@@ -17,7 +17,7 @@
       "data/group_coa.csv:19",
       "data/tb_us.csv:17"
     ],
-    "treatment": "Replaced by opening group equity and acquisition/post-acquisition roll-forward; no guessed historical equity rate."
+    "treatment": "UK equity remains GBP; India acquisition equity uses spot; US historical retained earnings and translation are resolved together from the supplied group opening anchor."
   },
   {
     "entity": "UK",
@@ -28,7 +28,7 @@
       "data/map_uk.csv:14",
       "data/tb_uk.csv:14"
     ],
-    "treatment": "Replaced by opening group equity and acquisition/post-acquisition roll-forward; no guessed historical equity rate."
+    "treatment": "UK equity remains GBP; India acquisition equity uses spot; US historical retained earnings and translation are resolved together from the supplied group opening anchor."
   },
   {
     "entity": "UK",
@@ -39,7 +39,7 @@
       "data/map_uk.csv:15",
       "data/tb_uk.csv:15"
     ],
-    "treatment": "Replaced by opening group equity and acquisition/post-acquisition roll-forward; no guessed historical equity rate."
+    "treatment": "UK equity remains GBP; India acquisition equity uses spot; US historical retained earnings and translation are resolved together from the supplied group opening anchor."
   },
   {
     "entity": "IN",
@@ -50,7 +50,7 @@
       "data/map_in.csv:12",
       "data/tb_in.csv:12"
     ],
-    "treatment": "Replaced by opening group equity and acquisition/post-acquisition roll-forward; no guessed historical equity rate."
+    "treatment": "UK equity remains GBP; India acquisition equity uses spot; US historical retained earnings and translation are resolved together from the supplied group opening anchor."
   },
   {
     "entity": "IN",
@@ -61,7 +61,7 @@
       "data/map_in.csv:13",
       "data/tb_in.csv:13"
     ],
-    "treatment": "Replaced by opening group equity and acquisition/post-acquisition roll-forward; no guessed historical equity rate."
+    "treatment": "UK equity remains GBP; India acquisition equity uses spot; US historical retained earnings and translation are resolved together from the supplied group opening anchor."
   },
   {
     "entity": "IN",
@@ -100,6 +100,6 @@
       "data/in_pl_monthly.csv:66",
       "data/in_pl_monthly.csv:67"
     ],
-    "treatment": "Replaced by opening group equity and acquisition/post-acquisition roll-forward; no guessed historical equity rate."
+    "treatment": "UK equity remains GBP; India acquisition equity uses spot; US historical retained earnings and translation are resolved together from the supplied group opening anchor."
   }
 ]

@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "purpose": "Explicit prototype decisions derived from supplied evidence; candidate should review before submission.",
+  "purpose": "Versioned prototype decisions derived from supplied source evidence; no real finance-team approval is implied.",
   "mapping_overrides": [
     {
       "entity": "UK",
       "local_account": "2310",
       "group_account": "2300",
       "reason": "The UK ledger says deferred income. Group 2300 is deferred income (liability); supplied mapping to 4100 would incorrectly recognise revenue.",
-      "reviewer": "AI-assisted evidence rule; disclosed to candidate",
+      "reviewer": "AI-assisted evidence rule; rationale disclosed in DECISIONS.md",
       "evidence_refs": ["data/tb_uk.csv:12", "data/map_uk.csv:13", "data/group_coa.csv:16"]
     }
   ],

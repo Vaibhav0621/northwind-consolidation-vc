@@ -5,3 +5,4 @@ __pycache__/
 tmp/
 .coverage
 output/*.tmp
+submission/EMAIL_TO_SEND.txt

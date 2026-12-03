@@ -1,0 +1,74 @@
+NORTHWIND ASSESSMENT - VAIBHAV CHAUHAN - NWG-D0BC
+
+The local submission is prepared. No GitHub repository has been created or
+configured, nothing has been pushed, and no email has been sent.
+
+1. CREATE AN EMPTY GITHUB REPOSITORY
+
+   Suggested name: northwind-consolidation-vc
+   Use private visibility unless you want/need public access.
+   Leave README, license and gitignore initialization off; this project already
+   has its own files and full Git history.
+
+2. PUSH THIS EXISTING REPOSITORY
+
+   Open PowerShell and run the following, replacing YOUR_USERNAME and the
+   repository name in the remote URL with the ones you actually created:
+
+   cd "C:\Users\Hp\Desktop\Northwind_TakeHome_v2"
+   git remote add origin "https://github.com/YOUR_USERNAME/northwind-consolidation-vc.git"
+   git push -u origin main
+
+   Complete GitHub authentication if requested. Pushing this existing history
+   preserves the original implementation and fixing commits.
+
+3. GRANT THE ASSESSOR ACCESS
+
+   For a private repository: GitHub repository -> Settings -> Collaborators ->
+   Add people. Use the GitHub username/email supplied by the assessor. Check
+   that the invitation is sent and let them know it is available.
+
+4. GENERATE YOUR FINAL EMAIL WITH THE REAL REPOSITORY LINK
+
+   In the same project folder:
+
+   python scripts\prepare_email.py
+
+   Open submission\EMAIL_TO_SEND.txt. The script fills the repository link
+   from origin; it does not send an email. No manual document edits are needed.
+
+5. SEND TO THE ORIGINAL ASSESSMENT CONTACT BEFORE THEIR DEADLINE
+
+   Copy the subject and body from EMAIL_TO_SEND.txt into your email application.
+   Both ARCHITECTURE.pdf and REFLECTION.pdf are committed; you may also attach
+   them. Use the recipient/deadline from the original assessment email. The
+   subject/body already contain bundle NWG-D0BC and your correct name.
+
+WHAT IS ALREADY PREPARED
+
+   - Working one-command application: python -m northwind
+   - Required reports in output, including control_figures_vc.json
+   - Architecture, seven decisions, validation and one-page reflection
+   - Balanced elimination/acquisition journal batches and source traceability
+   - Full Git history with actual AI mistakes and fixing commits
+   - Contributing conversation snapshot and disclosed AI assistance
+   - Regression, independent-calculation, PDF and fresh-clone verification
+
+EXPECTED PROGRAM STATUS
+
+   completed_with_issues is intentional for the supplied data. Missing SGD
+   closing FX, two control disagreements and four held journals are disclosed.
+   Unknown final figures are null. A complete assessment package is different
+   from financial sign-off on incomplete source evidence.
+
+OPTIONAL CHECK
+
+   python scripts\submission_check.py
+
+   The ready package and its checks are recorded in
+   verification\submission_readiness.json.
+
+FOLLOW-UP
+
+   docs\WALKTHROUGH.md explains the code and number-tracing exercises.
+   The assessment requires you to understand and defend your own submission.

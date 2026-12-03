@@ -19,12 +19,12 @@
   },
   "code_sha256": {
     "northwind/__init__.py": "7696ebca83990e5fc913be28080a25c948b3fee84f579d9591211ce60ed57a7b",
-    "northwind/__main__.py": "c9fd87a98af87b0723c8c08a5c37afe290cb0cc1d13dad1a3616cd7e061dc14b",
-    "northwind/engine.py": "42e363fdc8f7c6a3820ccf63e9926d88c8239f0a163f4e7f1fda547044788499",
+    "northwind/__main__.py": "e567379e890906f50a27f56c76690c2fc504e9ac804b8a378a83ea90f8fa41de",
+    "northwind/engine.py": "99d2b35a92effb8eedd1798de7956990edec9e79d0fb04f764daad1edfdd0ac9",
     "northwind/inputs.py": "8577fffdac1954ad0cb6194f5816fdc20335f83a99b601b9971890b1de0516e3",
     "northwind/money.py": "877d9900a50b60ea0f81468dad1389d65608fe00250629c0af7cca9156251797"
   },
-  "decision_sha256": "6f2c676a2a7151826965c7c1349b39ae504d343d959ddc8b91528271b37d9906",
+  "decision_sha256": "27fed1916fcbd5f6e61d720df7ff42d5ece744ed4673186103900bee7dded9b1",
   "stages": [
     "load_and_validate_sources",
     "evidence_mapping_review_and_recheck",
@@ -38,6 +38,6 @@
   "initials": "vc",
   "python_requirement": ">=3.11",
   "arithmetic": "Decimal, 50 significant digits; no intermediate currency rounding",
-  "elimination_format": "Signed workpaper contributions. IC entries are balanced journals; investment/acquisition lines are paired with subsidiary equity replaced in equity_bridge.json and opening group equity, not stand-alone journals.",
-  "run_id": "ee03d3d7af9811e3e33ef17188b7f7f0f2200214823d414c43afc94b7339dad7"
+  "elimination_format": "Complete balanced journal batches, including subsidiary-equity, investment, goodwill, NCI, acquisition translation and supplied opening-equity anchor. See consolidation_journals.json for unrounded balance checks.",
+  "run_id": "dadb6146865715100610a64bbc8bbfe2b4cf1d2b7a6bca1fc3b5bd78dc7f81fb"
 }
