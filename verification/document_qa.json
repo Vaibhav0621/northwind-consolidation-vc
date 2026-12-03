@@ -1,0 +1,19 @@
+{
+  "documents": [
+    {
+      "document": "ARCHITECTURE",
+      "pages": 5,
+      "source_sha256": "6a73c568045114a8e719ee6d8a59c075c071bcd6cb9f205bbcbe52d6f1d9538b",
+      "pdf_sha256": "bed6094a36714ee29443166fb5285fb8c077bbcc9f144a319d44c41b675f4921",
+      "visual_review": "Every rendered page inspected; text, spacing and footer checked; no clipping or overlap observed"
+    },
+    {
+      "document": "REFLECTION",
+      "pages": 1,
+      "source_sha256": "e498290a20cb5debab4795cd83200fddb25a3f8ea492798f71babdf557c4eaa6",
+      "pdf_sha256": "81f3e1a2ea58ccd734734b01c5264c0426a82a336670ab027b7094c1ea974d55",
+      "visual_review": "Every rendered page inspected; text, spacing and footer checked; no clipping or overlap observed"
+    }
+  ],
+  "all_pages_visually_reviewed": true
+}

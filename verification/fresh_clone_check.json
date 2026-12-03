@@ -1,22 +1,22 @@
 {
-  "checkout_commit": "3644309442b8948e6663c3f988933e56161f08a2",
+  "checkout_commit": "f4d56d19516eed538eecef3ff64382b93073265a",
   "commands": [
     {
       "command": "python -S -m northwind",
       "exit_code": 0,
-      "stdout": "completed_with_issues. Output: C:\\Users\\Hp\\Desktop\\Northwind_TakeHome_v2\\tmp\\fresh-clone-final\\output\nChecks passed: 62; journals: {'posted': 14, 'rejected': 2, 'held_for_review': 4}\nMissing closing rate: affected results are null. See issues.json and review_queue.json.\n",
+      "stdout": "completed_with_issues. Output: C:\\Users\\Hp\\Desktop\\Northwind_TakeHome_v2\\tmp\\submission-final-check\\output\nChecks passed: 77; journals: {'posted': 14, 'rejected': 2, 'held_for_review': 4}\nMissing closing rate: affected results are null. See issues.json and review_queue.json.\n",
       "stderr": ""
     },
     {
       "command": "python -S -m unittest -v",
       "exit_code": 0,
       "stdout": "",
-      "stderr": "test_added_closing_rate_resolves_unknown_without_changing_cta (tests.test_consolidation.ConsolidationTests.test_added_closing_rate_resolves_unknown_without_changing_cta) ... ok\ntest_all_journals_have_defensible_status (tests.test_consolidation.ConsolidationTests.test_all_journals_have_defensible_status) ... ok\ntest_duplicate_journal_detection_ignores_numeric_formatting (tests.test_consolidation.ConsolidationTests.test_duplicate_journal_detection_ignores_numeric_formatting) ... ok\ntest_expense_mutation_has_predicted_profit_effect (tests.test_consolidation.ConsolidationTests.test_expense_mutation_has_predicted_profit_effect) ... ok\ntest_failed_rerun_removes_stale_financial_outputs (tests.test_consolidation.ConsolidationTests.test_failed_rerun_removes_stale_financial_outputs) ... ok\ntest_intercompany_journals_balance_and_fx_sign (tests.test_consolidation.ConsolidationTests.test_intercompany_journals_balance_and_fx_sign) ... ok\ntest_mapping_and_cost_centre_rows (tests.test_consolidation.ConsolidationTests.test_mapping_and_cost_centre_rows) ... ok\ntest_missing_rate_propagates_but_cancels_from_translation (tests.test_consolidation.ConsolidationTests.test_missing_rate_propagates_but_cancels_from_translation) ... ok\ntest_missing_required_rate_blocks (tests.test_consolidation.ConsolidationTests.test_missing_required_rate_blocks) ... ok\ntest_monthly_period_and_acquisition (tests.test_consolidation.ConsolidationTests.test_monthly_period_and_acquisition) ... ok\ntest_reproducibility_across_process_hash_seeds (tests.test_consolidation.ConsolidationTests.test_reproducibility_across_process_hash_seeds) ... ok\ntest_reproducible_outputs_and_unchanged_sources (tests.test_consolidation.ConsolidationTests.test_reproducible_outputs_and_unchanged_sources) ... ok\ntest_resolved_input_copy_passes_strict_release_gate (tests.test_consolidation.ConsolidationTests.test_resolved_input_copy_passes_strict_release_gate) ... ok\ntest_review_cannot_override_unbalanced_journal (tests.test_consolidation.ConsolidationTests.test_review_cannot_override_unbalanced_journal) ... ok\ntest_source_refs_resolve (tests.test_consolidation.ConsolidationTests.test_source_refs_resolve) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 2.826s\n\nOK\n"
+      "stderr": "test_added_closing_rate_resolves_unknown_without_changing_cta (tests.test_consolidation.ConsolidationTests.test_added_closing_rate_resolves_unknown_without_changing_cta) ... ok\ntest_all_consolidation_batches_balance_with_explicit_acquisition_legs (tests.test_consolidation.ConsolidationTests.test_all_consolidation_batches_balance_with_explicit_acquisition_legs) ... ok\ntest_all_journals_have_defensible_status (tests.test_consolidation.ConsolidationTests.test_all_journals_have_defensible_status) ... ok\ntest_duplicate_journal_detection_ignores_numeric_formatting (tests.test_consolidation.ConsolidationTests.test_duplicate_journal_detection_ignores_numeric_formatting) ... ok\ntest_expense_mutation_has_predicted_profit_effect (tests.test_consolidation.ConsolidationTests.test_expense_mutation_has_predicted_profit_effect) ... ok\ntest_failed_rerun_removes_stale_financial_outputs (tests.test_consolidation.ConsolidationTests.test_failed_rerun_removes_stale_financial_outputs) ... ok\ntest_intercompany_journals_balance_and_fx_sign (tests.test_consolidation.ConsolidationTests.test_intercompany_journals_balance_and_fx_sign) ... ok\ntest_mapping_and_cost_centre_rows (tests.test_consolidation.ConsolidationTests.test_mapping_and_cost_centre_rows) ... ok\ntest_missing_rate_propagates_but_cancels_from_translation (tests.test_consolidation.ConsolidationTests.test_missing_rate_propagates_but_cancels_from_translation) ... ok\ntest_missing_required_rate_blocks (tests.test_consolidation.ConsolidationTests.test_missing_required_rate_blocks) ... ok\ntest_monthly_period_and_acquisition (tests.test_consolidation.ConsolidationTests.test_monthly_period_and_acquisition) ... ok\ntest_ownership_change_updates_nci_and_goodwill_without_prorating_revenue (tests.test_consolidation.ConsolidationTests.test_ownership_change_updates_nci_and_goodwill_without_prorating_revenue) ... ok\ntest_reproducibility_across_process_hash_seeds (tests.test_consolidation.ConsolidationTests.test_reproducibility_across_process_hash_seeds) ... ok\ntest_reproducible_outputs_and_unchanged_sources (tests.test_consolidation.ConsolidationTests.test_reproducible_outputs_and_unchanged_sources) ... ok\ntest_resolved_input_copy_passes_strict_release_gate (tests.test_consolidation.ConsolidationTests.test_resolved_input_copy_passes_strict_release_gate) ... ok\ntest_review_cannot_override_unbalanced_journal (tests.test_consolidation.ConsolidationTests.test_review_cannot_override_unbalanced_journal) ... ok\ntest_source_refs_resolve (tests.test_consolidation.ConsolidationTests.test_source_refs_resolve) ... ok\n\n----------------------------------------------------------------------\nRan 17 tests in 5.190s\n\nOK\n"
     },
     {
       "command": "python -S scripts/independent_check.py",
       "exit_code": 0,
-      "stdout": "PASS: group_revenue\nPASS: profit_nci\nPASS: nci_closing\nPASS: goodwill_closing\nPASS: translation_reserve_movement\nPASS: intercompany_difference\nPASS: profit_constant_only\nPASS: assets_constant_only\nPASS: equity_constant_only\nPASS: total_liabilities\nPASS: ic_missing_invoice\nPASS: ic_payable_fx_loss\nPASS: ic_elimination_fx_signed_loss\nPASS: India pre-acquisition profit\nPASS: India adjusted post-acquisition profit\nPASS: unavailable final figures stay null\nPASS: journal counts\n",
+      "stdout": "PASS: group_revenue\nPASS: profit_nci\nPASS: nci_closing\nPASS: goodwill_closing\nPASS: translation_reserve_movement\nPASS: intercompany_difference\nPASS: profit_constant_only\nPASS: assets_constant_only\nPASS: equity_constant_only\nPASS: total_liabilities\nPASS: ic_missing_invoice\nPASS: ic_payable_fx_loss\nPASS: ic_elimination_fx_signed_loss\nPASS: India pre-acquisition profit\nPASS: India adjusted post-acquisition profit\nPASS: unavailable final figures stay null\nPASS: journal counts\nPASS: exported batch ELIM-ACQ-IN\nPASS: exported batch ELIM-IC-BS\nPASS: exported batch ELIM-IC-PL\nPASS: exported batch ELIM-INV-UK\nPASS: exported batch ELIM-NCI-PROFIT\nPASS: exported batch ELIM-NCI-TRANSLATION\nPASS: exported batch ELIM-OPENING-EQUITY\n",
       "stderr": ""
     }
   ],
@@ -24,5 +24,14 @@
   "source_bytes_identical": true,
   "generated_bytes_identical": true,
   "checkout_clean_after_run": true,
+  "calculation_code_sha256": {
+    "northwind/__init__.py": "7696ebca83990e5fc913be28080a25c948b3fee84f579d9591211ce60ed57a7b",
+    "northwind/__main__.py": "e567379e890906f50a27f56c76690c2fc504e9ac804b8a378a83ea90f8fa41de",
+    "northwind/engine.py": "99d2b35a92effb8eedd1798de7956990edec9e79d0fb04f764daad1edfdd0ac9",
+    "northwind/inputs.py": "8577fffdac1954ad0cb6194f5816fdc20335f83a99b601b9971890b1de0516e3",
+    "northwind/money.py": "877d9900a50b60ea0f81468dad1389d65608fe00250629c0af7cca9156251797",
+    "tests/test_consolidation.py": "fd7d87b5f6d09d72db3284c927c9e9f5849d52eada1a27b12f573585912fa331",
+    "scripts/independent_check.py": "9a8afce74566b3d52fe2a1bc17102e6240bf5ef854f26fdadb1952aa11bddaee"
+  },
   "all_passed": true
 }

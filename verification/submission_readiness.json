@@ -1,0 +1,210 @@
+{
+  "bundle_id": "NWG-D0BC",
+  "candidate": "Vaibhav Chauhan",
+  "submission_package_ready": true,
+  "financial_signoff_ready": false,
+  "remaining_external_actions": [
+    "Push existing Git history to GitHub",
+    "Grant assessor access if private",
+    "Generate email with real repository URL and send to original assessment contact"
+  ],
+  "conversation_cutoff_utc": "2026-12-03T05:49:34.748Z",
+  "checks": [
+    {
+      "name": "Required artifact: README.md",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Required artifact: ARCHITECTURE.md",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Required artifact: ARCHITECTURE.pdf",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Required artifact: DECISIONS.md",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Required artifact: VALIDATION.md",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Required artifact: REFLECTION.md",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Required artifact: REFLECTION.pdf",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Required artifact: transcripts/codex_session.jsonl",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Required artifact: transcripts/manifest.json",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Required artifact: output/consolidated_tb.csv",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Required artifact: output/balance_sheet.json",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Required artifact: output/profit_and_loss.json",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Required artifact: output/changes_in_equity.json",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Required artifact: output/eliminations.csv",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Required artifact: output/issues.json",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Required artifact: output/control_figures_vc.json",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Required artifact: output/consolidation_journals.json",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Required artifact: PUSH_AND_SUBMIT.txt",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Required artifact: submission/email_template.txt",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Page limit: ARCHITECTURE.pdf",
+      "pass": true,
+      "details": {
+        "pages": 5,
+        "limit": 6
+      }
+    },
+    {
+      "name": "Page limit: REFLECTION.pdf",
+      "pass": true,
+      "details": {
+        "pages": 1,
+        "limit": 1
+      }
+    },
+    {
+      "name": "Five to seven documented decisions",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Real correction commit preserved: dbf9acb",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Real correction commit preserved: 396ec80",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Real correction commit preserved: 69bcc6e",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "All twelve appendix keys",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Control filename aliases identical",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Unknown figures include reasons",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Unresolved source evidence remains disclosed",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Seven complete balanced consolidation batches",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Original source bytes preserved",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Calculation inputs match original bundle",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Clean fresh-clone verification passed",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Fresh clone tested this exact calculation/test code",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Independent calculation report passed",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Conversation snapshot hash matches manifest",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Conversation snapshot record count matches",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Email includes candidate and bundle",
+      "pass": true,
+      "details": null
+    }
+  ]
+}
